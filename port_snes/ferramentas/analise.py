@@ -11,6 +11,11 @@ sys.path.insert(0, RAIZ + '/tools')
 import json
 ENTRADAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'dados', 'entradas.json')   # rotinas vistas em execucao no MAME (tools/ga_captura.lua)
 import ga_rastreio as T
+import menu
+T.r = menu.aplica(T.r)                                                   # menu do Start: codigo novo e desvios para ele
+for a, (_, n) in menu.SALTOS.items():
+    for b in range(a, a + n): T.code.pop(b, None)
+    T.push(a)
 for s in set(json.load(open(ENTRADAS))) | T.obs: T.push(s, True)
 for p in range(0x33C8, 0x33DC, 2): T.push(p)                              # tabela de desvios das fichas
 T.run()

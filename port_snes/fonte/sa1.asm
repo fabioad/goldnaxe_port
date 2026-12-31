@@ -336,8 +336,8 @@ rt_quadro:
         jsr anima_sega
 +       lda.l S_MUS            ; comecou uma partida: a musica da atracao para
         beq +
-        lda.w $EC26
-        and #$0100
+        lda.w $EC26            ; (bit 15 = menu do Start)
+        and #$8100
         bne +
         sta.l S_MUS
         lda #CCALA
@@ -626,6 +626,18 @@ rt_tl_abre:                     ; tela da SEGA, no lugar do aviso do FBI
 rt_tl_titulo:
         lda #$4000+33
         bra tl_poe
+rt_tl_menu:                     ; menu do Start: o titulo ja' parado
+        lda #$6000+33
+        sta.l S_TELA
+        lda.l S_MUS
+        bne +
+        lda #1                 ; veio da tela da SEGA: a musica ainda nao tinha comecado
+        sta.l S_MUS
+        lda #CCALA
+        jsl som_comando
+        lda #$00C5
+        jsl som_comando
++       rtl
 rt_tl_bio:
         lda #33
         ldx.b A2               ; a do AX-BATTLER comeca mais a esquerda

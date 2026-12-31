@@ -5891,24 +5891,16 @@ nm_ctl: ; controles: SNES BYsS udlr AXLR -> arcade (ativo em 0)
         eor #$FFFF
         xba                    ; P1 no byte alto
         sta C_P1P2
-        ; fichas e start: SVC bits 0/1 = ficha 1/2, 4/5 = start 1/2
+        ; start: SVC bits 4/5 = start 1/2 (bits 0/1 seriam as fichas: nao ha, os creditos sao fixos)
         stz.b N3
         lda $4218
-        bit #$2000
-        beq +
-        inc.b N3
-+       bit #$1000
+        bit #$1000
         beq +
         lda.b N3
         ora #$0010
         sta.b N3
 +       lda $421A
-        bit #$2000
-        beq +
-        lda.b N3
-        ora #$0002
-        sta.b N3
-+       bit #$1000
+        bit #$1000
         beq +
         lda.b N3
         ora #$0020

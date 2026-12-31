@@ -8,7 +8,7 @@
 Tudo sai da ROM original: remendos nos dados do 68000, tiles e quadros de sprite novos."""
 import struct
 import numpy as np
-import sega
+import menu, sega
 
 LARGO = 250                                                              # largura das telas refeitas
 LIVRE = 0x39600                                                          # fim do codigo na ROM do 68000: so FF dali ate $40000
@@ -152,7 +152,7 @@ def gera(R, T, n0):
     N, end = mapa(R, p, Z); sega.tela(bloco, R, p, T, palavras); biografia(R, p, T); q, tab, xs = titulo(R)
     e = end['fim']; end['pal'] = e; v = [len(N.pal)] + [x for g, s in N.pal.items() for x in (g * 16, s * 16)]; palavras(p, e, v); e += 2 * len(v)
     end['zoom'] = e; palavras(p, e, tab); e += 2 * len(tab)
-    end['sega'] = e; v = sega.cores(); palavras(p, e, v); e += 2 * len(v); assert 0xC80000 + e <= sega.BRR
+    end['sega'] = e; v = sega.cores(); palavras(p, e, v); e += 2 * len(v); assert e <= menu.BASE
     d = [i for i in range(len(p)) if p[i] != o[i]]; rem = []
     for i in d:
         if rem and i - rem[-1][0] - len(rem[-1][1]) < 16: a, b = rem[-1]; rem[-1] = (a, bytes(p[a:i + 1]))

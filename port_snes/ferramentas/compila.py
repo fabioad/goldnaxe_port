@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Monta a ROM de SNES (SA-1) de Golden Axe a partir da ROM 68000 original.
 
-Uso: compila.py [saida.sfc] [maincpu.bin]      (sem maincpu.bin, le ../game/goldnaxe.zip)
+Uso: compila.py [saida.sfc] [maincpu.bin]      (sem maincpu.bin, le ../game/goldnaxe.zip e poe o menu)
 GA_OBJ = pasta de trabalho; GA_SOM=1 refaz o som em vez de usar dados/som.bin.gz (pede o modulo ymfm)"""
 import os, re, struct, subprocess, sys
 AQUI = os.path.dirname(os.path.abspath(__file__)); BASE = os.path.dirname(AQUI); RAIZ = os.path.dirname(BASE)
 sys.path.insert(0, AQUI)
-import demo, graficos, gzip, hashlib, pickle, sega
+import demo, graficos, gzip, hashlib, menu, pickle, sega
 from asm816 import monta
 OBJD = os.environ.setdefault('GA_OBJ', BASE + '/obj'); os.makedirs(OBJD, exist_ok=True)
 BIN = RAIZ + '/lib/devkitsnes/bin/'
@@ -38,7 +38,7 @@ def som_pronto():
 
 def traduz(rom68):
     """traducao 68000 -> 65816 (demorada): refeita so quando as ferramentas mudam"""
-    h = hashlib.md5(b''.join(open(f'{AQUI}/{n}', 'rb').read() for n in ('analise.py', 'tradutor.py', 'ganchos.py', 'asm816.py', 'sega.py')) + open(sega.DADOS, 'rb').read() + open(rom68, 'rb').read()).hexdigest()
+    h = hashlib.md5(b''.join(open(f'{AQUI}/{n}', 'rb').read() for n in ('analise.py', 'tradutor.py', 'ganchos.py', 'asm816.py', 'sega.py', 'menu.py')) + open(sega.DADOS, 'rb').read() + open(rom68, 'rb').read()).hexdigest()
     arq = OBJD + '/traduzido.pkl'
     if os.path.exists(arq):
         d = pickle.load(open(arq, 'rb'))
@@ -102,5 +102,5 @@ if __name__ == '__main__':
     if len(sys.argv) > 2: rom68 = sys.argv[2]
     else:
         from s16_romset import load_set
-        rom68 = OBJD + '/maincpu.bin'; open(rom68, 'wb').write(bytes(load_set()[1]['maincpu']))
+        rom68 = OBJD + '/maincpu.bin'; open(rom68, 'wb').write(menu.aplica(load_set()[1]['maincpu']))
     main(rom68, saida)

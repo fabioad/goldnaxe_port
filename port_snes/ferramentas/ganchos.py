@@ -1,6 +1,6 @@
 """Pontos em que a traducao direta e' trocada por codigo proprio (hardware da placa e espera de quadro)."""
 from analise import *
-import sega
+import menu, sega
 
 
 def chama(s, r): s.m16(); s.c.it.append(('c', r)); s.x = s.y = s.ac = None
@@ -84,7 +84,7 @@ def antes(r):
 
 
 # telas refeitas para 256 pontos: cada uma avisa rt_quadro ao ligar o video
-TELAS = {0x3706E: 'rt_tl_abre', 0x716: 'rt_tl_titulo', 0x363D8: 'rt_tl_bio', 0x363F0: 'rt_tl_bio', 0x49CE: 'rt_tl_rank', 0x10A4: 'rt_tl_demo', 0x365E6: 'rt_tl_fim', 0x71CA: 'rt_tl_mapa', 0x7238: 'rt_tl_letra'}
+TELAS = {0x3706E: 'rt_tl_abre', 0x716: 'rt_tl_titulo', 0x363D8: 'rt_tl_bio', 0x363F0: 'rt_tl_bio', 0x49CE: 'rt_tl_rank', 0x10A4: 'rt_tl_demo', 0x365E6: 'rt_tl_fim', 0x71CA: 'rt_tl_mapa', 0x7238: 'rt_tl_letra', menu.monta()[1]['liga']: 'rt_tl_menu'}
 EM = {0x3022: entrada, **{k: nada for k in (0x3026, 0x3028, 0x302A, 0x302C)}, 0x306A: lista, **{k: nada for k in (0x306C, 0x306E, 0x3070, 0x3072, 0x3076, 0x3078, 0x307A, 0x307C, 0x307E)}, 0x7B3A: tira_volta, 0x7B48: poe_volta, 0x3C9C: espera, 0x3CA0: nada, 0x2F94: nada, 0x5B4E: solto, 0x5B52: solto, 0x5B56: solto, 0x37068: pula, 0x3707C: pula, 0x37082: dura_sega, 0x3708C: volta, **{a: antes(r) for a, r in TELAS.items()}}
 APOS = {0x73A0: apos('rt_tl_fundo'), 0x73B0: apos('rt_tl_cheio'), 0x5828: apos('rt_tl_sega'), 0x5840: apos('rt_tl_logo'), 0x43FC: anota, 0x458A: anota, 0x71EE: so24, 0xA8D6: apos('rt_mult'), 0xA922: apos('rt_mult'), 0xAB6E: apos('rt_mult'), 0xABC2: apos('rt_cmp2z'), 0xABE0: apos('rt_cmp2'), 0xABFE: apos('rt_cmp2'),
         0xAE38: apos('rt_cmp1z'), 0xAE56: apos('rt_cmp1'), 0xAE74: apos('rt_cmp1')}
