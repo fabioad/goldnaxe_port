@@ -1,6 +1,6 @@
 """Pontos em que a traducao direta e' trocada por codigo proprio (hardware da placa e espera de quadro)."""
 from analise import *
-import menu, sega
+import menu, sega, tyris
 
 
 def chama(s, r): s.m16(); s.c.it.append(('c', r)); s.x = s.y = s.ac = None
@@ -36,8 +36,14 @@ def so24(s, a):
 
 
 def anota(s, a):
-    """$43FC/$458A: guarda o numero do quadro (6(a6)) na palavra 6 da entrada de sprite, que o original deixa sem uso"""
-    s.m16(); s.o('ldy', 'dp', 0x38); s.o('lda', 'absy', 6); s.o('ldx', 'dp', 0x20); s.o('sta', 'absx', 2); s.x = s.y = s.ac = None
+    """$43FC/$458A: guarda o numero do quadro (6(a6)) na palavra 6 da entrada de sprite, que o original deixa sem uso.
+    Com BRAZILIAN SKIN ligado, os quadros da Tyris que tem versao retocada (tyris.py) trocam de numero aqui"""
+    f = s.lab(); s.m16(); s.o('ldy', 'dp', 0x38); s.o('lda', 'absy', 6); F = tyris.faixas()
+    s.o('cmp', 'imm', F[0][0]); s.b('bcc', f); s.o('cmp', 'imm', F[-1][1]); s.b('bcs', f); s.o('ldx', 'abs', tyris.PELE); s.b('bne', f)
+    for a, b, n in F:
+        p = s.lab(); s.o('cmp', 'imm', a); s.b('bcc', f); s.o('cmp', 'imm', b); s.b('bcs', p); s.o('clc'); s.o('adc', 'imm', n - a); s.b('bra', f); s.l(p)
+    s.l(f)
+    s.o('ldx', 'dp', 0x20); s.o('sta', 'absx', 2); s.x = s.y = s.ac = None
 
 
 def entrada(s, a):

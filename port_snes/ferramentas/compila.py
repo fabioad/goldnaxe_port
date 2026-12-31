@@ -38,7 +38,7 @@ def som_pronto():
 
 def traduz(rom68):
     """traducao 68000 -> 65816 (demorada): refeita so quando as ferramentas mudam"""
-    h = hashlib.md5(b''.join(open(f'{AQUI}/{n}', 'rb').read() for n in ('analise.py', 'tradutor.py', 'ganchos.py', 'asm816.py', 'sega.py', 'menu.py')) + open(sega.DADOS, 'rb').read() + open(rom68, 'rb').read()).hexdigest()
+    h = hashlib.md5(b''.join(open(f'{AQUI}/{n}', 'rb').read() for n in ('analise.py', 'tradutor.py', 'ganchos.py', 'asm816.py', 'sega.py', 'menu.py', 'tyris.py')) + open(sega.DADOS, 'rb').read() + open(rom68, 'rb').read()).hexdigest()
     arq = OBJD + '/traduzido.pkl'
     if os.path.exists(arq):
         d = pickle.load(open(arq, 'rb'))

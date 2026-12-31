@@ -22678,6 +22678,53 @@ L_043FC:
         sta  $0000,y
         ldy  $38
         lda  $0006,y
+        cmp  #$0131
+        bcc  .229
+        cmp  #$0187
+        bcs  .229
+        ldx  $FD00
+        bne  .229
+        cmp  #$0131
+        bcc  .229
+        cmp  #$0140
+        bcs  .230
+        clc
+        adc  #$03A5
+        bra  .229
+.230:
+        cmp  #$0142
+        bcc  .229
+        cmp  #$0146
+        bcs  .231
+        clc
+        adc  #$03A3
+        bra  .229
+.231:
+        cmp  #$0151
+        bcc  .229
+        cmp  #$0155
+        bcs  .232
+        clc
+        adc  #$0398
+        bra  .229
+.232:
+        cmp  #$015C
+        bcc  .229
+        cmp  #$0163
+        bcs  .233
+        clc
+        adc  #$0391
+        bra  .229
+.233:
+        cmp  #$0185
+        bcc  .229
+        cmp  #$0187
+        bcs  .234
+        clc
+        adc  #$036F
+        bra  .229
+.234:
+.229:
         ldx  $20
         sta  $0002,x
 
@@ -22999,9 +23046,9 @@ L_044CA:
         clc
         adc  #$FFFE
         sta  $24
-        bcs  .229
+        bcs  .235
         dec  $26
-.229:
+.235:
 L_044D4:
 
 ; 044D4  adda.w d3,a1
@@ -23011,16 +23058,16 @@ L_044D4:
         sta  $24
         php
         lda  $0C
-        bpl  .230
+        bpl  .236
         plp
         lda  $26
         adc  #$FFFF
-        bra  .231
-.230:
+        bra  .237
+.236:
         plp
         lda  $26
         adc  #$0000
-.231:
+.237:
         sta  $26
 
 ; 044D6  bset.b #$8,d7
@@ -23035,12 +23082,12 @@ L_044DA:
         sbc  #$00E0
 
 ; 044DE  bge.w $443c
-        bvs  .233
+        bvs  .239
         bpl  L_0443C
-        bra  .232
-.233:
+        bra  .238
+.239:
         bmi  L_0443C
-.232:
+.238:
 
 ; 044E2  tst.w d1
         lda  $04
@@ -23087,16 +23134,16 @@ L_044DA:
         sta  $24
         php
         lda  $18
-        bpl  .234
+        bpl  .240
         plp
         lda  $26
         sbc  #$FFFF
-        bra  .235
-.234:
+        bra  .241
+.240:
         plp
         lda  $26
         sbc  #$0000
-.235:
+.241:
         sta  $26
 
 ; 044FC  bra.b $4500
@@ -23111,16 +23158,16 @@ L_044FE:
         sta  $24
         php
         lda  $18
-        bpl  .236
+        bpl  .242
         plp
         lda  $26
         adc  #$FFFF
-        bra  .237
-.236:
+        bra  .243
+.242:
         plp
         lda  $26
         adc  #$0000
-.237:
+.243:
         sta  $26
 L_04500:
 
@@ -23171,16 +23218,16 @@ L_04500:
         sta  $24
         php
         lda  $18
-        bpl  .238
+        bpl  .244
         plp
         lda  $26
         sbc  #$FFFF
-        bra  .239
-.238:
+        bra  .245
+.244:
         plp
         lda  $26
         sbc  #$0000
-.239:
+.245:
         sta  $26
 
 ; 0451E  bra.b $452e
@@ -23195,16 +23242,16 @@ L_04520:
         sta  $24
         php
         lda  $18
-        bpl  .240
+        bpl  .246
         plp
         lda  $26
         adc  #$FFFF
-        bra  .241
-.240:
+        bra  .247
+.246:
         plp
         lda  $26
         adc  #$0000
-.241:
+.247:
         sta  $26
 
 ; 04522  bra.w $453c
@@ -23232,16 +23279,16 @@ L_0452E:
         sta  $24
         php
         lda  [$40]
-        bpl  .242
+        bpl  .248
         plp
         lda  $26
         adc  #$FFFF
-        bra  .243
-.242:
+        bra  .249
+.248:
         plp
         lda  $26
         adc  #$0000
-.243:
+.249:
         sta  $26
 
 ; 04530  neg.w d3
@@ -23460,6 +23507,53 @@ L_0458A:
         sta  [$44]
         ldy  $38
         lda  $0006,y
+        cmp  #$0131
+        bcc  .250
+        cmp  #$0187
+        bcs  .250
+        ldx  $FD00
+        bne  .250
+        cmp  #$0131
+        bcc  .250
+        cmp  #$0140
+        bcs  .251
+        clc
+        adc  #$03A5
+        bra  .250
+.251:
+        cmp  #$0142
+        bcc  .250
+        cmp  #$0146
+        bcs  .252
+        clc
+        adc  #$03A3
+        bra  .250
+.252:
+        cmp  #$0151
+        bcc  .250
+        cmp  #$0155
+        bcs  .253
+        clc
+        adc  #$0398
+        bra  .250
+.253:
+        cmp  #$015C
+        bcc  .250
+        cmp  #$0163
+        bcs  .254
+        clc
+        adc  #$0391
+        bra  .250
+.254:
+        cmp  #$0185
+        bcc  .250
+        cmp  #$0187
+        bcs  .255
+        clc
+        adc  #$036F
+        bra  .250
+.255:
+.250:
         ldx  $20
         sta  $0002,x
 
@@ -23489,9 +23583,9 @@ L_04594:
 ; 04598  ext.l d0
         ldy  #$0000
         lda  $00
-        bpl  .244
+        bpl  .256
         dey
-.244:
+.256:
         sty  $02
 
 ; 0459A  lsl.l #$8,d0
@@ -23524,9 +23618,9 @@ L_045A2:
 ; 045A6  ext.l d0
         ldy  #$0000
         lda  $00
-        bpl  .245
+        bpl  .257
         dey
-.245:
+.257:
         sty  $02
 
 ; 045A8  lsl.l #$8,d0
@@ -23559,9 +23653,9 @@ L_045B0:
 ; 045B4  ext.l d0
         ldy  #$0000
         lda  $00
-        bpl  .246
+        bpl  .258
         dey
-.246:
+.258:
         sty  $02
 
 ; 045B6  lsl.l #$8,d0
@@ -24063,9 +24157,9 @@ L_04836:
         clc
         adc  #$0002
         sta  $24
-        bcc  .247
+        bcc  .259
         inc  $26
-.247:
+.259:
 
 ; 04838  lea.l $5231,a0
         lda  #$5231
@@ -24088,9 +24182,9 @@ L_04840:
         clc
         adc  #$0001
         sta  $20
-        bcc  .248
+        bcc  .260
         inc  $22
-.248:
+.260:
         lda  $24
         eor  #$0001
         sta  $44
@@ -24110,9 +24204,9 @@ L_04840:
         clc
         adc  #$0002
         sta  $24
-        bcc  .249
+        bcc  .261
         inc  $26
-.249:
+.261:
 
 ; 04846  bra.b $4840
         bra  L_04840
@@ -24461,9 +24555,9 @@ L_0491A:
         clc
         adc  #$0002
         sta  $2C
-        bcc  .250
+        bcc  .262
         inc  $2E
-.250:
+.262:
 
 ; 04922  bra.b $491a
         bra  L_0491A
@@ -25065,9 +25159,9 @@ L_04AC2:
 ; 04AC2  ext.l d0
         ldy  #$0000
         lda  $00
-        bpl  .251
+        bpl  .263
         dey
-.251:
+.263:
         sty  $02
 
 ; 04AC4  divu.w #$64,d0
@@ -25143,9 +25237,9 @@ L_04ADE:
 ; 04AE2  ext.l d0
         ldy  #$0000
         lda  $00
-        bpl  .252
+        bpl  .264
         dey
-.252:
+.264:
         sty  $02
 
 ; 04AE4  divu.w #$a,d0
@@ -25225,9 +25319,9 @@ L_04AFA:
         clc
         adc  #$0002
         sta  $20
-        bcc  .253
+        bcc  .265
         inc  $22
-.253:
+.265:
 
 ; 04AFC  swap.w d0
         ldy  $02
@@ -25404,16 +25498,16 @@ L_04B30:
         sta  $20
         php
         lda  $04
-        bpl  .254
+        bpl  .266
         plp
         lda  $22
         adc  #$FFFF
-        bra  .255
-.254:
+        bra  .267
+.266:
         plp
         lda  $22
         adc  #$0000
-.255:
+.267:
         sta  $22
 
 ; 04B62  move.l (a0)+,40(a6)
@@ -25426,9 +25520,9 @@ L_04B30:
         clc
         adc  #$0004
         sta  $20
-        bcc  .256
+        bcc  .268
         inc  $22
-.256:
+.268:
         ldx  $38
         ldy  #$0002
         lda  [$40],y
@@ -25963,9 +26057,9 @@ L_04CC2:
         clc
         adc  #$0002
         sta  $24
-        bcc  .257
+        bcc  .269
         inc  $26
-.257:
+.269:
         lda  [$44]
         and  #$FE00
         sta  [$44]
@@ -26445,9 +26539,9 @@ L_04DCE:
         clc
         adc  #$0002
         sta  $24
-        bcc  .258
+        bcc  .270
         inc  $26
-.258:
+.270:
 
 ; 04DD6  bra.b $4dce
         bra  L_04DCE
@@ -26631,9 +26725,9 @@ L_04E3E:
         clc
         adc  #$005E
         sta  $24
-        bcc  .259
+        bcc  .271
         inc  $26
-.259:
+.271:
 L_04E42:
 
 ; 04E42  moveq.l #$0,d0
@@ -26660,9 +26754,9 @@ L_04E46:
         cmp  $0C
 
 ; 04E4C  bhi.w $4e86
-        beq  .260
+        beq  .272
         bcs  L_04E86
-.260:
+.272:
 
 ; 04E50  moveq.l #$0,d6
         stz  $18
@@ -26686,9 +26780,9 @@ L_04E5A:
         clc
         adc  #$0006
         sta  $24
-        bcc  .261
+        bcc  .273
         inc  $26
-.261:
+.273:
 
 ; 04E5E  moveq.l #$0,d6
         stz  $18
@@ -26738,9 +26832,9 @@ L_04E74:
         clc
         adc  #$0002
         sta  $24
-        bcc  .262
+        bcc  .274
         inc  $26
-.262:
+.274:
 
 ; 04E78  moveq.l #$0,d6
         stz  $18
@@ -26913,12 +27007,12 @@ L_04ECE:
         tay
         lda  #$0001
         cpy  #$0000
-        beq  .264
-.263:
+        beq  .276
+.275:
         asl
         dey
-        bne  .263
-.264:
+        bne  .275
+.276:
         sta  $4E
         lda  $24
         clc
@@ -27006,9 +27100,9 @@ L_04F0A:
 ; 04F0A  ext.l d0
         ldy  #$0000
         lda  $00
-        bpl  .265
+        bpl  .277
         dey
-.265:
+.277:
         sty  $02
 
 ; 04F0C  divu.w d1,d0
@@ -27078,9 +27172,9 @@ L_04F28:
 ; 04F2C  ext.l d6
         ldy  #$0000
         lda  $18
-        bpl  .266
+        bpl  .278
         dey
-.266:
+.278:
         sty  $1A
 L_04F2E:
 
@@ -27100,9 +27194,9 @@ L_04F34:
 ; 04F34  ext.l d6
         ldy  #$0000
         lda  $18
-        bpl  .267
+        bpl  .279
         dey
-.267:
+.279:
         sty  $1A
 
 ; 04F36  tst.w d4
@@ -27217,9 +27311,9 @@ L_04F5E:
         clc
         adc  #$0002
         sta  $24
-        bcc  .268
+        bcc  .280
         inc  $26
-.268:
+.280:
 
 ; 04F60  swap.w d6
         ldy  $1A
@@ -27230,9 +27324,9 @@ L_04F5E:
 ; 04F62  ext.l d6
         ldy  #$0000
         lda  $18
-        bpl  .269
+        bpl  .281
         dey
-.269:
+.281:
         sty  $1A
 L_04F64:
 
@@ -27350,9 +27444,9 @@ L_04F8C:
         clc
         adc  #$0002
         sta  $24
-        bcc  .270
+        bcc  .282
         inc  $26
-.270:
+.282:
 
 ; 04F8E  swap.w d6
         ldy  $1A
@@ -27363,9 +27457,9 @@ L_04F8C:
 ; 04F90  ext.l d6
         ldy  #$0000
         lda  $18
-        bpl  .271
+        bpl  .283
         dey
-.271:
+.283:
         sty  $1A
 
 ; 04F92  divu.w #$a,d6
@@ -27379,9 +27473,9 @@ L_04F8C:
         cmp  #$0001
 
 ; 04F9A  bhi.b $4fb0
-        beq  .272
+        beq  .284
         bcs  L_04FB0
-.272:
+.284:
 
 ; 04F9C  beq.b $4fa8
         beq  L_04FA8
@@ -27483,9 +27577,9 @@ L_04FBA:
         clc
         adc  #$0002
         sta  $24
-        bcc  .273
+        bcc  .285
         inc  $26
-.273:
+.285:
 
 ; 04FBC  swap.w d6
         ldy  $1A
@@ -27522,9 +27616,9 @@ L_04FBA:
         clc
         adc  #$0002
         sta  $24
-        bcc  .274
+        bcc  .286
         inc  $26
-.274:
+.286:
 
 ; 04FCE  move.b 0(a3,d6.w),(a1)
         lda  $2C
@@ -27600,9 +27694,9 @@ L_04FDA:
         clc
         adc  #$0002
         sta  $24
-        bcc  .275
+        bcc  .287
         inc  $26
-.275:
+.287:
 L_04FE0:
 
 ; 04FE0  addi.b #$30,d6
@@ -27631,9 +27725,9 @@ L_04FE6:
         clc
         adc  #$0002
         sta  $24
-        bcc  .276
+        bcc  .288
         inc  $26
-.276:
+.288:
 
 ; 04FE8  bclr.b #$1f,d4
         lda  $12
@@ -27678,12 +27772,12 @@ L_04FEE:
         tay
         lda  #$0001
         cpy  #$0000
-        beq  .278
-.277:
+        beq  .290
+.289:
         asl
         dey
-        bne  .277
-.278:
+        bne  .289
+.290:
         sta  $4E
         lda  $20
         clc
@@ -27706,9 +27800,9 @@ L_04FEE:
         clc
         adc  #$0004
         sta  $24
-        bcc  .279
+        bcc  .291
         inc  $26
-.279:
+.291:
 
 ; 0500A  bra.b $4fe0
         bra  L_04FE0
@@ -27724,9 +27818,9 @@ L_0500C:
         clc
         adc  #$0002
         sta  $24
-        bcc  .280
+        bcc  .292
         inc  $26
-.280:
+.292:
 
 ; 05010  add.b d6,d6
         sep  #$20
@@ -27762,9 +27856,9 @@ L_0500C:
         clc
         adc  #$0004
         sta  $24
-        bcc  .281
+        bcc  .293
         inc  $26
-.281:
+.293:
 
 ; 0501C  cmpi.b #$39,d6
         sep  #$20
@@ -28087,9 +28181,9 @@ L_050C8:
         clc
         adc  #$0002
         sta  $28
-        bcc  .282
+        bcc  .294
         inc  $2A
-.282:
+.294:
         ldx  $24
         inc  $24
         inc  $24
@@ -28266,9 +28360,9 @@ L_05450:
         clc
         adc  #$0002
         sta  $20
-        bcc  .283
+        bcc  .295
         inc  $22
-.283:
+.295:
         ldx  $24
         inc  $24
         inc  $24
@@ -28748,9 +28842,9 @@ L_055C4:
         clc
         adc  #$0002
         sta  $24
-        bcc  .284
+        bcc  .296
         inc  $26
-.284:
+.296:
         lda  $00
         sta  [$44]
 
@@ -28826,21 +28920,21 @@ L_055FA:
 L_05610:
 
 ; 05610  bgt.w $580a
-        beq  .285
-        bvs  .286
+        beq  .297
+        bvs  .298
         bpl  L_0580A
-        bra  .285
-.286:
+        bra  .297
+.298:
         bmi  L_0580A
-.285:
+.297:
 
 ; 05614  blt.b $562a
-        bvs  .288
+        bvs  .300
         bmi  L_0562A
-        bra  .287
-.288:
+        bra  .299
+.300:
         bpl  L_0562A
-.287:
+.299:
 
 ; 05616  move.w 88(a6),d0
         ldx  $38
@@ -29107,12 +29201,12 @@ L_056EE:
 L_05704:
 
 ; 05704  blt.b $570c
-        bvs  .290
+        bvs  .302
         bmi  L_0570C
-        bra  .289
-.290:
+        bra  .301
+.302:
         bpl  L_0570C
-.289:
+.301:
 
 ; 05706  jmp.w $42c6
         bra  L_042C6
@@ -29216,12 +29310,12 @@ L_05762:
         sbc  #$0016
 
 ; 05766  blt.b $5782
-        bvs  .292
+        bvs  .304
         bmi  L_05782
-        bra  .291
-.292:
+        bra  .303
+.304:
         bpl  L_05782
-.291:
+.303:
 
 ; 05768  beq.b $577e
         beq  L_0577E
@@ -29292,9 +29386,9 @@ L_05794:
         beq  L_057AC
 
 ; 0579C  bhi.b $57b2
-        beq  .293
+        beq  .305
         bcc  L_057B2
-.293:
+.305:
 
 ; 0579E  cmpi.w #$200,$ffece8
         lda  $ECE8
@@ -29518,9 +29612,9 @@ L_0584A:
         clc
         adc  #$0002
         sta  $20
-        bcc  .294
+        bcc  .306
         inc  $22
-.294:
+.306:
         lda  [$40]
         sta  $00
 
@@ -29539,9 +29633,9 @@ L_0584A:
         clc
         adc  #$0002
         sta  $24
-        bcc  .295
+        bcc  .307
         inc  $26
-.295:
+.307:
         lda  $00
         sta  [$44]
 
@@ -29556,9 +29650,9 @@ L_0584A:
         clc
         adc  #$006C
         sta  $24
-        bcc  .296
+        bcc  .308
         inc  $26
-.296:
+.308:
 
 ; 0585A  dbra.w d7,$5848
         lda  $1C
@@ -29601,9 +29695,9 @@ L_0586A:
         clc
         adc  #$0002
         sta  $20
-        bcc  .297
+        bcc  .309
         inc  $22
-.297:
+.309:
         lda  $24
         clc
         adc  [$40]
@@ -29619,9 +29713,9 @@ L_0586A:
         clc
         adc  #$0004
         sta  $20
-        bcc  .298
+        bcc  .310
         inc  $22
-.298:
+.310:
         ldy  #$0002
         lda  [$40],y
         sta  $1C
@@ -29660,9 +29754,9 @@ L_0587C:
         clc
         adc  #$0002
         sta  $20
-        bcc  .299
+        bcc  .311
         inc  $22
-.299:
+.311:
         ldx  $24
         inc  $24
         inc  $24
@@ -30011,16 +30105,16 @@ L_05A38:
         sta  $20
         php
         lda  $C80000,x
-        bpl  .300
+        bpl  .312
         plp
         lda  $22
         adc  #$FFFF
-        bra  .301
-.300:
+        bra  .313
+.312:
         plp
         lda  $22
         adc  #$0000
-.301:
+.313:
         sta  $22
 
 ; 05A48  jsr.w (a0)
@@ -30411,9 +30505,9 @@ L_05BA4:
         clc
         adc  #$FFFE
         sta  $2C
-        bcs  .302
+        bcs  .314
         dec  $2E
-.302:
+.314:
 
 ; 05BAC  add.w #$100,d0
         lda  $00
@@ -30455,9 +30549,9 @@ L_05BBE:
         clc
         adc  #$0002
         sta  $2C
-        bcc  .303
+        bcc  .315
         inc  $2E
-.303:
+.315:
         lda  $00
         clc
         adc  [$40]
@@ -30483,9 +30577,9 @@ L_05BC4:
         sep  #$20
         lda  $00
         lsr
-        bcc  .304
+        bcc  .316
         ora  #$80
-.304:
+.316:
         sta  $00
 
 ; 05BC6  tst.b d0
@@ -30917,16 +31011,16 @@ L_05CAA:
         sta  $24
         php
         lda  $C80000,x
-        bpl  .305
+        bpl  .317
         plp
         lda  $26
         adc  #$FFFF
-        bra  .306
-.305:
+        bra  .318
+.317:
         plp
         lda  $26
         adc  #$0000
-.306:
+.318:
         sta  $26
 
 ; 05CB8  adda.w -2(a1),a0
@@ -30964,12 +31058,12 @@ L_05CAA:
         sep  #$20
         lda  $00
         cpy  #$0000
-        beq  .308
-.307:
+        beq  .320
+.319:
         lsr
         dey
-        bne  .307
-.308:
+        bne  .319
+.320:
         ora  #$00
         sta  $00
 
@@ -30988,12 +31082,12 @@ L_05CAA:
         sep  #$20
         lda  $00
         cpy  #$0000
-        beq  .310
-.309:
+        beq  .322
+.321:
         asl
         dey
-        bne  .309
-.310:
+        bne  .321
+.322:
         ora  #$00
         sta  $00
 
@@ -31005,16 +31099,16 @@ L_05CAA:
         sta  $24
         php
         lda  $00
-        bpl  .311
+        bpl  .323
         plp
         lda  $26
         adc  #$FFFF
-        bra  .312
-.311:
+        bra  .324
+.323:
         plp
         lda  $26
         adc  #$0000
-.312:
+.324:
         sta  $26
 
 ; 05CC8  bsr.w $644a
@@ -31182,13 +31276,13 @@ L_05D46:
         sta  $4C
         lda  $04
         cpy  #$0000
-        beq  .314
-.313:
+        beq  .326
+.325:
         lsr  $4C
         ror
         dey
-        bne  .313
-.314:
+        bne  .325
+.326:
         and  #$0001
 
 ; 05D48  beq.b $5d5c
@@ -31224,16 +31318,16 @@ L_05D46:
         sta  $28
         php
         lda  $08
-        bpl  .315
+        bpl  .327
         plp
         lda  $2A
         adc  #$FFFF
-        bra  .316
-.315:
+        bra  .328
+.327:
         plp
         lda  $2A
         adc  #$0000
-.316:
+.328:
         sta  $2A
 
 ; 05D54  adda.w (a2),a2
@@ -31248,16 +31342,16 @@ L_05D46:
         sta  $28
         php
         lda  [$40]
-        bpl  .317
+        bpl  .329
         plp
         lda  $2A
         adc  #$FFFF
-        bra  .318
-.317:
+        bra  .330
+.329:
         plp
         lda  $2A
         adc  #$0000
-.318:
+.330:
         sta  $2A
 
 ; 05D56  jsr.w (a2)
@@ -32155,9 +32249,9 @@ L_05F8C:
         clc
         adc  #$0004
         sta  $28
-        bcc  .319
+        bcc  .331
         inc  $2A
-.319:
+.331:
         lda  [$40]
         ldy  #$0002
         sta  $22
@@ -32179,9 +32273,9 @@ L_05F92:
         clc
         adc  #$0002
         sta  $24
-        bcc  .320
+        bcc  .332
         inc  $26
-.320:
+.332:
         lda  $00
         cmp  [$40]
 
@@ -32194,12 +32288,12 @@ L_05F92:
         tay
         lda  #$0001
         cpy  #$0000
-        beq  .322
-.321:
+        beq  .334
+.333:
         asl
         dey
-        bne  .321
-.322:
+        bne  .333
+.334:
         ora  $10
         sta  $10
 
@@ -32388,10 +32482,10 @@ L_0622E:
 ; 0622E  cmpa.l a3,a0
         lda  $22
         cmp  $2E
-        bne  .323
+        bne  .335
         lda  $20
         cmp  $2C
-.323:
+.335:
 
 ; 06230  bcs.w $6240
         bcc  L_06240
@@ -32400,10 +32494,10 @@ L_06234:
 ; 06234  cmpa.l a4,a0
         lda  $22
         cmp  $32
-        bne  .324
+        bne  .336
         lda  $20
         cmp  $30
-.324:
+.336:
 
 ; 06236  bcc.w $6240
         bcs  L_06240
@@ -32413,9 +32507,9 @@ L_06234:
         clc
         adc  #$0002
         sta  $20
-        bcc  .325
+        bcc  .337
         inc  $22
-.325:
+.337:
 
 ; 0623C  bra.w $624e
         bra  L_0624E
@@ -32432,9 +32526,9 @@ L_06240:
         clc
         adc  #$0002
         sta  $20
-        bcc  .326
+        bcc  .338
         inc  $22
-.326:
+.338:
         lda  [$40]
         sta  $0C
 
@@ -32477,9 +32571,9 @@ L_06254:
 ; 06254  ror.w #$1,d4
         lda  $10
         lsr
-        bcc  .327
+        bcc  .339
         ora  #$8000
-.327:
+.339:
         sta  $10
 
 ; 06256  bcs.b $6288
@@ -32784,9 +32878,9 @@ L_0630C:
         sep  #$20
         lda  $00
         lsr
-        bcc  .328
+        bcc  .340
         ora  #$80
-.328:
+.340:
         sta  $00
 
 ; 0630E  tst.b d0
@@ -33192,9 +33286,9 @@ L_06434:
         clc
         adc  #$0001
         sta  $20
-        bcc  .329
+        bcc  .341
         inc  $22
-.329:
+.341:
         lda  $24
         eor  #$0001
         sta  $44
@@ -33205,9 +33299,9 @@ L_06434:
         clc
         adc  #$0001
         sta  $24
-        bcc  .330
+        bcc  .342
         inc  $26
-.330:
+.342:
         sep  #$20
         lda  [$40]
         sta  [$44]
@@ -33218,9 +33312,9 @@ L_06434:
         clc
         adc  #$0001
         sta  $24
-        bcc  .331
+        bcc  .343
         inc  $26
-.331:
+.343:
 
 ; 06438  dbra.w d0,$6434
         lda  $00
@@ -33249,9 +33343,9 @@ L_0643E:
         clc
         adc  #$0002
         sta  $2C
-        bcc  .332
+        bcc  .344
         inc  $2E
-.332:
+.344:
         lda  [$40]
         sta  $00
 
@@ -33294,9 +33388,9 @@ L_06452:
         clc
         adc  #$0001
         sta  $24
-        bcc  .333
+        bcc  .345
         inc  $26
-.333:
+.345:
         sep  #$20
         lda  [$40]
         sta  $00
@@ -33366,9 +33460,9 @@ L_06470:
         clc
         adc  #$0002
         sta  $20
-        bcc  .334
+        bcc  .346
         inc  $22
-.334:
+.346:
 
 ; 06472  rts.w 
         rtl
@@ -33398,9 +33492,9 @@ L_0647E:
         clc
         adc  #$0080
         sta  $20
-        bcc  .335
+        bcc  .347
         inc  $22
-.335:
+.347:
 
 ; 06482  rts.w 
         rtl
@@ -33460,10 +33554,10 @@ L_06A68:
         sta  $42
         lda  $02
         cmp  [$40]
-        bne  .336
+        bne  .348
         lda  $00
         cmp  [$40],y
-.336:
+.348:
 
 ; 06A74  bcs.b $6a7a
         bcc  L_06A7A
@@ -33510,10 +33604,10 @@ L_06A84:
         sta  $20
         lda  $02
         cmp  $C80000,x
-        bne  .337
+        bne  .349
         lda  $00
         cmp  $C80002,x
-.337:
+.349:
 
 ; 06A86  bcs.b $6a8e
         bcc  L_06A8E
@@ -33523,9 +33617,9 @@ L_06A84:
         clc
         adc  #$0002
         sta  $24
-        bcc  .338
+        bcc  .350
         inc  $26
-.338:
+.350:
 
 ; 06A8A  dbra.w d1,$6a84
         lda  $04
@@ -33766,9 +33860,9 @@ L_06B06:
         clc
         adc  #$0004
         sta  $20
-        bcc  .339
+        bcc  .351
         inc  $22
-.339:
+.351:
         ldy  #$0002
         lda  $00
         sta  [$44],y
@@ -33895,9 +33989,9 @@ L_06B42:
         clc
         adc  #$0002
         sta  $20
-        bcc  .340
+        bcc  .352
         inc  $22
-.340:
+.352:
         lda  [$40]
         sta  $0C
 
@@ -34500,9 +34594,9 @@ L_06CDC:
         clc
         adc  #$0002
         sta  $34
-        bcc  .341
+        bcc  .353
         inc  $36
-.341:
+.353:
         lda  [$40]
         sta  $04
 
@@ -34722,21 +34816,21 @@ L_06D4C:
 ; 06D4C  ror.w #$4,d0
         lda  $00
         lsr
-        bcc  .342
+        bcc  .354
         ora  #$8000
-.342:
+.354:
         lsr
-        bcc  .343
+        bcc  .355
         ora  #$8000
-.343:
+.355:
         lsr
-        bcc  .344
+        bcc  .356
         ora  #$8000
-.344:
+.356:
         lsr
-        bcc  .345
+        bcc  .357
         ora  #$8000
-.345:
+.357:
         sta  $00
 
 ; 06D4E  bsr.b $6d58
@@ -34800,24 +34894,24 @@ L_06D6A:
 ; 06D6A  rol.l #$4,d0
         asl  $00
         rol  $02
-        bcc  .346
+        bcc  .358
         inc  $00
-.346:
+.358:
         asl  $00
         rol  $02
-        bcc  .347
+        bcc  .359
         inc  $00
-.347:
+.359:
         asl  $00
         rol  $02
-        bcc  .348
+        bcc  .360
         inc  $00
-.348:
+.360:
         asl  $00
         rol  $02
-        bcc  .349
+        bcc  .361
         inc  $00
-.349:
+.361:
 
 ; 06D6C  move.w d0,d1
         lda  $00
@@ -34861,24 +34955,24 @@ L_06D88:
 ; 06D88  rol.l #$4,d0
         asl  $00
         rol  $02
-        bcc  .350
+        bcc  .362
         inc  $00
-.350:
+.362:
         asl  $00
         rol  $02
-        bcc  .351
+        bcc  .363
         inc  $00
-.351:
+.363:
         asl  $00
         rol  $02
-        bcc  .352
+        bcc  .364
         inc  $00
-.352:
+.364:
         asl  $00
         rol  $02
-        bcc  .353
+        bcc  .365
         inc  $00
-.353:
+.365:
 
 ; 06D8A  move.w d0,d1
         lda  $00
@@ -35089,24 +35183,24 @@ L_06DF4:
 ; 06DF4  rol.l #$4,d6
         asl  $18
         rol  $1A
-        bcc  .354
+        bcc  .366
         inc  $18
-.354:
+.366:
         asl  $18
         rol  $1A
-        bcc  .355
+        bcc  .367
         inc  $18
-.355:
+.367:
         asl  $18
         rol  $1A
-        bcc  .356
+        bcc  .368
         inc  $18
-.356:
+.368:
         asl  $18
         rol  $1A
-        bcc  .357
+        bcc  .369
         inc  $18
-.357:
+.369:
 
 ; 06DF6  add.l d0,d6
         lda  $18
@@ -35319,10 +35413,10 @@ L_06E42:
 ; 06E46  cmp.l d1,d2
         lda  $0A
         cmp  $06
-        bne  .358
+        bne  .370
         lda  $08
         cmp  $04
-.358:
+.370:
 
 ; 06E48  bcs.b $6e4e
         bcc  L_06E4E
@@ -35433,9 +35527,9 @@ L_06E74:
         clc
         adc  #$0002
         sta  $20
-        bcc  .359
+        bcc  .371
         inc  $22
-.359:
+.371:
 
 ; 06E76  rts.w 
         rtl
@@ -35447,9 +35541,9 @@ L_06E78:
         clc
         adc  #$FFFE
         sta  $20
-        bcs  .360
+        bcs  .372
         dec  $22
-.360:
+.372:
 
 ; 06E7A  rts.w 
         rtl
@@ -35461,9 +35555,9 @@ L_06E7C:
         clc
         adc  #$0080
         sta  $20
-        bcc  .361
+        bcc  .373
         inc  $22
-.361:
+.373:
 
 ; 06E80  rts.w 
         rtl
@@ -35617,9 +35711,9 @@ L_06EE2:
         clc
         adc  #$0004
         sta  $20
-        bcc  .362
+        bcc  .374
         inc  $22
-.362:
+.374:
         ldy  #$0002
         lda  $00
         sta  [$44],y
@@ -35930,9 +36024,9 @@ L_07224:
         clc
         adc  #$0001
         sta  $20
-        bcc  .363
+        bcc  .375
         inc  $22
-.363:
+.375:
         sep  #$20
         lda  [$40]
         sta  $00
@@ -35972,9 +36066,9 @@ L_07238:
         clc
         adc  #$0002
         sta  $24
-        bcc  .364
+        bcc  .376
         inc  $26
-.364:
+.376:
         lda  $00
         sta  [$44]
 
@@ -36008,9 +36102,9 @@ L_07244:
         clc
         adc  #$FFFF
         sta  $20
-        bcs  .365
+        bcs  .377
         dec  $22
-.365:
+.377:
 
 ; 07246  move.b #$ff,$ffec2c
         sep  #$20
@@ -36267,12 +36361,12 @@ L_072E2:
 L_072F8:
 
 ; 072F8  bge.w $739a
-        bvs  .367
+        bvs  .379
         bpl  L_0739A
-        bra  .366
-.367:
+        bra  .378
+.379:
         bmi  L_0739A
-.366:
+.378:
 
 ; 072FC  addq.b #$1,34(a6)
         ldx  $38
@@ -36343,9 +36437,9 @@ L_0731A:
         clc
         adc  #$0001
         sta  $20
-        bcc  .368
+        bcc  .380
         inc  $22
-.368:
+.380:
         sep  #$20
         lda  [$40]
         sta  $00
@@ -36365,16 +36459,16 @@ L_07326:
         sta  $24
         php
         lda  $00
-        bpl  .369
+        bpl  .381
         plp
         lda  $26
         adc  #$FFFF
-        bra  .370
-.369:
+        bra  .382
+.381:
         plp
         lda  $26
         adc  #$0000
-.370:
+.382:
         sta  $26
 
 ; 07328  lsl.w #$2,d0
@@ -36406,9 +36500,9 @@ L_07326:
         clc
         adc  #$0001
         sta  $20
-        bcc  .371
+        bcc  .383
         inc  $22
-.371:
+.383:
         sep  #$20
         lda  [$40]
         sta  $04
@@ -36432,16 +36526,16 @@ L_07326:
         sta  $24
         php
         lda  $04
-        bpl  .372
+        bpl  .384
         plp
         lda  $26
         adc  #$FFFF
-        bra  .373
-.372:
+        bra  .385
+.384:
         plp
         lda  $26
         adc  #$0000
-.373:
+.385:
         sta  $26
 
 ; 0733A  lsr.w #$4,d1
@@ -36480,9 +36574,9 @@ L_07344:
         clc
         adc  #$1000
         sta  $24
-        bcc  .374
+        bcc  .386
         inc  $26
-.374:
+.386:
 
 ; 07350  move.l a1,60(a6)
         lda  $24
@@ -36675,16 +36769,16 @@ L_073C0:
         sta  $20
         php
         lda  $00
-        bpl  .375
+        bpl  .387
         plp
         lda  $22
         adc  #$FFFF
-        bra  .376
-.375:
+        bra  .388
+.387:
         plp
         lda  $22
         adc  #$0000
-.376:
+.388:
         sta  $22
 
 ; 073DA  move.l (a0)+,$ffc028
@@ -36697,9 +36791,9 @@ L_073C0:
         clc
         adc  #$0004
         sta  $20
-        bcc  .377
+        bcc  .389
         inc  $22
-.377:
+.389:
         ldy  #$0002
         lda  [$40],y
         sta  $C02A
@@ -36716,9 +36810,9 @@ L_073C0:
         clc
         adc  #$0004
         sta  $20
-        bcc  .378
+        bcc  .390
         inc  $22
-.378:
+.390:
         lda  [$40],y
         sta  $C032
         lda  [$40]
@@ -36734,9 +36828,9 @@ L_073C0:
         clc
         adc  #$0004
         sta  $20
-        bcc  .379
+        bcc  .391
         inc  $22
-.379:
+.391:
         lda  [$40]
         pha
         lda  [$40],y
@@ -36767,9 +36861,9 @@ L_073E8:
         clc
         adc  #$0004
         sta  $20
-        bcc  .380
+        bcc  .392
         inc  $22
-.380:
+.392:
         ldx  $24
         lda  $24
         clc
@@ -36909,13 +37003,13 @@ L_076C0:
         sta  $4C
         lda  $0C
         cpy  #$0000
-        beq  .382
-.381:
+        beq  .394
+.393:
         lsr  $4C
         ror
         dey
-        bne  .381
-.382:
+        bne  .393
+.394:
         and  #$0001
         stp
         ; fim 
@@ -37615,12 +37709,12 @@ L_0796C:
         sbc  $08
 
 ; 07976  blt.b $7998
-        bvs  .384
+        bvs  .396
         bmi  L_07998
-        bra  .383
-.384:
+        bra  .395
+.396:
         bpl  L_07998
-.383:
+.395:
 
 ; 07978  cmp.w d3,d1
         lda  $04
@@ -37628,13 +37722,13 @@ L_0796C:
         sbc  $0C
 
 ; 0797A  bgt.b $7998
-        beq  .385
-        bvs  .386
+        beq  .397
+        bvs  .398
         bpl  L_07998
-        bra  .385
-.386:
+        bra  .397
+.398:
         bmi  L_07998
-.385:
+.397:
 
 ; 0797C  jsr.w $37c4
         jsl  L_037C4
@@ -38010,9 +38104,9 @@ L_07A58:
         clc
         adc  #$0040
         sta  $20
-        bcc  .387
+        bcc  .399
         inc  $22
-.387:
+.399:
 
 ; 07A60  bsr.w $7b0e
         jsl  L_07B0E
@@ -38062,9 +38156,9 @@ L_07A70:
         clc
         adc  #$FFC0
         sta  $20
-        bcs  .388
+        bcs  .400
         dec  $22
-.388:
+.400:
 
 ; 07A78  bsr.w $7b0e
         jsl  L_07B0E
@@ -38133,9 +38227,9 @@ L_07A9A:
         clc
         adc  #$FFFF
         sta  $20
-        bcs  .389
+        bcs  .401
         dec  $22
-.389:
+.401:
 
 ; 07A9C  subq.w #$8,d0
         lda  $00
@@ -38231,9 +38325,9 @@ L_07AC0:
         clc
         adc  #$0001
         sta  $20
-        bcc  .390
+        bcc  .402
         inc  $22
-.390:
+.402:
 
 ; 07ACA  addq.w #$8,d0
         lda  $00
@@ -38352,16 +38446,16 @@ L_07B02:
         sta  $20
         php
         lda  $04
-        bpl  .391
+        bpl  .403
         plp
         lda  $22
         adc  #$FFFF
-        bra  .392
-.391:
+        bra  .404
+.403:
         plp
         lda  $22
         adc  #$0000
-.392:
+.404:
         sta  $22
 L_07B0E:
 
@@ -40352,25 +40446,25 @@ L_0813C:
         sta  $08
         ldy  #$0000
         ora  #$0000
-        bpl  .393
+        bpl  .405
         dey
-.393:
+.405:
         sty  $0A
         pla
         sta  $0C
         ldy  #$0000
         ora  #$0000
-        bpl  .394
+        bpl  .406
         dey
-.394:
+.406:
         sty  $0E
         pla
         sta  $10
         ldy  #$0000
         ora  #$0000
-        bpl  .395
+        bpl  .407
         dey
-.395:
+.407:
         sty  $12
 
 ; 08140  move.l $ffec14,d1
@@ -40420,21 +40514,21 @@ L_08162:
 ; 08164  ror.w #$4,d1
         lda  $04
         lsr
-        bcc  .396
+        bcc  .408
         ora  #$8000
-.396:
+.408:
         lsr
-        bcc  .397
+        bcc  .409
         ora  #$8000
-.397:
+.409:
         lsr
-        bcc  .398
+        bcc  .410
         ora  #$8000
-.398:
+.410:
         lsr
-        bcc  .399
+        bcc  .411
         ora  #$8000
-.399:
+.411:
         sta  $04
 
 ; 08166  swap.w d0
@@ -40795,9 +40889,9 @@ L_083A8:
         clc
         adc  #$0100
         sta  $28
-        bcc  .400
+        bcc  .412
         inc  $2A
-.400:
+.412:
 
 ; 083AC  dbra.w d4,$8392
         lda  $10
@@ -41164,9 +41258,9 @@ L_08490:
         beq  L_084AE
 
 ; 0849C  bhi.b $84a4
-        beq  .401
+        beq  .413
         bcc  L_084A4
-.401:
+.413:
 
 ; 0849E  lea.l $9034,a0
         lda  #$9034
@@ -41711,9 +41805,9 @@ L_08640:
 ; 08642  ext.l d0
         ldy  #$0000
         lda  $00
-        bpl  .402
+        bpl  .414
         dey
-.402:
+.414:
         sty  $02
 
 ; 08644  divu.w #$5,d0
@@ -42031,13 +42125,13 @@ L_08734:
         beq  L_0880A
 
 ; 08738  bgt.w $8718
-        beq  .403
-        bvs  .404
+        beq  .415
+        bvs  .416
         bpl  L_08718
-        bra  .403
-.404:
+        bra  .415
+.416:
         bmi  L_08718
-.403:
+.415:
 
 ; 0873C  clr.w 86(a6)
         ldx  $38
@@ -42070,10 +42164,10 @@ L_08750:
 ; 08754  cmpa.l $ffd782,a0
         lda  $20
         cmp  $D784
-        bne  .405
+        bne  .417
         lda  #$0000
         cmp  $D782
-.405:
+.417:
 
 ; 08758  beq.b $8770
         beq  L_08770
@@ -42309,9 +42403,9 @@ L_0880A:
 
 ; 0880E  ror.b #$1,d0
         lsr
-        bcc  .406
+        bcc  .418
         ora  #$80
-.406:
+.418:
         sta  $00
 
 ; 08810  bcs.w $8718
@@ -42355,16 +42449,16 @@ L_0880A:
         sta  $20
         php
         lda  $00
-        bpl  .407
+        bpl  .419
         plp
         lda  $22
         adc  #$FFFF
-        bra  .408
-.407:
+        bra  .420
+.419:
         plp
         lda  $22
         adc  #$0000
-.408:
+.420:
         sta  $22
 
 ; 08826  move.w (a0)+,6(a6)
@@ -42377,9 +42471,9 @@ L_0880A:
         clc
         adc  #$0002
         sta  $20
-        bcc  .409
+        bcc  .421
         inc  $22
-.409:
+.421:
         ldx  $38
         lda  [$40]
         sta  $0006,x
@@ -42601,13 +42695,13 @@ L_088DA:
 L_088F0:
 
 ; 088F0  bgt.w $8718
-        beq  .410
-        bvs  .411
+        beq  .422
+        bvs  .423
         bpl  L_08718
-        bra  .410
-.411:
+        bra  .422
+.423:
         bmi  L_08718
-.410:
+.422:
 
 ; 088F4  beq.w $899e
         beq  L_0899E
@@ -42897,10 +42991,10 @@ L_089D2:
 ; 089E0  cmpi.l #$88da,2(a6)
         lda  $0004,x
         cmp  #$88DA
-        bne  .412
+        bne  .424
         lda  $0002,x
         cmp  #$0000
-.412:
+.424:
 
 ; 089E8  beq.b $89fe
         beq  L_089FE
@@ -43426,33 +43520,33 @@ L_08B8C:
         sta  $08
         ldy  #$0000
         ora  #$0000
-        bpl  .413
+        bpl  .425
         dey
-.413:
+.425:
         sty  $0A
         pla
         sta  $0C
         ldy  #$0000
         ora  #$0000
-        bpl  .414
+        bpl  .426
         dey
-.414:
+.426:
         sty  $0E
         pla
         sta  $10
         ldy  #$0000
         ora  #$0000
-        bpl  .415
+        bpl  .427
         dey
-.415:
+.427:
         sty  $12
         pla
         sta  $1C
         ldy  #$0000
         ora  #$0000
-        bpl  .416
+        bpl  .428
         dey
-.416:
+.428:
         sty  $1E
 
 ; 08B90  move.l $ffec14,d1
@@ -43470,21 +43564,21 @@ L_08B8C:
 ; 08B96  ror.w #$4,d1
         lda  $04
         lsr
-        bcc  .417
+        bcc  .429
         ora  #$8000
-.417:
+.429:
         lsr
-        bcc  .418
+        bcc  .430
         ora  #$8000
-.418:
+.430:
         lsr
-        bcc  .419
+        bcc  .431
         ora  #$8000
-.419:
+.431:
         lsr
-        bcc  .420
+        bcc  .432
         ora  #$8000
-.420:
+.432:
         sta  $04
 
 ; 08B98  swap.w d0
@@ -43689,21 +43783,21 @@ L_08C26:
 L_08C2C:
 
 ; 08C2C  blt.w $8704
-        bvs  .422
+        bvs  .434
         bmi  L_08704
-        bra  .421
-.422:
+        bra  .433
+.434:
         bpl  L_08704
-.421:
+.433:
 
 ; 08C30  bgt.w $8718
-        beq  .423
-        bvs  .424
+        beq  .435
+        bvs  .436
         bpl  L_08718
-        bra  .423
-.424:
+        bra  .435
+.436:
         bmi  L_08718
-.423:
+.435:
 
 ; 08C34  addq.w #$1,48(a6)
         ldx  $38
@@ -43761,12 +43855,12 @@ L_08C4A:
 ; 08C62  ble.b $8c72
         rep  #$20
         beq  L_08C72
-        bvs  .426
+        bvs  .438
         bmi  L_08C72
-        bra  .425
-.426:
+        bra  .437
+.438:
         bpl  L_08C72
-.425:
+.437:
 
 ; 08C64  subq.b #$1,d0
         sep  #$20
@@ -44688,9 +44782,9 @@ L_08F72:
         clc
         adc  #$FFFE
         sta  $20
-        bcs  .427
+        bcs  .439
         dec  $22
-.427:
+.439:
         lda  $20
         sta  $40
         ldx  $22
@@ -44702,16 +44796,16 @@ L_08F72:
         sta  $20
         php
         lda  [$40]
-        bpl  .428
+        bpl  .440
         plp
         lda  $22
         adc  #$FFFF
-        bra  .429
-.428:
+        bra  .441
+.440:
         plp
         lda  $22
         adc  #$0000
-.429:
+.441:
         sta  $22
 
 ; 08F78  move.l a0,40(a6)
@@ -46015,21 +46109,21 @@ L_09678:
 
 ; 09686  bgt.b $96a4
         rep  #$20
-        beq  .430
-        bvs  .431
+        beq  .442
+        bvs  .443
         bpl  L_096A4
-        bra  .430
-.431:
+        bra  .442
+.443:
         bmi  L_096A4
-.430:
+.442:
 
 ; 09688  blt.b $969a
-        bvs  .433
+        bvs  .445
         bmi  L_0969A
-        bra  .432
-.433:
+        bra  .444
+.445:
         bpl  L_0969A
-.432:
+.444:
 
 ; 0968A  addq.b #$1,64(a6)
         sep  #$20
@@ -47872,12 +47966,12 @@ L_09E50:
         tay
         lda  #$0001
         cpy  #$0000
-        beq  .435
-.434:
+        beq  .447
+.446:
         asl
         dey
-        bne  .434
-.435:
+        bne  .446
+.447:
         sta  $4E
         lda  $20
         clc
@@ -47941,9 +48035,9 @@ L_09E78:
         clc
         adc  #$0002
         sta  $20
-        bcc  .436
+        bcc  .448
         inc  $22
-.436:
+.448:
         lda  [$40]
         sta  $00
 
@@ -47963,9 +48057,9 @@ L_09E78:
         clc
         adc  #$0002
         sta  $20
-        bcc  .437
+        bcc  .449
         inc  $22
-.437:
+.449:
         lda  [$40]
         sta  $00
 
@@ -47989,9 +48083,9 @@ L_09E78:
         clc
         adc  #$0002
         sta  $20
-        bcc  .438
+        bcc  .450
         inc  $22
-.438:
+.450:
         lda  [$40]
         sta  $08
 
@@ -48005,9 +48099,9 @@ L_09E78:
         clc
         adc  #$0002
         sta  $20
-        bcc  .439
+        bcc  .451
         inc  $22
-.439:
+.451:
         lda  [$40]
         sta  $1C
 L_09E90:
@@ -48033,9 +48127,9 @@ L_09E94:
         clc
         adc  #$0002
         sta  $20
-        bcc  .440
+        bcc  .452
         inc  $22
-.440:
+.452:
         lda  [$40]
         sta  $00
 
@@ -48407,12 +48501,12 @@ L_0A668:
         tay
         lda  #$0001
         cpy  #$0000
-        beq  .442
-.441:
+        beq  .454
+.453:
         asl
         dey
-        bne  .441
-.442:
+        bne  .453
+.454:
         sta  $4E
         lda  $20
         clc
@@ -48484,16 +48578,16 @@ L_0A698:
         sta  $24
         php
         lda  $04
-        bpl  .443
+        bpl  .455
         plp
         lda  $26
         adc  #$FFFF
-        bra  .444
-.443:
+        bra  .456
+.455:
         plp
         lda  $26
         adc  #$0000
-.444:
+.456:
         sta  $26
 
 ; 0A69C  moveq.l #$7,d2
@@ -48517,9 +48611,9 @@ L_0A69E:
         clc
         adc  #$0001
         sta  $24
-        bcc  .445
+        bcc  .457
         inc  $26
-.445:
+.457:
         sep  #$20
         lda  [$40]
         sta  $04
@@ -48541,9 +48635,9 @@ L_0A69E:
         clc
         adc  #$0002
         sta  $20
-        bcc  .446
+        bcc  .458
         inc  $22
-.446:
+.458:
         lda  $04
         sta  [$44]
 
@@ -48587,12 +48681,12 @@ L_0A6AC:
         tay
         lda  #$0001
         cpy  #$0000
-        beq  .448
-.447:
+        beq  .460
+.459:
         asl
         dey
-        bne  .447
-.448:
+        bne  .459
+.460:
         sta  $4E
         lda  $20
         clc
@@ -49289,9 +49383,9 @@ L_0A8C8:
         rep  #$20
         lda  $04
         lsr
-        bcc  .449
+        bcc  .461
         ora  #$8000
-.449:
+.461:
         sta  $04
 
 ; 0A8EE  move.w d0,d2
@@ -49322,16 +49416,16 @@ L_0A902:
 ; 0A902  ror.w #$1,d0
         lda  $00
         lsr
-        bcc  .450
+        bcc  .462
         ora  #$8000
-.450:
+.462:
         sta  $00
 
 ; 0A904  ror.w #$1,d0
         lsr
-        bcc  .451
+        bcc  .463
         ora  #$8000
-.451:
+.463:
         sta  $00
 
 ; 0A906  bcc.b $a910
@@ -51757,12 +51851,12 @@ L_0AFA2:
 
 ; 0AFA6  ble.b $afb8
         beq  L_0AFB8
-        bvs  .453
+        bvs  .465
         bmi  L_0AFB8
-        bra  .452
-.453:
+        bra  .464
+.465:
         bpl  L_0AFB8
-.452:
+.464:
 
 ; 0AFA8  move.w d0,16(a6)
         lda  $00
@@ -51816,12 +51910,12 @@ L_0AFC8:
         sbc  $0010,x
 
 ; 0AFCC  bge.b $afdc
-        bvs  .455
+        bvs  .467
         bpl  L_0AFDC
-        bra  .454
-.455:
+        bra  .466
+.467:
         bmi  L_0AFDC
-.454:
+.466:
 
 ; 0AFCE  move.w d0,16(a6)
         lda  $00
@@ -51872,9 +51966,9 @@ L_0AFDC:
 ; 0AFF4  ext.l d0
         ldy  #$0000
         lda  $00
-        bpl  .456
+        bpl  .468
         dey
-.456:
+.468:
         sty  $02
 
 ; 0AFF6  divs.w #$3,d0
@@ -51948,16 +52042,16 @@ L_0B014:
         sta  $20
         php
         lda  $00
-        bpl  .457
+        bpl  .469
         plp
         lda  $22
         adc  #$FFFF
-        bra  .458
-.457:
+        bra  .470
+.469:
         plp
         lda  $22
         adc  #$0000
-.458:
+.470:
         sta  $22
 
 ; 0B026  tst.w (a0)
@@ -52077,16 +52171,16 @@ L_0B046:
         sta  $20
         php
         lda  $00
-        bpl  .459
+        bpl  .471
         plp
         lda  $22
         adc  #$FFFF
-        bra  .460
-.459:
+        bra  .472
+.471:
         plp
         lda  $22
         adc  #$0000
-.460:
+.472:
         sta  $22
 
 ; 0B066  add.w d0,d0
@@ -52102,16 +52196,16 @@ L_0B046:
         sta  $20
         php
         lda  $00
-        bpl  .461
+        bpl  .473
         plp
         lda  $22
         adc  #$FFFF
-        bra  .462
-.461:
+        bra  .474
+.473:
         plp
         lda  $22
         adc  #$0000
-.462:
+.474:
         sta  $22
 
 ; 0B06A  move.l (a0)+,40(a6)
@@ -52124,9 +52218,9 @@ L_0B046:
         clc
         adc  #$0004
         sta  $20
-        bcc  .463
+        bcc  .475
         inc  $22
-.463:
+.475:
         ldx  $38
         ldy  #$0002
         lda  [$40],y
@@ -52144,9 +52238,9 @@ L_0B046:
         clc
         adc  #$0002
         sta  $20
-        bcc  .464
+        bcc  .476
         inc  $22
-.464:
+.476:
         ldx  $38
         lda  [$40]
         sta  $002C,x
@@ -52161,9 +52255,9 @@ L_0B046:
         clc
         adc  #$0002
         sta  $20
-        bcc  .465
+        bcc  .477
         inc  $22
-.465:
+.477:
         ldx  $38
         lda  [$40]
         sta  $0030,x
@@ -52178,9 +52272,9 @@ L_0B046:
         clc
         adc  #$0002
         sta  $20
-        bcc  .466
+        bcc  .478
         inc  $22
-.466:
+.478:
         ldx  $38
         lda  [$40]
         sta  $0034,x
@@ -52196,9 +52290,9 @@ L_0B046:
         clc
         adc  #$0001
         sta  $20
-        bcc  .467
+        bcc  .479
         inc  $22
-.467:
+.479:
         ldx  $38
         sep  #$20
         lda  [$40]
@@ -52981,17 +53075,17 @@ L_0B31E:
         sta  $18
         ldy  #$0000
         ora  #$0000
-        bpl  .468
+        bpl  .480
         dey
-.468:
+.480:
         sty  $1A
         pla
         sta  $1C
         ldy  #$0000
         ora  #$0000
-        bpl  .469
+        bpl  .481
         dey
-.469:
+.481:
         sty  $1E
 
 ; 0B322  lea.l 64(a6),a6
@@ -54728,16 +54822,16 @@ L_0B940:
         sta  $20
         php
         lda  $00
-        bpl  .470
+        bpl  .482
         plp
         lda  $22
         adc  #$FFFF
-        bra  .471
-.470:
+        bra  .483
+.482:
         plp
         lda  $22
         adc  #$0000
-.471:
+.483:
         sta  $22
 
 ; 0B97A  addq.l #$4,a0
@@ -54745,9 +54839,9 @@ L_0B940:
         clc
         adc  #$0004
         sta  $20
-        bcc  .472
+        bcc  .484
         inc  $22
-.472:
+.484:
 
 ; 0B97C  move.w (a0)+,44(a6)
         lda  $20
@@ -54759,9 +54853,9 @@ L_0B940:
         clc
         adc  #$0002
         sta  $20
-        bcc  .473
+        bcc  .485
         inc  $22
-.473:
+.485:
         ldx  $38
         lda  [$40]
         sta  $002C,x
@@ -54875,16 +54969,16 @@ L_0B9B4:
         sta  $20
         php
         lda  $00
-        bpl  .474
+        bpl  .486
         plp
         lda  $22
         adc  #$FFFF
-        bra  .475
-.474:
+        bra  .487
+.486:
         plp
         lda  $22
         adc  #$0000
-.475:
+.487:
         sta  $22
 
 ; 0B9CE  move.w (a0)+,d0
@@ -54897,9 +54991,9 @@ L_0B9B4:
         clc
         adc  #$0002
         sta  $20
-        bcc  .476
+        bcc  .488
         inc  $22
-.476:
+.488:
         lda  [$40]
         sta  $00
 
@@ -54913,26 +55007,26 @@ L_0B9B4:
         clc
         adc  #$0002
         sta  $20
-        bcc  .477
+        bcc  .489
         inc  $22
-.477:
+.489:
         lda  [$40]
         sta  $04
 
 ; 0B9D2  ext.l d0
         ldy  #$0000
         lda  $00
-        bpl  .478
+        bpl  .490
         dey
-.478:
+.490:
         sty  $02
 
 ; 0B9D4  ext.l d1
         ldy  #$0000
         lda  $04
-        bpl  .479
+        bpl  .491
         dey
-.479:
+.491:
         sty  $06
 
 ; 0B9D6  lsl.l #$8,d0
@@ -55283,16 +55377,16 @@ L_0BAD4:
         sta  $20
         php
         lda  $00
-        bpl  .480
+        bpl  .492
         plp
         lda  $22
         adc  #$FFFF
-        bra  .481
-.480:
+        bra  .493
+.492:
         plp
         lda  $22
         adc  #$0000
-.481:
+.493:
         sta  $22
 
 ; 0BAF0  move.w (a0)+,6(a6)
@@ -55305,9 +55399,9 @@ L_0BAD4:
         clc
         adc  #$0002
         sta  $20
-        bcc  .482
+        bcc  .494
         inc  $22
-.482:
+.494:
         ldx  $38
         lda  [$40]
         sta  $0006,x
@@ -55322,9 +55416,9 @@ L_0BAD4:
         clc
         adc  #$0002
         sta  $20
-        bcc  .483
+        bcc  .495
         inc  $22
-.483:
+.495:
         lda  [$40]
         sta  $00
 
@@ -55338,9 +55432,9 @@ L_0BAD4:
         clc
         adc  #$0002
         sta  $20
-        bcc  .484
+        bcc  .496
         inc  $22
-.484:
+.496:
         lda  [$40]
         sta  $04
 
@@ -55354,26 +55448,26 @@ L_0BAD4:
         clc
         adc  #$0002
         sta  $20
-        bcc  .485
+        bcc  .497
         inc  $22
-.485:
+.497:
         lda  [$40]
         sta  $08
 
 ; 0BAFA  ext.l d0
         ldy  #$0000
         lda  $00
-        bpl  .486
+        bpl  .498
         dey
-.486:
+.498:
         sty  $02
 
 ; 0BAFC  ext.l d1
         ldy  #$0000
         lda  $04
-        bpl  .487
+        bpl  .499
         dey
-.487:
+.499:
         sty  $06
 
 ; 0BAFE  lsl.l #$8,d0
@@ -55444,13 +55538,13 @@ L_0BB14:
         and  #$003F
         tay
         cpy  #$0000
-        beq  .489
-.488:
+        beq  .501
+.500:
         asl  $00
         rol  $02
         dey
-        bne  .488
-.489:
+        bne  .500
+.501:
 
 ; 0BB1E  add.l d0,24(a6)
         lda  $001A,x
@@ -56090,9 +56184,9 @@ L_0BD54:
         clc
         adc  #$0003
         sta  $20
-        bcc  .490
+        bcc  .502
         inc  $22
-.490:
+.502:
 
 ; 0BD78  bsr.w $be10
         jsl  L_0BE10
@@ -56116,9 +56210,9 @@ L_0BD7E:
         clc
         adc  #$0002
         sta  $20
-        bcc  .491
+        bcc  .503
         inc  $22
-.491:
+.503:
         lda  $00
         cmp  [$40]
 
@@ -56145,9 +56239,9 @@ L_0BD8A:
         clc
         adc  #$0001
         sta  $20
-        bcc  .492
+        bcc  .504
         inc  $22
-.492:
+.504:
         ldx  $38
         sep  #$20
         lda  [$40]
@@ -56179,9 +56273,9 @@ L_0BD8E:
         clc
         adc  #$0001
         sta  $20
-        bcc  .493
+        bcc  .505
         inc  $22
-.493:
+.505:
         sep  #$20
         lda  [$40]
         sta  $00
@@ -56203,9 +56297,9 @@ L_0BD8E:
         clc
         adc  #$0002
         sta  $20
-        bcc  .494
+        bcc  .506
         inc  $22
-.494:
+.506:
         lda  [$40]
         sta  $00
 
@@ -56219,9 +56313,9 @@ L_0BD8E:
         clc
         adc  #$0002
         sta  $20
-        bcc  .495
+        bcc  .507
         inc  $22
-.495:
+.507:
         lda  [$40]
         sta  $04
 
@@ -56236,9 +56330,9 @@ L_0BD8E:
         clc
         adc  #$0001
         sta  $20
-        bcc  .496
+        bcc  .508
         inc  $22
-.496:
+.508:
         sep  #$20
         lda  [$40]
         sta  $08
@@ -56255,9 +56349,9 @@ L_0BD8E:
         clc
         adc  #$0001
         sta  $20
-        bcc  .497
+        bcc  .509
         inc  $22
-.497:
+.509:
         sep  #$20
         lda  [$40]
         sta  $0C
@@ -56274,9 +56368,9 @@ L_0BD8E:
         clc
         adc  #$0001
         sta  $20
-        bcc  .498
+        bcc  .510
         inc  $22
-.498:
+.510:
         sep  #$20
         lda  [$40]
         sta  $10
@@ -56293,9 +56387,9 @@ L_0BD8E:
         clc
         adc  #$0001
         sta  $20
-        bcc  .499
+        bcc  .511
         inc  $22
-.499:
+.511:
         sep  #$20
         lda  [$40]
         sta  $14
@@ -56522,16 +56616,16 @@ L_0BE10:
         sta  $20
         php
         lda  $00
-        bpl  .500
+        bpl  .512
         plp
         lda  $22
         adc  #$FFFF
-        bra  .501
-.500:
+        bra  .513
+.512:
         plp
         lda  $22
         adc  #$0000
-.501:
+.513:
         sta  $22
 
 ; 0BE20  rts.w 
@@ -56579,9 +56673,9 @@ L_0BE22:
         clc
         adc  #$0003
         sta  $20
-        bcc  .502
+        bcc  .514
         inc  $22
-.502:
+.514:
 
 ; 0BE46  bsr.w $beb0
         jsl  L_0BEB0
@@ -56605,9 +56699,9 @@ L_0BE4C:
         clc
         adc  #$0002
         sta  $20
-        bcc  .503
+        bcc  .515
         inc  $22
-.503:
+.515:
         lda  $00
         cmp  [$40]
 
@@ -56634,9 +56728,9 @@ L_0BE58:
         clc
         adc  #$0001
         sta  $20
-        bcc  .504
+        bcc  .516
         inc  $22
-.504:
+.516:
         ldx  $38
         sep  #$20
         lda  [$40]
@@ -56668,9 +56762,9 @@ L_0BE5C:
         clc
         adc  #$0001
         sta  $20
-        bcc  .505
+        bcc  .517
         inc  $22
-.505:
+.517:
         sep  #$20
         lda  [$40]
         sta  $00
@@ -56692,9 +56786,9 @@ L_0BE5C:
         clc
         adc  #$0002
         sta  $20
-        bcc  .506
+        bcc  .518
         inc  $22
-.506:
+.518:
         lda  [$40]
         sta  $00
 
@@ -56708,9 +56802,9 @@ L_0BE5C:
         clc
         adc  #$0002
         sta  $20
-        bcc  .507
+        bcc  .519
         inc  $22
-.507:
+.519:
         lda  [$40]
         sta  $04
 
@@ -56831,16 +56925,16 @@ L_0BEBA:
         sta  $20
         php
         lda  $00
-        bpl  .508
+        bpl  .520
         plp
         lda  $22
         adc  #$FFFF
-        bra  .509
-.508:
+        bra  .521
+.520:
         plp
         lda  $22
         adc  #$0000
-.509:
+.521:
         sta  $22
 
 ; 0BEBC  rts.w 
@@ -56897,9 +56991,9 @@ L_0BEBE:
         clc
         adc  #$0002
         sta  $20
-        bcc  .510
+        bcc  .522
         inc  $22
-.510:
+.522:
         lda  [$40]
         sta  $00
 
@@ -56961,16 +57055,16 @@ L_0BEFA:
         sta  $20
         php
         lda  $00
-        bpl  .511
+        bpl  .523
         plp
         lda  $22
         adc  #$FFFF
-        bra  .512
-.511:
+        bra  .524
+.523:
         plp
         lda  $22
         adc  #$0000
-.512:
+.524:
         sta  $22
 
 ; 0BF04  bclr.b #$0,(a6)
@@ -56990,9 +57084,9 @@ L_0BEFA:
         clc
         adc  #$0002
         sta  $20
-        bcc  .513
+        bcc  .525
         inc  $22
-.513:
+.525:
         lda  [$40]
         sta  $00
 
@@ -57007,9 +57101,9 @@ L_0BEFA:
         clc
         adc  #$0001
         sta  $20
-        bcc  .514
+        bcc  .526
         inc  $22
-.514:
+.526:
         sep  #$20
         lda  [$40]
         sta  $04
@@ -57026,9 +57120,9 @@ L_0BEFA:
         clc
         adc  #$0001
         sta  $20
-        bcc  .515
+        bcc  .527
         inc  $22
-.515:
+.527:
         sep  #$20
         lda  [$40]
         sta  $08
@@ -57264,9 +57358,9 @@ L_0BFB0:
         cmp  $ED32
 
 ; 0BFB8  bhi.b $bfe2
-        beq  .516
+        beq  .528
         bcs  L_0BFE2
-.516:
+.528:
 
 ; 0BFBA  tst.w $ffed5a
         lda  $ED5A
@@ -57408,21 +57502,21 @@ L_0C024:
         rep  #$20
         lda  $00
         lsr
-        bcc  .517
+        bcc  .529
         ora  #$8000
-.517:
+.529:
         lsr
-        bcc  .518
+        bcc  .530
         ora  #$8000
-.518:
+.530:
         lsr
-        bcc  .519
+        bcc  .531
         ora  #$8000
-.519:
+.531:
         lsr
-        bcc  .520
+        bcc  .532
         ora  #$8000
-.520:
+.532:
         sta  $00
 L_0C030:
 
@@ -58190,9 +58284,9 @@ L_0C274:
         clc
         adc  #$0002
         sta  $34
-        bcc  .521
+        bcc  .533
         inc  $36
-.521:
+.533:
         lda  $00
         cmp  [$40]
 
@@ -58277,9 +58371,9 @@ L_0C2AC:
         clc
         adc  #$0002
         sta  $34
-        bcc  .522
+        bcc  .534
         inc  $36
-.522:
+.534:
         ldx  $38
         lda  [$40]
         sta  $0010,x
@@ -58294,9 +58388,9 @@ L_0C2AC:
         clc
         adc  #$0002
         sta  $34
-        bcc  .523
+        bcc  .535
         inc  $36
-.523:
+.535:
         ldx  $38
         lda  [$40]
         sta  $0014,x
@@ -58311,9 +58405,9 @@ L_0C2AC:
         clc
         adc  #$0002
         sta  $34
-        bcc  .524
+        bcc  .536
         inc  $36
-.524:
+.536:
         ldx  $38
         lda  [$40]
         sta  $0074,x
@@ -58381,9 +58475,9 @@ L_0C2D8:
         clc
         adc  #$0004
         sta  $20
-        bcc  .525
+        bcc  .537
         inc  $22
-.525:
+.537:
         ldy  #$0002
         lda  $04
         sta  [$44],y
@@ -58489,16 +58583,16 @@ L_0C30C:
         sta  $30
         php
         lda  $00
-        bpl  .526
+        bpl  .538
         plp
         lda  $32
         adc  #$FFFF
-        bra  .527
-.526:
+        bra  .539
+.538:
         plp
         lda  $32
         adc  #$0000
-.527:
+.539:
         sta  $32
 
 ; 0C322  clr.l (a4)
@@ -58596,9 +58690,9 @@ L_0C348:
         clc
         adc  #$0006
         sta  $20
-        bcc  .528
+        bcc  .540
         inc  $22
-.528:
+.540:
 
 ; 0C350  bra.b $c348
         bra  L_0C348
@@ -58983,9 +59077,9 @@ L_0C45C:
         cmp  $0018,x
 
 ; 0C460  bhi.w $c4fc
-        beq  .529
+        beq  .541
         bcs  L_0C4FC
-.529:
+.541:
 
 ; 0C464  cmp.w 86(a6),d1
         cmp  $0056,x
@@ -59147,16 +59241,16 @@ L_0C4C4:
         sta  $20
         php
         lda  $00
-        bpl  .530
+        bpl  .542
         plp
         lda  $22
         adc  #$FFFF
-        bra  .531
-.530:
+        bra  .543
+.542:
         plp
         lda  $22
         adc  #$0000
-.531:
+.543:
         sta  $22
 
 ; 0C4DA  adda.w d1,a0
@@ -59166,16 +59260,16 @@ L_0C4C4:
         sta  $20
         php
         lda  $04
-        bpl  .532
+        bpl  .544
         plp
         lda  $22
         adc  #$FFFF
-        bra  .533
-.532:
+        bra  .545
+.544:
         plp
         lda  $22
         adc  #$0000
-.533:
+.545:
         sta  $22
 
 ; 0C4DC  adda.w d1,a1
@@ -59185,16 +59279,16 @@ L_0C4C4:
         sta  $24
         php
         lda  $04
-        bpl  .534
+        bpl  .546
         plp
         lda  $26
         adc  #$FFFF
-        bra  .535
-.534:
+        bra  .547
+.546:
         plp
         lda  $26
         adc  #$0000
-.535:
+.547:
         sta  $26
 
 ; 0C4DE  adda.w d2,a1
@@ -59204,16 +59298,16 @@ L_0C4C4:
         sta  $24
         php
         lda  $08
-        bpl  .536
+        bpl  .548
         plp
         lda  $26
         adc  #$FFFF
-        bra  .537
-.536:
+        bra  .549
+.548:
         plp
         lda  $26
         adc  #$0000
-.537:
+.549:
         sta  $26
 
 ; 0C4E0  move.w #$ff,d1
@@ -59252,10 +59346,10 @@ L_0C4EA:
 ; 0C4EA  cmpa.l a0,a1
         lda  $24
         cmp  $20
-        bne  .538
+        bne  .550
         lda  $26
         cmp  $22
-.538:
+.550:
 
 ; 0C4EC  beq.b $c4f4
         beq  L_0C4F4
@@ -59265,9 +59359,9 @@ L_0C4EA:
         clc
         adc  #$0040
         sta  $20
-        bcc  .539
+        bcc  .551
         inc  $22
-.539:
+.551:
 
 ; 0C4F2  bra.b $c4e4
         bra  L_0C4E4
@@ -59343,9 +59437,9 @@ L_0C516:
         cmp  $0018,x
 
 ; 0C51A  bhi.b $c594
-        beq  .540
+        beq  .552
         bcs  L_0C594
-.540:
+.552:
 
 ; 0C51C  cmp.w 86(a6),d1
         cmp  $0056,x
@@ -59733,9 +59827,9 @@ L_0C60A:
         clc
         adc  #$0002
         sta  $24
-        bcc  .541
+        bcc  .553
         inc  $26
-.541:
+.553:
 
 ; 0C614  dbra.w d4,$c5f0
         lda  $10
@@ -59790,9 +59884,9 @@ L_0C62A:
         clc
         adc  #$0001
         sta  $20
-        bcc  .542
+        bcc  .554
         inc  $22
-.542:
+.554:
         sep  #$20
         lda  [$40]
         sta  $00
@@ -59964,9 +60058,9 @@ L_0C678:
         clc
         adc  #$0004
         sta  $24
-        bcc  .543
+        bcc  .555
         inc  $26
-.543:
+.555:
 
 ; 0C682  dbra.w d0,$c672
         lda  $00
@@ -60020,9 +60114,9 @@ L_0C692:
         clc
         adc  #$0004
         sta  $24
-        bcc  .544
+        bcc  .556
         inc  $26
-.544:
+.556:
 
 ; 0C69C  dbra.w d0,$c68c
         lda  $00
@@ -60158,9 +60252,9 @@ L_0C6E0:
 
 ; 0C706  ror.w #$1,d0
         lsr
-        bcc  .545
+        bcc  .557
         ora  #$8000
-.545:
+.557:
         sta  $00
 
 ; 0C708  andi.w #$7,d0
@@ -60486,16 +60580,16 @@ L_0C7CE:
         sta  $20
         php
         lda  $08
-        bpl  .546
+        bpl  .558
         plp
         lda  $22
         adc  #$FFFF
-        bra  .547
-.546:
+        bra  .559
+.558:
         plp
         lda  $22
         adc  #$0000
-.547:
+.559:
         sta  $22
 
 ; 0C7DC  moveq.l #$0,d2
@@ -60522,9 +60616,9 @@ L_0C7E6:
         clc
         adc  #$0002
         sta  $20
-        bcc  .548
+        bcc  .560
         inc  $22
-.548:
+.560:
         lda  [$40]
         sta  $0C
 
@@ -60552,9 +60646,9 @@ L_0C7E6:
         clc
         adc  #$0002
         sta  $20
-        bcc  .549
+        bcc  .561
         inc  $22
-.549:
+.561:
         lda  [$40]
         sta  $0C
 
@@ -60584,9 +60678,9 @@ L_0C7E6:
         clc
         adc  #$0002
         sta  $20
-        bcc  .550
+        bcc  .562
         inc  $22
-.550:
+.562:
         lda  [$40]
         sta  $0C
 
@@ -60645,16 +60739,16 @@ L_0C7E6:
         sta  $24
         php
         lda  $04
-        bpl  .551
+        bpl  .563
         plp
         lda  $26
         adc  #$FFFF
-        bra  .552
-.551:
+        bra  .564
+.563:
         plp
         lda  $26
         adc  #$0000
-.552:
+.564:
         sta  $26
 
 ; 0C80A  moveq.l #$0,d2
@@ -60698,16 +60792,16 @@ L_0C818:
         sta  $20
         php
         lda  $08
-        bpl  .553
+        bpl  .565
         plp
         lda  $22
         adc  #$FFFF
-        bra  .554
-.553:
+        bra  .566
+.565:
         plp
         lda  $22
         adc  #$0000
-.554:
+.566:
         sta  $22
 
 ; 0C81E  move.w (a0)+,(a1)
@@ -60720,9 +60814,9 @@ L_0C818:
         clc
         adc  #$0002
         sta  $20
-        bcc  .555
+        bcc  .567
         inc  $22
-.555:
+.567:
         lda  $24
         sta  $44
         ldx  $26
@@ -60970,16 +61064,16 @@ L_0C866:
         sta  $28
         php
         lda  $00
-        bpl  .556
+        bpl  .568
         plp
         lda  $2A
         adc  #$FFFF
-        bra  .557
-.556:
+        bra  .569
+.568:
         plp
         lda  $2A
         adc  #$0000
-.557:
+.569:
         sta  $2A
 L_0C888:
 
@@ -61052,16 +61146,16 @@ L_0C890:
         sta  $28
         php
         lda  $00
-        bpl  .558
+        bpl  .570
         plp
         lda  $2A
         adc  #$FFFF
-        bra  .559
-.558:
+        bra  .571
+.570:
         plp
         lda  $2A
         adc  #$0000
-.559:
+.571:
         sta  $2A
 L_0C8A0:
 
@@ -61152,9 +61246,9 @@ L_0C8C6:
         clc
         adc  #$0001
         sta  $24
-        bcc  .560
+        bcc  .572
         inc  $26
-.560:
+.572:
         sep  #$20
         lda  [$40]
         sta  $00
@@ -61199,16 +61293,16 @@ L_0C8C6:
         sta  $24
         php
         lda  $00
-        bpl  .561
+        bpl  .573
         plp
         lda  $26
         adc  #$FFFF
-        bra  .562
-.561:
+        bra  .574
+.573:
         plp
         lda  $26
         adc  #$0000
-.562:
+.574:
         sta  $26
 
 ; 0C8DA  move.w #$400,d0
@@ -61270,9 +61364,9 @@ L_0C8FA:
         clc
         adc  #$0001
         sta  $24
-        bcc  .563
+        bcc  .575
         inc  $26
-.563:
+.575:
         sep  #$20
         lda  [$40]
         sta  $00
@@ -61892,10 +61986,10 @@ L_0CA9A:
 ; 0CAA0  cmp.l 2(a4),d0
         lda  $02
         cmp  $0002,x
-        bne  .564
+        bne  .576
         lda  $00
         cmp  $0004,x
-.564:
+.576:
 
 ; 0CAA4  bcc.b $caac
         bcs  L_0CAAC
@@ -62023,17 +62117,17 @@ L_0CAEA:
         sta  $00
         ldy  #$0000
         ora  #$0000
-        bpl  .565
+        bpl  .577
         dey
-.565:
+.577:
         sty  $02
         pla
         sta  $04
         ldy  #$0000
         ora  #$0000
-        bpl  .566
+        bpl  .578
         dey
-.566:
+.578:
         sty  $06
 
 ; 0CAEE  tst.b d0
@@ -62296,16 +62390,16 @@ L_0CB74:
         sta  $24
         php
         lda  $04
-        bpl  .567
+        bpl  .579
         plp
         lda  $26
         adc  #$FFFF
-        bra  .568
-.567:
+        bra  .580
+.579:
         plp
         lda  $26
         adc  #$0000
-.568:
+.580:
         sta  $26
 
 ; 0CB78  move.w 48(a1),d1
@@ -62448,10 +62542,10 @@ L_0CBA0:
 ; 0CBAA  cmp.l d5,d0
         lda  $02
         cmp  $16
-        bne  .569
+        bne  .581
         lda  $00
         cmp  $14
-.569:
+.581:
 
 ; 0CBAC  bls.b $cbb8
         beq  L_0CBB8
@@ -62490,10 +62584,10 @@ L_0CBB8:
 ; 0CBB8  cmp.l d5,d1
         lda  $06
         cmp  $16
-        bne  .570
+        bne  .582
         lda  $04
         cmp  $14
-.570:
+.582:
 
 ; 0CBBA  bls.b $cbc0
         beq  L_0CBC0
@@ -62570,9 +62664,9 @@ L_0CBE2:
 
 ; 0CBEA  ror.w #$1,d0
         lsr
-        bcc  .571
+        bcc  .583
         ora  #$8000
-.571:
+.583:
         sta  $00
 
 ; 0CBEC  adda.w d0,a0
@@ -62582,16 +62676,16 @@ L_0CBE2:
         sta  $20
         php
         lda  $00
-        bpl  .572
+        bpl  .584
         plp
         lda  $22
         adc  #$FFFF
-        bra  .573
-.572:
+        bra  .585
+.584:
         plp
         lda  $22
         adc  #$0000
-.573:
+.585:
         sta  $22
 
 ; 0CBEE  move.l (a0)+,2(a6)
@@ -62604,9 +62698,9 @@ L_0CBE2:
         clc
         adc  #$0004
         sta  $20
-        bcc  .574
+        bcc  .586
         inc  $22
-.574:
+.586:
         ldx  $38
         ldy  #$0002
         lda  [$40],y
@@ -111729,16 +111823,16 @@ L_1E01A:
         sta  $20
         php
         lda  $18
-        bpl  .575
+        bpl  .587
         plp
         lda  $22
         adc  #$FFFF
-        bra  .576
-.575:
+        bra  .588
+.587:
         plp
         lda  $22
         adc  #$0000
-.576:
+.588:
         sta  $22
 
 ; 1E01E  move.w (a0)+,d0
@@ -111751,9 +111845,9 @@ L_1E01A:
         clc
         adc  #$0002
         sta  $20
-        bcc  .577
+        bcc  .589
         inc  $22
-.577:
+.589:
         lda  [$40]
         sta  $00
 
@@ -111767,9 +111861,9 @@ L_1E01A:
         clc
         adc  #$0002
         sta  $20
-        bcc  .578
+        bcc  .590
         inc  $22
-.578:
+.590:
         lda  [$40]
         sta  $18
 
@@ -115536,16 +115630,16 @@ L_1F408:
         sta  $20
         php
         lda  $18
-        bpl  .579
+        bpl  .591
         plp
         lda  $22
         adc  #$FFFF
-        bra  .580
-.579:
+        bra  .592
+.591:
         plp
         lda  $22
         adc  #$0000
-.580:
+.592:
         sta  $22
 L_1F412:
 
@@ -115559,9 +115653,9 @@ L_1F412:
         clc
         adc  #$0002
         sta  $20
-        bcc  .581
+        bcc  .593
         inc  $22
-.581:
+.593:
         lda  [$40]
         sta  $00
 
@@ -115575,9 +115669,9 @@ L_1F412:
         clc
         adc  #$0002
         sta  $20
-        bcc  .582
+        bcc  .594
         inc  $22
-.582:
+.594:
         lda  [$40]
         sta  $18
 
@@ -119360,16 +119454,16 @@ L_20822:
         sta  $20
         php
         lda  $18
-        bpl  .583
+        bpl  .595
         plp
         lda  $22
         adc  #$FFFF
-        bra  .584
-.583:
+        bra  .596
+.595:
         plp
         lda  $22
         adc  #$0000
-.584:
+.596:
         sta  $22
 
 ; 20824  move.w (a0)+,d0
@@ -119382,9 +119476,9 @@ L_20822:
         clc
         adc  #$0002
         sta  $20
-        bcc  .585
+        bcc  .597
         inc  $22
-.585:
+.597:
         lda  [$40]
         sta  $00
 
@@ -119398,9 +119492,9 @@ L_20822:
         clc
         adc  #$0002
         sta  $20
-        bcc  .586
+        bcc  .598
         inc  $22
-.586:
+.598:
         lda  [$40]
         sta  $18
 
@@ -142584,9 +142678,9 @@ L_2856C:
         clc
         adc  #$0001
         sta  $20
-        bcc  .587
+        bcc  .599
         inc  $22
-.587:
+.599:
         sep  #$20
         lda  [$40]
 
@@ -146081,16 +146175,16 @@ L_2969C:
         sta  $20
         php
         lda  $18
-        bpl  .588
+        bpl  .600
         plp
         lda  $22
         adc  #$FFFF
-        bra  .589
-.588:
+        bra  .601
+.600:
         plp
         lda  $22
         adc  #$0000
-.589:
+.601:
         sta  $22
 
 ; 296A6  move.w (a0)+,d0
@@ -146103,9 +146197,9 @@ L_2969C:
         clc
         adc  #$0002
         sta  $20
-        bcc  .590
+        bcc  .602
         inc  $22
-.590:
+.602:
         lda  [$40]
         sta  $00
 
@@ -146119,9 +146213,9 @@ L_2969C:
         clc
         adc  #$0002
         sta  $20
-        bcc  .591
+        bcc  .603
         inc  $22
-.591:
+.603:
         lda  [$40]
         sta  $18
 
@@ -152253,16 +152347,16 @@ L_2B552:
         sta  $20
         php
         lda  $18
-        bpl  .592
+        bpl  .604
         plp
         lda  $22
         adc  #$FFFF
-        bra  .593
-.592:
+        bra  .605
+.604:
         plp
         lda  $22
         adc  #$0000
-.593:
+.605:
         sta  $22
 
 ; 2B560  move.w (a0)+,68(a6)
@@ -152275,9 +152369,9 @@ L_2B552:
         clc
         adc  #$0002
         sta  $20
-        bcc  .594
+        bcc  .606
         inc  $22
-.594:
+.606:
         ldx  $38
         lda  [$40]
         sta  $0044,x
@@ -153699,9 +153793,9 @@ L_2B9DA:
         clc
         adc  #$0002
         sta  $20
-        bcc  .595
+        bcc  .607
         inc  $22
-.595:
+.607:
 
 ; 2B9DC  dbra.w d0,$2b9d6
         lda  $00
@@ -154225,16 +154319,16 @@ L_2BB60:
         sta  $20
         php
         lda  $18
-        bpl  .596
+        bpl  .608
         plp
         lda  $22
         adc  #$FFFF
-        bra  .597
-.596:
+        bra  .609
+.608:
         plp
         lda  $22
         adc  #$0000
-.597:
+.609:
         sta  $22
 
 ; 2BB70  move.w (a0)+,d1
@@ -154247,9 +154341,9 @@ L_2BB60:
         clc
         adc  #$0002
         sta  $20
-        bcc  .598
+        bcc  .610
         inc  $22
-.598:
+.610:
         lda  [$40]
         sta  $04
 
@@ -155785,16 +155879,16 @@ L_2C608:
         sta  $20
         php
         lda  $18
-        bpl  .599
+        bpl  .611
         plp
         lda  $22
         adc  #$FFFF
-        bra  .600
-.599:
+        bra  .612
+.611:
         plp
         lda  $22
         adc  #$0000
-.600:
+.612:
         sta  $22
 
 ; 2C616  move.w (a0)+,68(a6)
@@ -155807,9 +155901,9 @@ L_2C608:
         clc
         adc  #$0002
         sta  $20
-        bcc  .601
+        bcc  .613
         inc  $22
-.601:
+.613:
         ldx  $38
         lda  [$40]
         sta  $0044,x
@@ -157726,16 +157820,16 @@ L_2CC0E:
         sta  $20
         php
         lda  $18
-        bpl  .602
+        bpl  .614
         plp
         lda  $22
         adc  #$FFFF
-        bra  .603
-.602:
+        bra  .615
+.614:
         plp
         lda  $22
         adc  #$0000
-.603:
+.615:
         sta  $22
 
 ; 2CC1E  move.w (a0)+,d1
@@ -157748,9 +157842,9 @@ L_2CC0E:
         clc
         adc  #$0002
         sta  $20
-        bcc  .604
+        bcc  .616
         inc  $22
-.604:
+.616:
         lda  [$40]
         sta  $04
 
@@ -159323,16 +159417,16 @@ L_2D6C6:
         sta  $20
         php
         lda  $18
-        bpl  .605
+        bpl  .617
         plp
         lda  $22
         adc  #$FFFF
-        bra  .606
-.605:
+        bra  .618
+.617:
         plp
         lda  $22
         adc  #$0000
-.606:
+.618:
         sta  $22
 
 ; 2D6D4  move.w (a0)+,68(a6)
@@ -159345,9 +159439,9 @@ L_2D6C6:
         clc
         adc  #$0002
         sta  $20
-        bcc  .607
+        bcc  .619
         inc  $22
-.607:
+.619:
         ldx  $38
         lda  [$40]
         sta  $0044,x
@@ -161259,16 +161353,16 @@ L_2DCCC:
         sta  $20
         php
         lda  $18
-        bpl  .608
+        bpl  .620
         plp
         lda  $22
         adc  #$FFFF
-        bra  .609
-.608:
+        bra  .621
+.620:
         plp
         lda  $22
         adc  #$0000
-.609:
+.621:
         sta  $22
 
 ; 2DCDC  move.w (a0)+,d1
@@ -161281,9 +161375,9 @@ L_2DCCC:
         clc
         adc  #$0002
         sta  $20
-        bcc  .610
+        bcc  .622
         inc  $22
-.610:
+.622:
         lda  [$40]
         sta  $04
 
@@ -163051,16 +163145,16 @@ L_2E83A:
         sta  $20
         php
         lda  $18
-        bpl  .611
+        bpl  .623
         plp
         lda  $22
         adc  #$FFFF
-        bra  .612
-.611:
+        bra  .624
+.623:
         plp
         lda  $22
         adc  #$0000
-.612:
+.624:
         sta  $22
 
 ; 2E848  move.w (a0)+,68(a6)
@@ -163073,9 +163167,9 @@ L_2E83A:
         clc
         adc  #$0002
         sta  $20
-        bcc  .613
+        bcc  .625
         inc  $22
-.613:
+.625:
         ldx  $38
         lda  [$40]
         sta  $0044,x
@@ -165238,16 +165332,16 @@ L_2EF0E:
         sta  $20
         php
         lda  $18
-        bpl  .614
+        bpl  .626
         plp
         lda  $22
         adc  #$FFFF
-        bra  .615
-.614:
+        bra  .627
+.626:
         plp
         lda  $22
         adc  #$0000
-.615:
+.627:
         sta  $22
 
 ; 2EF1E  move.w (a0)+,d1
@@ -165260,9 +165354,9 @@ L_2EF0E:
         clc
         adc  #$0002
         sta  $20
-        bcc  .616
+        bcc  .628
         inc  $22
-.616:
+.628:
         lda  [$40]
         sta  $04
 
@@ -166773,16 +166867,16 @@ L_2F99C:
         sta  $20
         php
         lda  $18
-        bpl  .617
+        bpl  .629
         plp
         lda  $22
         adc  #$FFFF
-        bra  .618
-.617:
+        bra  .630
+.629:
         plp
         lda  $22
         adc  #$0000
-.618:
+.630:
         sta  $22
 
 ; 2F9AA  move.w (a0)+,68(a6)
@@ -166795,9 +166889,9 @@ L_2F99C:
         clc
         adc  #$0002
         sta  $20
-        bcc  .619
+        bcc  .631
         inc  $22
-.619:
+.631:
         ldx  $38
         lda  [$40]
         sta  $0044,x
@@ -168761,16 +168855,16 @@ L_2FFC8:
         sta  $20
         php
         lda  $18
-        bpl  .620
+        bpl  .632
         plp
         lda  $22
         adc  #$FFFF
-        bra  .621
-.620:
+        bra  .633
+.632:
         plp
         lda  $22
         adc  #$0000
-.621:
+.633:
         sta  $22
 
 ; 2FFD8  move.w (a0)+,d1
@@ -168783,9 +168877,9 @@ L_2FFC8:
         clc
         adc  #$0002
         sta  $20
-        bcc  .622
+        bcc  .634
         inc  $22
-.622:
+.634:
         lda  [$40]
         sta  $04
 
@@ -170385,16 +170479,16 @@ L_30A72:
         sta  $20
         php
         lda  $18
-        bpl  .623
+        bpl  .635
         plp
         lda  $22
         adc  #$FFFF
-        bra  .624
-.623:
+        bra  .636
+.635:
         plp
         lda  $22
         adc  #$0000
-.624:
+.636:
         sta  $22
 
 ; 30A80  move.w (a0)+,68(a6)
@@ -170407,9 +170501,9 @@ L_30A72:
         clc
         adc  #$0002
         sta  $20
-        bcc  .625
+        bcc  .637
         inc  $22
-.625:
+.637:
         ldx  $38
         lda  [$40]
         sta  $0044,x
@@ -172366,16 +172460,16 @@ L_3109E:
         sta  $20
         php
         lda  $18
-        bpl  .626
+        bpl  .638
         plp
         lda  $22
         adc  #$FFFF
-        bra  .627
-.626:
+        bra  .639
+.638:
         plp
         lda  $22
         adc  #$0000
-.627:
+.639:
         sta  $22
 
 ; 310AE  move.w (a0)+,d1
@@ -172388,9 +172482,9 @@ L_3109E:
         clc
         adc  #$0002
         sta  $20
-        bcc  .628
+        bcc  .640
         inc  $22
-.628:
+.640:
         lda  [$40]
         sta  $04
 
@@ -175827,9 +175921,9 @@ L_32150:
         clc
         adc  #$0004
         sta  $20
-        bcc  .629
+        bcc  .641
         inc  $22
-.629:
+.641:
         ldy  #$0002
         lda  $04
         sta  [$44],y
@@ -184177,17 +184271,17 @@ L_34CD0:
         sta  $08
         ldy  #$0000
         ora  #$0000
-        bpl  .630
+        bpl  .642
         dey
-.630:
+.642:
         sty  $0A
         pla
         sta  $0C
         ldy  #$0000
         ora  #$0000
-        bpl  .631
+        bpl  .643
         dey
-.631:
+.643:
         sty  $0E
 
 ; 34CD4  lea.l $ffc200,a5
@@ -188911,10 +189005,10 @@ L_36354:
 ; 36370  cmpa.l #$36524,a3
         lda  $2C
         cmp  #$6524
-        bne  .632
+        bne  .644
         lda  #$0003
         cmp  #$0003
-.632:
+.644:
 
 ; 36376  bne.b $36390
         bne  L_36390
@@ -189090,9 +189184,9 @@ L_36402:
         clc
         adc  #$0002
         sta  $28
-        bcc  .633
+        bcc  .645
         inc  $2A
-.633:
+.645:
         lda  $20
         clc
         adc  [$40]
@@ -189117,9 +189211,9 @@ L_36402:
         clc
         adc  #$0004
         sta  $28
-        bcc  .634
+        bcc  .646
         inc  $2A
-.634:
+.646:
         ldy  #$0002
         lda  [$40],y
         sta  $1C
@@ -189177,9 +189271,9 @@ L_36424:
         clc
         adc  #$0080
         sta  $20
-        bcc  .635
+        bcc  .647
         inc  $22
-.635:
+.647:
 
 ; 3642A  dbra.w d7,$36424
         lda  $1C
@@ -189334,9 +189428,9 @@ L_36484:
         clc
         adc  #$0002
         sta  $20
-        bcc  .636
+        bcc  .648
         inc  $22
-.636:
+.648:
         lda  $24
         clc
         adc  [$40]
@@ -189352,9 +189446,9 @@ L_36484:
         clc
         adc  #$0004
         sta  $20
-        bcc  .637
+        bcc  .649
         inc  $22
-.637:
+.649:
         ldy  #$0002
         lda  [$40],y
         sta  $1C
@@ -189393,9 +189487,9 @@ L_36496:
         clc
         adc  #$0002
         sta  $20
-        bcc  .638
+        bcc  .650
         inc  $22
-.638:
+.650:
         ldx  $24
         inc  $24
         inc  $24
@@ -190093,13 +190187,13 @@ L_366E0:
         sbc  #$0020
 
 ; 366E6  bgt.b $366ca
-        beq  .639
-        bvs  .640
+        beq  .651
+        bvs  .652
         bpl  L_366CA
-        bra  .639
-.640:
+        bra  .651
+.652:
         bmi  L_366CA
-.639:
+.651:
 
 ; 366E8  move.b #$0,d0
         sep  #$20
@@ -190629,9 +190723,9 @@ L_3688C:
         clc
         adc  #$0001
         sta  $28
-        bcc  .641
+        bcc  .653
         inc  $2A
-.641:
+.653:
         ldx  $38
         sep  #$20
         lda  [$40]
@@ -190652,9 +190746,9 @@ L_3688C:
         clc
         adc  #$0001
         sta  $28
-        bcc  .642
+        bcc  .654
         inc  $2A
-.642:
+.654:
         sep  #$20
         lda  [$40]
         sta  $00
@@ -190694,9 +190788,9 @@ L_368BA:
         clc
         adc  #$0004
         sta  $28
-        bcc  .643
+        bcc  .655
         inc  $2A
-.643:
+.655:
         ldx  $38
         ldy  #$0002
         lda  [$40],y
@@ -190714,9 +190808,9 @@ L_368BA:
         clc
         adc  #$0004
         sta  $28
-        bcc  .644
+        bcc  .656
         inc  $2A
-.644:
+.656:
         ldx  $38
         lda  [$40],y
         sta  $003A,x
@@ -190761,21 +190855,21 @@ L_368F6:
 ; 368F6  ror.w #$4,d1
         lda  $04
         lsr
-        bcc  .645
+        bcc  .657
         ora  #$8000
-.645:
+.657:
         lsr
-        bcc  .646
+        bcc  .658
         ora  #$8000
-.646:
+.658:
         lsr
-        bcc  .647
+        bcc  .659
         ora  #$8000
-.647:
+.659:
         lsr
-        bcc  .648
+        bcc  .660
         ora  #$8000
-.648:
+.660:
         sta  $04
 
 ; 368F8  andi.w #$3ff,d1
@@ -191144,9 +191238,9 @@ L_36A30:
         clc
         adc  #$0003
         sta  $20
-        bcc  .649
+        bcc  .661
         inc  $22
-.649:
+.661:
 
 ; 36A54  bsr.w $36aca
         jsl  L_36ACA
@@ -191170,9 +191264,9 @@ L_36A5A:
         clc
         adc  #$0002
         sta  $20
-        bcc  .650
+        bcc  .662
         inc  $22
-.650:
+.662:
         lda  $00
         cmp  [$40]
 
@@ -191199,9 +191293,9 @@ L_36A66:
         clc
         adc  #$0001
         sta  $20
-        bcc  .651
+        bcc  .663
         inc  $22
-.651:
+.663:
         ldx  $38
         sep  #$20
         lda  [$40]
@@ -191233,9 +191327,9 @@ L_36A6A:
         clc
         adc  #$0001
         sta  $20
-        bcc  .652
+        bcc  .664
         inc  $22
-.652:
+.664:
         sep  #$20
         lda  [$40]
         sta  $00
@@ -191257,9 +191351,9 @@ L_36A6A:
         clc
         adc  #$0002
         sta  $20
-        bcc  .653
+        bcc  .665
         inc  $22
-.653:
+.665:
         lda  [$40]
         sta  $00
 
@@ -191273,9 +191367,9 @@ L_36A6A:
         clc
         adc  #$0002
         sta  $20
-        bcc  .654
+        bcc  .666
         inc  $22
-.654:
+.666:
         lda  [$40]
         sta  $04
 
@@ -191415,16 +191509,16 @@ L_36ACA:
         sta  $20
         php
         lda  $00
-        bpl  .655
+        bpl  .667
         plp
         lda  $22
         adc  #$FFFF
-        bra  .656
-.655:
+        bra  .668
+.667:
         plp
         lda  $22
         adc  #$0000
-.656:
+.668:
         sta  $22
 
 ; 36AD6  rts.w 
@@ -191448,9 +191542,9 @@ L_36AD8:
         clc
         adc  #$0002
         sta  $20
-        bcc  .657
+        bcc  .669
         inc  $22
-.657:
+.669:
         lda  $24
         clc
         adc  [$40]
@@ -191466,9 +191560,9 @@ L_36AD8:
         clc
         adc  #$0004
         sta  $20
-        bcc  .658
+        bcc  .670
         inc  $22
-.658:
+.670:
         ldy  #$0002
         lda  [$40],y
         sta  $1C
@@ -191509,9 +191603,9 @@ L_36AEA:
         clc
         adc  #$0002
         sta  $20
-        bcc  .659
+        bcc  .671
         inc  $22
-.659:
+.671:
         ldx  $24
         inc  $24
         inc  $24
@@ -194771,16 +194865,16 @@ L_37D58:
         sta  $24
         php
         lda  $CE0002,x
-        bpl  .660
+        bpl  .672
         plp
         lda  $26
         adc  #$FFFF
-        bra  .661
-.660:
+        bra  .673
+.672:
         plp
         lda  $26
         adc  #$0000
-.661:
+.673:
         sta  $26
 
 ; 37D60  addq.l #$4,a1
@@ -194788,9 +194882,9 @@ L_37D58:
         clc
         adc  #$0004
         sta  $24
-        bcc  .662
+        bcc  .674
         inc  $26
-.662:
+.674:
 L_37D62:
 
 ; 37D62  tst.w (a0)
@@ -194854,9 +194948,9 @@ L_37D8A:
         clc
         adc  #$0012
         sta  $24
-        bcc  .663
+        bcc  .675
         inc  $26
-.663:
+.675:
 
 ; 37D8E  dbra.w d1,$37d8a
         lda  $04
@@ -194874,9 +194968,9 @@ L_37D8A:
         clc
         adc  #$0002
         sta  $24
-        bcc  .664
+        bcc  .676
         inc  $26
-.664:
+.676:
         ldx  $20
         lda  [$40]
         sta  $0000,x
@@ -194905,9 +194999,9 @@ L_37D9A:
         clc
         adc  #$0094
         sta  $24
-        bcc  .665
+        bcc  .677
         inc  $26
-.665:
+.677:
 
 ; 37DA2  dbra.w d0,$37d62
         lda  $00
@@ -194969,16 +195063,16 @@ L_37DB8:
         sta  $24
         php
         lda  [$40]
-        bpl  .666
+        bpl  .678
         plp
         lda  $26
         adc  #$FFFF
-        bra  .667
-.666:
+        bra  .679
+.678:
         plp
         lda  $26
         adc  #$0000
-.667:
+.679:
         sta  $26
 
 ; 37DC2  move.w -2(a1),d0
@@ -195002,9 +195096,9 @@ L_37DB8:
         clc
         adc  #$0002
         sta  $20
-        bcc  .668
+        bcc  .680
         inc  $22
-.668:
+.680:
         lda  $00
         sta  [$44]
 L_37DC8:
@@ -195039,9 +195133,9 @@ L_37DC8:
         clc
         adc  #$0002
         sta  $24
-        bcc  .669
+        bcc  .681
         inc  $26
-.669:
+.681:
         lda  $20
         clc
         adc  #$0008
@@ -195062,9 +195156,9 @@ L_37DC8:
         clc
         adc  #$0002
         sta  $24
-        bcc  .670
+        bcc  .682
         inc  $26
-.670:
+.682:
         lda  $20
         clc
         adc  #$000A
@@ -195085,9 +195179,9 @@ L_37DC8:
         clc
         adc  #$0002
         sta  $24
-        bcc  .671
+        bcc  .683
         inc  $26
-.671:
+.683:
         lda  $20
         sta  $44
         ldx  $22
@@ -195115,9 +195209,9 @@ L_37DC8:
         clc
         adc  #$000C
         sta  $20
-        bcc  .672
+        bcc  .684
         inc  $22
-.672:
+.684:
 
 ; 37DE2  movea.l a2,a1
         lda  $2A
@@ -195270,9 +195364,9 @@ L_3B864:
         clc
         adc  #$0002
         sta  $24
-        bcc  .673
+        bcc  .685
         inc  $26
-.673:
+.685:
 L_3B874:
 
 ; 3B874  addi.b #$30,d2
@@ -195329,9 +195423,9 @@ L_3B886:
         clc
         adc  #$0001
         sta  $20
-        bcc  .674
+        bcc  .686
         inc  $22
-.674:
+.686:
         sep  #$20
         lda  [$40]
         sta  $00
@@ -195364,9 +195458,9 @@ L_3B886:
         clc
         adc  #$0001
         sta  $24
-        bcc  .675
+        bcc  .687
         inc  $26
-.675:
+.687:
         sep  #$20
         lda  $00
         sta  [$44]
@@ -195551,9 +195645,9 @@ L_3B8E4:
         clc
         adc  #$0001
         sta  $24
-        bcc  .676
+        bcc  .688
         inc  $26
-.676:
+.688:
 
 ; 3B8E6  dbra.w d7,$3b886
         lda  $1C
@@ -195729,8 +195823,8 @@ L_3B996:
         sta  $04
         bpl  L_3B996
 
-; 3B9A0  lea.l $3bc24,a0
-        lda  #$BC24
+; 3B9A0  lea.l $3bca4,a0
+        lda  #$BCA4
         sta  $20
         lda  #$0003
         sta  $22
@@ -195741,9 +195835,9 @@ L_3B996:
         lda  #$0014
         sta  $26
 
-; 3B9AA  moveq.l #$7,d1
+; 3B9AA  moveq.l #$f,d1
         stz  $06
-        lda  #$0007
+        lda  #$000F
         sta  $04
 L_3B9AC:
 
@@ -195757,9 +195851,9 @@ L_3B9AC:
         clc
         adc  #$0002
         sta  $20
-        bcc  .677
+        bcc  .689
         inc  $22
-.677:
+.689:
         ldx  $24
         inc  $24
         inc  $24
@@ -195807,8 +195901,8 @@ L_3B9AC:
         lda  $00
         sta  $E046
 
-; 3B9D2  bsr.w $3bb7c
-        jsl  L_3BB7C
+; 3B9D2  bsr.w $3bbc2
+        jsl  L_3BBC2
 L_3B9D6:
 
 ; 3B9D6  bset.b #$5,$ffec18
@@ -195845,8 +195939,8 @@ L_3B9F0:
         jsl  L_03C90
 L_3B9F8:
 
-; 3B9F8  bsr.w $3bb32
-        jsl  L_3BB32
+; 3B9F8  bsr.w $3bb78
+        jsl  L_3BB78
 L_3B9FC:
 
 ; 3B9FC  move.b d2,d5
@@ -195878,176 +195972,253 @@ L_3BA08:
         and  #$30
         sta  $00
 
-; 3BA0E  beq.b $3ba24
+; 3BA0E  beq.b $3ba46
         rep  #$20
-        beq  L_3BA24
+        beq  L_3BA46
 
-; 3BA10  bchg.b #$0,$ffe043
+; 3BA10  moveq.l #$1,d1
+        stz  $06
+        lda  #$0001
+        sta  $04
+
+; 3BA12  add.b $ffe042,d1
         sep  #$20
+        clc
+        adc  $E043
+        sta  $04
+
+; 3BA16  move.b $ffe043,d6
         lda  $E042
-        eor  #$01
+        sta  $18
+
+; 3BA1A  btst.b #$5,d0
+        rep  #$20
+        lda  $00
+        and  #$0020
+
+; 3BA1E  bne.b $3ba2a
+        bne  L_3BA2A
+
+; 3BA20  addq.b #$1,d6
+        sep  #$20
+        inc  $18
+
+; 3BA22  cmp.b d6,d1
+        lda  $04
+        cmp  $18
+
+; 3BA24  bcc.b $3ba30
+        rep  #$20
+        bcs  L_3BA30
+
+; 3BA26  moveq.l #$0,d6
+        stz  $18
+        stz  $1A
+
+; 3BA28  bra.b $3ba30
+        bra  L_3BA30
+        ; fim 
+L_3BA2A:
+
+; 3BA2A  subq.b #$1,d6
+        sep  #$20
+        lda  $18
+        sec
+        sbc  #$01
+        sta  $18
+
+; 3BA2C  bcc.b $3ba30
+        rep  #$20
+        bcs  L_3BA30
+
+; 3BA2E  move.b d1,d6
+        sep  #$20
+        lda  $04
+        sta  $18
+        rep  #$20
+L_3BA30:
+
+; 3BA30  move.b d6,$ffe043
+        sep  #$20
+        lda  $18
         sta  $E042
 
-; 3BA16  move.b #$9f,d0
+; 3BA34  clr.b $ffe045
+        stz  $E044
+
+; 3BA38  move.b #$9f,d0
         lda  #$9F
         sta  $00
 
-; 3BA1A  jsr.w $3616
+; 3BA3C  jsr.w $3616
         rep  #$20
         jsl  L_03616
-L_3BA20:
+L_3BA42:
 
-; 3BA20  bra.w $3bb2c
-        bra  L_3BB2C
+; 3BA42  bra.w $3bb72
+        bra  L_3BB72
         ; fim 
-L_3BA24:
+L_3BA46:
 
-; 3BA24  tst.b $ffe042
+; 3BA46  tst.b $ffe042
         sep  #$20
         lda  $E043
 
-; 3BA28  bne.w $3ba88
+; 3BA4A  bne.w $3baaa
         rep  #$20
-        bne  L_3BA88
+        bne  L_3BAAA
 
-; 3BA2C  move.b d5,d0
+; 3BA4E  move.b d5,d0
         sep  #$20
         lda  $14
         sta  $00
 
-; 3BA2E  andi.b #$f,d0
+; 3BA50  andi.b #$f,d0
         and  #$0F
         sta  $00
 
-; 3BA32  beq.w $3ba74
+; 3BA54  beq.w $3ba96
         rep  #$20
-        beq  L_3BA74
+        beq  L_3BA96
 
-; 3BA36  tst.b $ffe043
+; 3BA58  tst.b $ffe043
         sep  #$20
         lda  $E042
 
-; 3BA3A  bne.b $3ba5c
+; 3BA5C  bne.b $3ba7e
         rep  #$20
-        bne  L_3BA5C
+        bne  L_3BA7E
 
-; 3BA3C  move.b #$9e,d0
+; 3BA5E  move.b #$9e,d0
         sep  #$20
         lda  #$9E
         sta  $00
 
-; 3BA40  jsr.w $3616
+; 3BA62  jsr.w $3616
         rep  #$20
         jsl  L_03616
-L_3BA46:
+L_3BA68:
 
-; 3BA46  subq.b #$1,$ffec00
+; 3BA68  subq.b #$1,$ffec00
         sep  #$20
         dec  $EC01
 
-; 3BA4A  andi.b #$f,d2
+; 3BA6C  andi.b #$f,d2
         lda  $08
         and  #$0F
         sta  $08
 
-; 3BA4E  beq.b $3ba56
+; 3BA70  beq.b $3ba78
         rep  #$20
-        beq  L_3BA56
+        beq  L_3BA78
 
-; 3BA50  jmp.w $31fe
+; 3BA72  jmp.w $31fe
         bra  L_031FE
         ; fim 
-L_3BA56:
+L_3BA78:
 
-; 3BA56  jmp.w $31d4
+; 3BA78  jmp.w $31d4
         bra  L_031D4
         ; fim 
-L_3BA5C:
+L_3BA7E:
 
-; 3BA5C  move.b #$1,$ffe042
+; 3BA7E  move.b #$1,$ffe042
         sep  #$20
         lda  #$01
         sta  $E043
 
-; 3BA62  clr.b $ffe043
+; 3BA84  clr.b $ffe043
         stz  $E042
 
-; 3BA66  move.b #$ce,d0
+; 3BA88  move.b #$ce,d0
         lda  #$CE
         sta  $00
 
-; 3BA6A  jsr.w $3616
+; 3BA8C  jsr.w $3616
         rep  #$20
         jsl  L_03616
-L_3BA70:
+L_3BA92:
 
-; 3BA70  bra.w $3bb2c
-        bra  L_3BB2C
+; 3BA92  bra.w $3bb72
+        bra  L_3BB72
         ; fim 
-L_3BA74:
+L_3BA96:
 
-; 3BA74  addq.w #$1,$ffe046
+; 3BA96  addq.w #$1,$ffe046
         inc  $E046
 
-; 3BA78  cmpi.w #$708,$ffe046
+; 3BA9A  cmpi.w #$708,$ffe046
         lda  $E046
         cmp  #$0708
 
-; 3BA7E  bcs.w $3bb2c
-        bcc  L_3BB2C
+; 3BAA0  bcs.w $3bb72
+        bcc  L_3BB72
 
-; 3BA82  jmp.w $64c
+; 3BAA4  jmp.w $64c
         bra  L_0064C
         ; fim 
-L_3BA88:
+L_3BAAA:
 
-; 3BA88  move.b d5,d0
+; 3BAAA  move.b d5,d0
         sep  #$20
         lda  $14
         sta  $00
 
-; 3BA8A  andi.b #$f,d0
+; 3BAAC  andi.b #$f,d0
         and  #$0F
         sta  $00
 
-; 3BA8E  beq.w $3bada
+; 3BAB0  beq.w $3bb12
         rep  #$20
-        beq  L_3BADA
+        beq  L_3BB12
 
-; 3BA92  tst.b $ffe043
+; 3BAB4  cmpi.b #$1,$ffe043
         sep  #$20
         lda  $E042
+        cmp  #$01
 
-; 3BA96  bne.w $3babe
+; 3BABA  beq.b $3bafe
         rep  #$20
-        bne  L_3BABE
+        sep  #$20
+        php
+        pla
+        eor  #$01
+        pha
+        plp
+        rep  #$20
+        beq  L_3BAFE
 
-; 3BA9A  move.b #$ce,d0
+; 3BABC  bhi.b $3bae2
+        beq  .690
+        bcc  L_3BAE2
+.690:
+
+; 3BABE  move.b #$ce,d0
         sep  #$20
         lda  #$CE
         sta  $00
 
-; 3BA9E  jsr.w $3616
+; 3BAC2  jsr.w $3616
         rep  #$20
         jsl  L_03616
-L_3BAA4:
+L_3BAC8:
 
-; 3BAA4  moveq.l #$0,d1
+; 3BAC8  moveq.l #$0,d1
         stz  $04
         stz  $06
 
-; 3BAA6  move.b $ffe044,d1
+; 3BACA  move.b $ffe044,d1
         sep  #$20
         lda  $E045
         sta  $04
 
-; 3BAAA  lea.l $6a0a,a0
+; 3BACE  lea.l $6a0a,a0
         rep  #$20
         lda  #$6A0A
         sta  $20
         stz  $22
 
-; 3BAB0  move.b 0(a0,d1.w),d0
+; 3BAD4  move.b 0(a0,d1.w),d0
         clc
         adc  $04
         eor  #$0001
@@ -196056,421 +196227,547 @@ L_3BAA4:
         lda  $C80000,x
         sta  $00
 
-; 3BAB4  jsr.w $3616
+; 3BAD8  jsr.w $3616
         rep  #$20
         jsl  L_03616
-L_3BABA:
+L_3BADE:
 
-; 3BABA  bra.w $3bb2c
-        bra  L_3BB2C
+; 3BADE  bra.w $3bb72
+        bra  L_3BB72
         ; fim 
-L_3BABE:
+L_3BAE2:
 
-; 3BABE  clr.b $ffe042
+; 3BAE2  clr.b $ffe042
         sep  #$20
         stz  $E043
 
-; 3BAC2  move.b #$1,$ffe043
+; 3BAE6  move.b #$1,$ffe043
         lda  #$01
         sta  $E042
 
-; 3BAC8  clr.w $ffe046
+; 3BAEC  clr.w $ffe046
         rep  #$20
         stz  $E046
 
-; 3BACC  move.b #$c5,d0
+; 3BAF0  move.b #$c5,d0
         sep  #$20
         lda  #$C5
         sta  $00
 
-; 3BAD0  jsr.w $3616
+; 3BAF4  jsr.w $3616
         rep  #$20
         jsl  L_03616
-L_3BAD6:
+L_3BAFA:
 
-; 3BAD6  bra.w $3bb2c
-        bra  L_3BB2C
+; 3BAFA  bra.w $3bb72
+        bra  L_3BB72
         ; fim 
-L_3BADA:
+L_3BAFE:
 
-; 3BADA  tst.b $ffe043
+; 3BAFE  eori.w #$1,$fffd00
+        lda  $FD00
+        eor  #$0001
+        sta  $FD00
+
+; 3BB04  move.b #$9f,d0
+        sep  #$20
+        lda  #$9F
+        sta  $00
+
+; 3BB08  jsr.w $3616
+        rep  #$20
+        jsl  L_03616
+L_3BB0E:
+
+; 3BB0E  bra.w $3bb72
+        bra  L_3BB72
+        ; fim 
+L_3BB12:
+
+; 3BB12  cmpi.b #$1,$ffe043
         sep  #$20
         lda  $E042
+        cmp  #$01
 
-; 3BADE  bne.w $3bb2c
+; 3BB18  bhi.w $3bb72
         rep  #$20
-        bne  L_3BB2C
+        beq  .691
+        bcs  L_3BB72
+.691:
 
-; 3BAE2  andi.b #$c0,d4
+; 3BB1C  bne.b $3bb28
+        bne  L_3BB28
+
+; 3BB1E  andi.b #$c0,d5
+        sep  #$20
+        lda  $14
+        and  #$C0
+        sta  $14
+
+; 3BB22  bne.b $3bafe
+        rep  #$20
+        bne  L_3BAFE
+
+; 3BB24  bra.w $3bb72
+        bra  L_3BB72
+        ; fim 
+L_3BB28:
+
+; 3BB28  andi.b #$c0,d4
         sep  #$20
         lda  $10
         and  #$C0
         sta  $10
 
-; 3BAE6  beq.b $3bb28
+; 3BB2C  beq.b $3bb6e
         rep  #$20
-        beq  L_3BB28
+        beq  L_3BB6E
 
-; 3BAE8  addq.b #$1,$ffe045
+; 3BB2E  addq.b #$1,$ffe045
         sep  #$20
         inc  $E044
 
-; 3BAEC  cmpi.b #$1,$ffe045
+; 3BB32  cmpi.b #$1,$ffe045
         lda  $E044
         cmp  #$01
 
-; 3BAF2  beq.b $3bb04
+; 3BB38  beq.b $3bb4a
         rep  #$20
-        beq  L_3BB04
+        beq  L_3BB4A
 
-; 3BAF4  cmpi.b #$1e,$ffe045
+; 3BB3A  cmpi.b #$1e,$ffe045
         sep  #$20
         lda  $E044
         cmp  #$1E
 
-; 3BAFA  bcs.w $3bb2c
+; 3BB40  bcs.w $3bb72
         rep  #$20
-        bcc  L_3BB2C
+        bcc  L_3BB72
 
-; 3BAFE  move.b #$19,$ffe045
+; 3BB44  move.b #$19,$ffe045
         sep  #$20
         lda  #$19
         sta  $E044
         rep  #$20
-L_3BB04:
+L_3BB4A:
 
-; 3BB04  move.b $ffe044,d0
+; 3BB4A  move.b $ffe044,d0
         sep  #$20
         lda  $E045
         sta  $00
 
-; 3BB08  btst.b #$6,d4
+; 3BB4E  btst.b #$6,d4
         rep  #$20
         lda  $10
         and  #$0040
 
-; 3BB0C  bne.b $3bb16
-        bne  L_3BB16
+; 3BB52  bne.b $3bb5c
+        bne  L_3BB5C
 
-; 3BB0E  subq.b #$1,d0
+; 3BB54  subq.b #$1,d0
         sep  #$20
         lda  $00
         sec
         sbc  #$01
         sta  $00
 
-; 3BB10  bcc.b $3bb20
+; 3BB56  bcc.b $3bb66
         rep  #$20
-        bcs  L_3BB20
+        bcs  L_3BB66
 
-; 3BB12  moveq.l #$48,d0
+; 3BB58  moveq.l #$48,d0
         stz  $02
         lda  #$0048
         sta  $00
 
-; 3BB14  bra.b $3bb20
-        bra  L_3BB20
+; 3BB5A  bra.b $3bb66
+        bra  L_3BB66
         ; fim 
-L_3BB16:
+L_3BB5C:
 
-; 3BB16  addq.b #$1,d0
+; 3BB5C  addq.b #$1,d0
         sep  #$20
         inc  $00
 
-; 3BB18  cmpi.b #$49,d0
+; 3BB5E  cmpi.b #$49,d0
         lda  $00
         cmp  #$49
 
-; 3BB1C  bcs.b $3bb20
+; 3BB62  bcs.b $3bb66
         rep  #$20
-        bcc  L_3BB20
+        bcc  L_3BB66
 
-; 3BB1E  moveq.l #$0,d0
+; 3BB64  moveq.l #$0,d0
         stz  $00
         stz  $02
-L_3BB20:
+L_3BB66:
 
-; 3BB20  move.b d0,$ffe044
+; 3BB66  move.b d0,$ffe044
         sep  #$20
         lda  $00
         sta  $E045
 
-; 3BB24  bra.w $3bb2c
+; 3BB6A  bra.w $3bb72
         rep  #$20
-        bra  L_3BB2C
+        bra  L_3BB72
         ; fim 
-L_3BB28:
+L_3BB6E:
 
-; 3BB28  clr.b $ffe045
+; 3BB6E  clr.b $ffe045
         sep  #$20
         stz  $E044
         rep  #$20
-L_3BB2C:
+L_3BB72:
 
-; 3BB2C  bsr.b $3bb7c
-        jsl  L_3BB7C
-L_3BB2E:
+; 3BB72  bsr.b $3bbc2
+        jsl  L_3BBC2
+L_3BB74:
 
-; 3BB2E  bra.w $3b9e4
+; 3BB74  bra.w $3b9e4
         bra  L_3B9E4
         ; fim 
-L_3BB32:
+L_3BB78:
 
-; 3BB32  move.b $ffecd0,d0
+; 3BB78  move.b $ffecd0,d0
         sep  #$20
         lda  $ECD1
         sta  $00
 
-; 3BB36  move.b $ffecd1,d1
+; 3BB7C  move.b $ffecd1,d1
         lda  $ECD0
         sta  $04
 
-; 3BB3A  not.b d0
+; 3BB80  not.b d0
         lda  $00
         eor  #$FF
         sta  $00
 
-; 3BB3C  not.b d1
+; 3BB82  not.b d1
         lda  $04
         eor  #$FF
         sta  $04
 
-; 3BB3E  andi.b #$f7,d0
+; 3BB84  andi.b #$f7,d0
         lda  $00
         and  #$F7
         sta  $00
 
-; 3BB42  andi.b #$f7,d1
+; 3BB88  andi.b #$f7,d1
         lda  $04
         and  #$F7
         sta  $04
 
-; 3BB46  btst.b #$4,$ffec96
+; 3BB8C  btst.b #$4,$ffec96
         lda  $EC97
         and  #$10
 
-; 3BB4C  bne.b $3bb52
+; 3BB92  bne.b $3bb98
         rep  #$20
-        bne  L_3BB52
+        bne  L_3BB98
 
-; 3BB4E  ori.b #$8,d0
+; 3BB94  ori.b #$8,d0
         sep  #$20
         lda  $00
         ora  #$08
         sta  $00
         rep  #$20
-L_3BB52:
+L_3BB98:
 
-; 3BB52  btst.b #$5,$ffec96
+; 3BB98  btst.b #$5,$ffec96
         sep  #$20
         lda  $EC97
         and  #$20
 
-; 3BB58  bne.b $3bb5e
+; 3BB9E  bne.b $3bba4
         rep  #$20
-        bne  L_3BB5E
+        bne  L_3BBA4
 
-; 3BB5A  ori.b #$8,d1
+; 3BBA0  ori.b #$8,d1
         sep  #$20
         lda  $04
         ora  #$08
         sta  $04
         rep  #$20
-L_3BB5E:
+L_3BBA4:
 
-; 3BB5E  move.b $ffe040,d2
+; 3BBA4  move.b $ffe040,d2
         sep  #$20
         lda  $E041
         sta  $08
 
-; 3BB62  move.b $ffe041,d3
+; 3BBA8  move.b $ffe041,d3
         lda  $E040
         sta  $0C
 
-; 3BB66  not.b d2
+; 3BBAC  not.b d2
         lda  $08
         eor  #$FF
         sta  $08
 
-; 3BB68  not.b d3
+; 3BBAE  not.b d3
         lda  $0C
         eor  #$FF
         sta  $0C
 
-; 3BB6A  and.b d0,d2
+; 3BBB0  and.b d0,d2
         lda  $08
         and  $00
         sta  $08
 
-; 3BB6C  and.b d1,d3
+; 3BBB2  and.b d1,d3
         lda  $0C
         and  $04
         sta  $0C
 
-; 3BB6E  move.b d0,$ffe040
+; 3BBB4  move.b d0,$ffe040
         lda  $00
         sta  $E041
 
-; 3BB72  move.b d1,$ffe041
+; 3BBB8  move.b d1,$ffe041
         lda  $04
         sta  $E040
 
-; 3BB76  move.b d0,d4
+; 3BBBC  move.b d0,d4
         lda  $00
         sta  $10
 
-; 3BB78  or.b d1,d4
+; 3BBBE  or.b d1,d4
         ora  $04
         sta  $10
 
-; 3BB7A  rts.w 
+; 3BBC0  rts.w 
         rep  #$20
         rtl
         ; fim 
-L_3BB7C:
+L_3BBC2:
 
-; 3BB7C  lea.l $3bc34,a0
-        lda  #$BC34
+; 3BBC2  lea.l $3bcc4,a0
+        lda  #$BCC4
         sta  $20
         lda  #$0003
         sta  $22
 
-; 3BB80  moveq.l #$c,d7
+; 3BBC6  moveq.l #$c,d7
         stz  $1E
         lda  #$000C
         sta  $1C
 
-; 3BB82  tst.b $ffe042
+; 3BBC8  tst.b $ffe042
         sep  #$20
         lda  $E043
 
-; 3BB86  beq.b $3bb8e
+; 3BBCC  beq.b $3bbd4
         rep  #$20
-        beq  L_3BB8E
+        beq  L_3BBD4
 
-; 3BB88  lea.l $3bc60,a0
-        lda  #$BC60
+; 3BBCE  lea.l $3bd09,a0
+        lda  #$BD09
         sta  $20
         lda  #$0003
         sta  $22
 
-; 3BB8C  moveq.l #$0,d7
+; 3BBD2  moveq.l #$0,d7
         stz  $1C
         stz  $1E
-L_3BB8E:
+L_3BBD4:
 
-; 3BB8E  lea.l $110c42,a1
+; 3BBD4  moveq.l #$ff,d6
+        lda  #$FFFF
+        sta  $1A
+        lda  #$FFFF
+        sta  $18
+
+; 3BBD6  add.b $ffe042,d6
+        sep  #$20
+        clc
+        adc  $E043
+        sta  $18
+
+; 3BBDA  lea.l $110b42,a1
+        rep  #$20
+        lda  #$0B42
+        sta  $24
+        lda  #$0011
+        sta  $26
+
+; 3BBE0  bsr.w $3bc7a
+        jsl  L_3BC7A
+L_3BBE4:
+
+; 3BBE4  addq.b #$1,d6
+        sep  #$20
+        inc  $18
+
+; 3BBE6  lea.l $110c42,a1
+        rep  #$20
         lda  #$0C42
         sta  $24
         lda  #$0011
         sta  $26
 
-; 3BB94  moveq.l #$0,d6
-        stz  $18
-        stz  $1A
+; 3BBEC  bsr.w $3bc7a
+        jsl  L_3BC7A
+L_3BBF0:
 
-; 3BB96  bsr.b $3bbfa
-        jsl  L_3BBFA
-L_3BB98:
+; 3BBF0  addq.b #$1,d6
+        sep  #$20
+        inc  $18
 
-; 3BB98  lea.l $110d42,a1
+; 3BBF2  lea.l $110d42,a1
+        rep  #$20
         lda  #$0D42
         sta  $24
         lda  #$0011
         sta  $26
 
-; 3BB9E  moveq.l #$1,d6
-        stz  $1A
-        lda  #$0001
-        sta  $18
+; 3BBF8  bsr.w $3bc7a
+        jsl  L_3BC7A
+L_3BBFC:
 
-; 3BBA0  bsr.b $3bbfa
-        jsl  L_3BBFA
-L_3BBA2:
-
-; 3BBA2  tst.b $ffe042
+; 3BBFC  tst.b $ffe042
         sep  #$20
         lda  $E043
 
-; 3BBA6  beq.b $3bbf8
+; 3BC00  beq.w $3bc78
         rep  #$20
-        beq  L_3BBF8
+        beq  L_3BC78
 
-; 3BBA8  moveq.l #$0,d0
+; 3BC04  lea.l $110c6a,a1
+        lda  #$0C6A
+        sta  $24
+
+; 3BC0A  moveq.l #$2,d1
+        lda  #$0002
+        sta  $04
+
+; 3BC0C  tst.w $fffd00
+        lda  $FD00
+
+; 3BC10  beq.b $3bc18
+        beq  L_3BC18
+
+; 3BC12  lea.l -6(a1),a1
+        lda  $24
+        sec
+        sbc  #$0006
+        sta  $24
+
+; 3BC16  moveq.l #$1,d1
+        lda  #$0001
+        sta  $04
+L_3BC18:
+
+; 3BC18  move.w (a1),d0
+        ldx  $24
+        lda  $420000,x
+        sta  $00
+
+; 3BC1A  andi.w #$ff,d0
+        and  #$00FF
+        sta  $00
+
+; 3BC1E  ori.w #$8400,d0
+        ora  #$8400
+        sta  $00
+
+; 3BC22  move.w d0,(a1)+
+        inc  $24
+        inc  $24
+        sta  $420000,x
+
+; 3BC24  dbra.w d1,$3bc18
+        lda  $04
+        dec
+        sta  $04
+        bpl  L_3BC18
+
+; 3BC28  moveq.l #$0,d0
         stz  $00
         stz  $02
 
-; 3BBAA  move.b $ffe044,d0
+; 3BC2A  move.b $ffe044,d0
         sep  #$20
         lda  $E045
         sta  $00
 
-; 3BBAE  lea.l $3bc8c,a0
+; 3BC2E  lea.l $3bd4e,a0
         rep  #$20
-        lda  #$BC8C
+        lda  #$BD4E
         sta  $20
         lda  #$0003
         sta  $22
 
-; 3BBB2  cmpi.b #$d,d0
+; 3BC32  cmpi.b #$d,d0
         sep  #$20
         lda  $00
         cmp  #$0D
-
-; 3BBB6  bcs.b $3bbca
+        php
+        pla
+        eor  #$01
+        pha
+        plp
         rep  #$20
-        bcc  L_3BBCA
+L_3BC36:
 
-; 3BBB8  subi.b #$d,d0
+; 3BC36  bcs.b $3bc4a
+        bcs  L_3BC4A
+
+; 3BC38  subi.b #$d,d0
         sep  #$20
         lda  $00
         sec
         sbc  #$0D
         sta  $00
 
-; 3BBBC  addq.l #$6,a0
+; 3BC3C  addq.l #$6,a0
         rep  #$20
         lda  $20
         clc
         adc  #$0006
         sta  $20
+        bcc  .692
+        inc  $22
+.692:
 
-; 3BBBE  cmpi.b #$28,d0
+; 3BC3E  cmpi.b #$28,d0
         sep  #$20
         lda  $00
         cmp  #$28
 
-; 3BBC2  bcs.b $3bbca
+; 3BC42  bcs.b $3bc4a
         rep  #$20
-        bcc  L_3BBCA
+        bcc  L_3BC4A
 
-; 3BBC4  subi.b #$28,d0
+; 3BC44  subi.b #$28,d0
         sep  #$20
         lda  $00
         sec
         sbc  #$28
         sta  $00
 
-; 3BBC8  addq.l #$6,a0
+; 3BC48  addq.l #$6,a0
         rep  #$20
         lda  $20
         clc
         adc  #$0006
         sta  $20
-L_3BBCA:
+        bcc  .693
+        inc  $22
+.693:
+L_3BC4A:
 
-; 3BBCA  lea.l $110c5f,a1
-        lda  #$0C5F
+; 3BC4A  lea.l $110b5f,a1
+        lda  #$0B5F
         sta  $24
         lda  #$0011
         sta  $26
 
-; 3BBD0  moveq.l #$4,d1
+; 3BC50  moveq.l #$4,d1
         lda  #$0004
         sta  $04
-L_3BBD2:
+L_3BC52:
 
-; 3BBD2  move.b (a0)+,(a1)
+; 3BC52  move.b (a0)+,(a1)
         lda  $20
         eor  #$0001
         sta  $40
@@ -196481,9 +196778,9 @@ L_3BBD2:
         clc
         adc  #$0001
         sta  $20
-        bcc  .678
+        bcc  .694
         inc  $22
-.678:
+.694:
         lda  $24
         clc
         adc  #$FFFF
@@ -196492,58 +196789,58 @@ L_3BBD2:
         lda  [$40]
         sta  $420000,x
 
-; 3BBD4  addq.l #$2,a1
+; 3BC54  addq.l #$2,a1
         rep  #$20
         inc  $24
         inc  $24
 
-; 3BBD6  dbra.w d1,$3bbd2
+; 3BC56  dbra.w d1,$3bc52
         lda  $04
         dec
         sta  $04
-        bpl  L_3BBD2
+        bpl  L_3BC52
 
-; 3BBDA  addq.l #$2,a1
+; 3BC5A  addq.l #$2,a1
         inc  $24
         inc  $24
 
-; 3BBDC  addq.b #$1,d0
+; 3BC5C  addq.b #$1,d0
         sep  #$20
         inc  $00
 
-; 3BBDE  moveq.l #$30,d1
+; 3BC5E  moveq.l #$30,d1
         rep  #$20
         stz  $06
         lda  #$0030
         sta  $04
-L_3BBE0:
+L_3BC60:
 
-; 3BBE0  cmpi.b #$a,d0
+; 3BC60  cmpi.b #$a,d0
         sep  #$20
         lda  $00
         cmp  #$0A
 
-; 3BBE4  bcs.b $3bbee
+; 3BC64  bcs.b $3bc6e
         rep  #$20
-        bcc  L_3BBEE
+        bcc  L_3BC6E
 
-; 3BBE6  subi.b #$a,d0
+; 3BC66  subi.b #$a,d0
         sep  #$20
         lda  $00
         sec
         sbc  #$0A
         sta  $00
 
-; 3BBEA  addq.b #$1,d1
+; 3BC6A  addq.b #$1,d1
         inc  $04
 
-; 3BBEC  bra.b $3bbe0
+; 3BC6C  bra.b $3bc60
         rep  #$20
-        bra  L_3BBE0
+        bra  L_3BC60
         ; fim 
-L_3BBEE:
+L_3BC6E:
 
-; 3BBEE  move.b d1,(a1)
+; 3BC6E  move.b d1,(a1)
         lda  $24
         clc
         adc  #$FFFF
@@ -196552,53 +196849,53 @@ L_3BBEE:
         lda  $04
         sta  $420000,x
 
-; 3BBF0  addi.b #$30,d0
+; 3BC70  addi.b #$30,d0
         lda  $00
         clc
         adc  #$30
         sta  $00
 
-; 3BBF4  move.b d0,2(a1)
+; 3BC74  move.b d0,2(a1)
         sta  $420002,x
         rep  #$20
-L_3BBF8:
+L_3BC78:
 
-; 3BBF8  rts.w 
+; 3BC78  rts.w 
         rtl
         ; fim 
-L_3BBFA:
+L_3BC7A:
 
-; 3BBFA  move.w #$8000,d0
+; 3BC7A  move.w #$8000,d0
         lda  #$8000
         sta  $00
 
-; 3BBFE  cmp.b $ffe043,d6
+; 3BC7E  cmp.b $ffe043,d6
         sep  #$20
         lda  $18
         cmp  $E042
 
-; 3BC02  bne.b $3bc08
+; 3BC82  bne.b $3bc88
         rep  #$20
-        bne  L_3BC08
+        bne  L_3BC88
 
-; 3BC04  move.w #$8200,d0
+; 3BC84  move.w #$8200,d0
         lda  #$8200
         sta  $00
-L_3BC08:
+L_3BC88:
 
-; 3BC08  lea.l (a1),a2
+; 3BC88  lea.l (a1),a2
         lda  $24
         sta  $28
         lda  #$0011
         sta  $2A
 
-; 3BC0A  moveq.l #$15,d1
+; 3BC8A  moveq.l #$16,d1
         stz  $06
-        lda  #$0015
+        lda  #$0016
         sta  $04
-L_3BC0C:
+L_3BC8C:
 
-; 3BC0C  move.b (a0)+,d0
+; 3BC8C  move.b (a0)+,d0
         lda  $20
         eor  #$0001
         sta  $40
@@ -196609,14 +196906,14 @@ L_3BC0C:
         clc
         adc  #$0001
         sta  $20
-        bcc  .679
+        bcc  .695
         inc  $22
-.679:
+.695:
         sep  #$20
         lda  [$40]
         sta  $00
 
-; 3BC0E  move.w d0,(a1)+
+; 3BC8E  move.w d0,(a1)+
         ldx  $24
         rep  #$20
         inc  $24
@@ -196624,27 +196921,27 @@ L_3BC0C:
         lda  $00
         sta  $420000,x
 
-; 3BC10  dbra.w d1,$3bc0c
+; 3BC90  dbra.w d1,$3bc8c
         lda  $04
         dec
         sta  $04
-        bpl  L_3BC0C
+        bpl  L_3BC8C
 
-; 3BC14  cmp.b $ffe043,d6
+; 3BC94  cmp.b $ffe043,d6
         sep  #$20
         lda  $18
         cmp  $E042
 
-; 3BC18  bne.b $3bc22
+; 3BC98  bne.b $3bca2
         rep  #$20
-        bne  L_3BC22
+        bne  L_3BCA2
 
-; 3BC1A  move.b #$3e,d0
+; 3BC9A  move.b #$3e,d0
         sep  #$20
         lda  #$3E
         sta  $00
 
-; 3BC1E  move.w d0,0(a2,d7.w)
+; 3BC9E  move.w d0,0(a2,d7.w)
         rep  #$20
         lda  $28
         clc
@@ -196652,9 +196949,9 @@ L_3BC0C:
         tax
         lda  $00
         sta  $420000,x
-L_3BC22:
+L_3BCA2:
 
-; 3BC22  rts.w 
+; 3BCA2  rts.w 
         rtl
         ; fim 
         ; fim 

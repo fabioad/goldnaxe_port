@@ -4,7 +4,7 @@ A ROM tem 8 MB. A metade de cima repete os bancos D0-FF com tiles e quadros de s
 blocos ($2221-$2223) so enquanto uma dessas cenas esta na tela, e a partida usa sempre os originais.
 
   bloco 4   mapas encolhidos das quatro cenas (demonstracoes nas fases 0, 2 e 4; final): 8 paginas cada (0-3 frente, 6-9 fundo)
-  bloco 5   D0-D3 iguais; D4-DB tiles; DC-DF celulas
+  bloco 5   D0-D3 iguais; D4-D9 tiles; DA-DB celulas dos quadros novos; DC-DF celulas
   bloco 6   E0-EF celulas
   bloco 7   F0-F2 tiles opacos; F3 diretorio; F4 tile vazio e paleta de cada tile; o resto igual
 
@@ -25,6 +25,7 @@ GROSSO = 4                                                               # maior
 MAXT = 0x3000                                                            # tiles ao todo: 3 bancos de opacos
 B_OPACO = (0xF0, 0xF1, 0xF2)
 PALT, VAZIO = 0xF49000, 0xF44000
+VAGOS = ((0xDA0000, 0xDC0000),)                                          # depois dos MAXT tiles: celulas dos quadros novos que nao couberem antes de B_OPACO
 
 
 def rgb(w): w = np.asarray(w, int); return np.stack([(w >> 4 * k & 15) << 1 | (w >> 12 + k & 1) for k in range(3)], -1)
@@ -175,10 +176,12 @@ class Encolhida:
 
 def blocos():
     """-> ([(endereco nos bancos C0-FF, bytes)] para os blocos 5-7, bloco 4, constantes)"""
-    import graficos as G; R = G.Rom(); T = R.s16.tiles; nt, mapas, nf = gera(R, T)
-    px = np.array([np.frombuffer(k[0], np.uint8).reshape(8, 8) for k in nt]); t, vz = G.tiles(px); o = G.opacos(px); c, reg, idx, _ = G.sprites(Encolhida(R), [], {})
+    import graficos as G, tyris; R = G.Rom(); T = R.s16.tiles; nt, mapas, nf = gera(R, T)
+    px = np.array([np.frombuffer(k[0], np.uint8).reshape(8, 8) for k in nt]); t, vz = G.tiles(px); o = G.opacos(px); 
+    novos = [np.zeros((1, 1), np.uint8)] * (tyris.NOVO - G.N_QUADROS) + [quadro(q) for q in tyris.quadros(R)]      # os do titulo nao aparecem aqui, mas os numeros tem de ser os mesmos
+    c, reg, idx, soltos = G.sprites(Encolhida(R), novos, {}, B_OPACO[0] << 16, VAGOS)
     assert len(c) <= B_OPACO[0] - G.B_CEL << 16 and len(reg) + 0x1000 < 0x10000
-    b = [(G.B_TILES << 16, t.ljust(0x80000, b'\xff')), (G.B_CEL << 16, c.ljust(B_OPACO[0] - G.B_CEL << 16, b'\xff')), (B_OPACO[0] << 16, o.ljust(0x30000, b'\xff'))]
+    b = [(G.B_TILES << 16, t.ljust(0x80000, b'\xff')), (G.B_CEL << 16, c.ljust(B_OPACO[0] - G.B_CEL << 16, b'\xff')), (B_OPACO[0] << 16, o.ljust(0x30000, b'\xff'))] + soltos
     b += [(G.B_DIR << 16, idx.ljust(0x1000, b'\0')), (G.B_DIR << 16 | 0x1000, reg), (VAZIO, vz), (PALT, bytes(k[1] for k in nt))]
     m = bytearray()
     for F, B in mapas:                                                   # paginas na ordem 0-3, 6-9: esquerda em cima, esquerda embaixo, direita em cima, direita embaixo

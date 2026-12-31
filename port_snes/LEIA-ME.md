@@ -23,6 +23,9 @@ o Start dele, na escolha de personagem ou no meio da partida. Select não faz na
 - **ARCADE:** vai para a escolha de personagem, com o jogador que confirmou.
 - **OPTIONS, SOUND TEST:** esquerda e direita escolhem entre 13 músicas (BGM), 40 efeitos (SFX) e 20 vozes (VOICE); Start ou
   um botão toca.
+- **OPTIONS, BRAZILIAN SKIN ON OFF:** esquerda, direita, Start ou um botão trocam; o que não vale fica apagado. ON (o padrão)
+  usa os sprites retocados da Tyris (parada, andar para cima, ataque, arremesso, pulo, ataque para trás e montada nas
+  bestas); OFF usa os quadros do fliperama. Vale até desligar o console.
 - **OPTIONS, EXIT:** volta ao menu.
 
 Cada jogo começa com 5 créditos. Começar, entrar como segundo jogador e continuar gastam um cada.
@@ -83,6 +86,10 @@ Não foi testado em um SNES real.
   `ferramentas/menu.py` e traduzido junto com ele. O número de créditos é `CREDITOS`, em
   `fonte/menu.s`; `PREMIO` é quanto o código dá. O mostrador ganhou um segundo algarismo (no fliperama o máximo é 9). Parado
   por 30 segundos, o menu volta à apresentação.
+- **BRAZILIAN SKIN:** 32 quadros retocados da Tyris (`dados/tyris.npz`), somados aos originais por `ferramentas/tyris.py`, ponto
+  por ponto como nos PNG. Nos vistos de costas e no ataque para trás o pano é vermelho; nos outros, prateado. Para refazer a
+  partir dos PNG: `python3 ferramentas/tyris.py PASTA` (a pasta `rom_snes_tyris`; os dois da
+  Tyris montada vêm de `PASTA/../out/sprites`; pede Pillow).
 - **Música na apresentação:** no fliperama ela só tem efeitos. Aqui, a música da escolha de personagem começa quando a tela
   da SEGA termina, segue por títulos, demonstrações e biografias, e para quando a tela da SEGA volta ou começa uma partida.
 - **Largura:** o SNES mostra 256 pontos e o fliperama, 320. A imagem acompanha o jogador. O
