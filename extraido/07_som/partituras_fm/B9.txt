@@ -1,0 +1,29 @@
+Comando $B9, cabecalho em $1DE4 do Z80, 2 canal(is)
+
+canal 0: YM2151 3, multiplicador de duracao 1, dados $1DF7, transposicao 3
+  1DF7: f1 41            instrumento 65
+  1DF9: 10 04            nota E1, duracao 4
+  1DFB: 00 02            pausa, duracao 2
+  1DFD: 20 02            nota G#2, duracao 2
+  1DFF: 1c 02            nota E2, duracao 2
+  1E01: 24 02            nota C3, duracao 2
+  1E03: 18 04            nota C2, duracao 4
+  1E05: f4               ligadura
+  1E06: 10 08            nota E1, duracao 8
+  1E08: ee               modo_deslizamento_desliga_com_ligadura
+  1E09: 00 30            pausa, duracao 48
+  1E0B: e4               fim_do_canal
+
+canal 1: YM2151 4, multiplicador de duracao 1, dados $1DF7, transposicao 4
+  1DF7: f1 41            instrumento 65
+  1DF9: 10 04            nota E1, duracao 4
+  1DFB: 00 02            pausa, duracao 2
+  1DFD: 20 02            nota G#2, duracao 2
+  1DFF: 1c 02            nota E2, duracao 2
+  1E01: 24 02            nota C3, duracao 2
+  1E03: 18 04            nota C2, duracao 4
+  1E05: f4               ligadura
+  1E06: 10 08            nota E1, duracao 8
+  1E08: ee               modo_deslizamento_desliga_com_ligadura
+  1E09: 00 30            pausa, duracao 48
+  1E0B: e4               fim_do_canal

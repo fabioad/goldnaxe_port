@@ -1,0 +1,47 @@
+Comando $A5, cabecalho em $216F do Z80, 2 canal(is)
+
+canal 0: YM2151 1, multiplicador de duracao 1, dados $2182, transposicao 16
+  2182: f1 4e            instrumento 78
+  2184: 24 01            nota C3, duracao 1
+  2186: 0c 03            nota C1, duracao 3
+  2188: f4               ligadura
+  2189: 0e 09            nota D1, duracao 9
+  218B: ee               modo_deslizamento_desliga_com_ligadura
+  218C: 00 38            pausa, duracao 56
+  218E: e4               fim_do_canal
+
+canal 1: YM2151 2, multiplicador de duracao 1, dados $218F, transposicao 3
+  218F: f1 4f            instrumento 79
+  2191: 38 08            nota G#4, duracao 8
+  2193: 20 02            nota G#2, duracao 2
+  2195: 00 06            pausa, duracao 6
+  2197: 20 02            nota G#2, duracao 2
+  2199: 10 02            nota E1, duracao 2
+  219B: f7 10 22         escreve_registrador_de_operador 16 34
+  219E: f7 18 22         escreve_registrador_de_operador 24 34
+  21A1: 18 04            nota C2, duracao 4
+  21A3: 00 02            pausa, duracao 2
+  21A5: 30 04            nota C4, duracao 4
+  21A7: 00 02            pausa, duracao 2
+  21A9: f7 10 06         escreve_registrador_de_operador 16 6
+  21AC: f7 18 06         escreve_registrador_de_operador 24 6
+  21AF: 2c 08            nota G#3, duracao 8
+  21B1: 00 02            pausa, duracao 2
+  21B3: f7 10 0a         escreve_registrador_de_operador 16 10
+  21B6: f7 18 0a         escreve_registrador_de_operador 24 10
+  21B9: 28 02            nota E3, duracao 2
+  21BB: 00 02            pausa, duracao 2
+  21BD: f7 10 0e         escreve_registrador_de_operador 16 14
+  21C0: f7 18 0e         escreve_registrador_de_operador 24 14
+  21C3: 22 02            nota A#2, duracao 2
+  21C5: f7 10 16         escreve_registrador_de_operador 16 22
+  21C8: f7 18 16         escreve_registrador_de_operador 24 22
+  21CB: 24 02            nota C3, duracao 2
+  21CD: f7 10 1e         escreve_registrador_de_operador 16 30
+  21D0: f7 18 1e         escreve_registrador_de_operador 24 30
+  21D3: 20 01            nota G#2, duracao 1
+  21D5: f7 10 24         escreve_registrador_de_operador 16 36
+  21D8: f7 18 24         escreve_registrador_de_operador 24 36
+  21DB: 30 02            nota C4, duracao 2
+  21DD: 00 10            pausa, duracao 16
+  21DF: e4               fim_do_canal

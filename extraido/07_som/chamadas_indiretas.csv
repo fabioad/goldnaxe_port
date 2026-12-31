@@ -1,0 +1,13 @@
+endereco,rotina,modulo
+$010C8,tela_fase,
+$01A74,transicao_passo,
+$01AC8,sub_01A8E,
+$01B28,sub_01B18,
+$07F24,sub_07E6E,
+$08852,magia_fogo_coluna,
+$0889A,magia_fogo_labareda,
+$09AFA,aldeao_sentado,
+$09F7C,soldado_agressor_b,
+$0A952,toca_som_do_golpe,
+$359A8,sub_35990,
+$366D2,tela_final,

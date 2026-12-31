@@ -1,0 +1,30 @@
+script,bytes_por_passo,passos,estado_ativado_junto,rotulos_que_o_usam
+script_118EE,12,4,31:lancando_magia,loc_1133C
+script_1192A,12,1,0:parado,cria_tyris_flare loc_10D9A
+script_11942,12,6,,loc_10EFE loc_10F6A
+script_11996,12,6,,loc_10EFE
+script_119EA,12,6,2:correndo,loc_10F16
+script_11A3E,12,10,20:golpe_1,tyris_golpe_0
+script_11AE8,12,7,21:golpe_1_sequencia,loc_1178E
+script_11B62,12,6,22:golpe_2,tyris_golpe_1
+script_11BCC,12,7,23:golpe_com_o_cabo_1,tyris_golpe_2
+script_11C2C,12,6,24:golpe_com_o_cabo_2,tyris_golpe_3
+script_11C80,12,7,25:golpe_finalizador,tyris_golpe_4
+script_11CE0,12,8,26:chute,tyris_golpe_5
+script_11D4C,12,6,27:arremesso,tyris_golpe_6
+script_11DA0,12,10,28:ataque_giratorio,loc_112B4
+script_11E4A,12,1,3:ataque_correndo,loc_10FB8
+script_11E62,12,5,4:salto,loc_11038 loc_11122 loc_111C4
+script_11EAA,12,3,29:ataque_no_salto,loc_11158
+script_11EE4,12,1,30:ataque_descendente,loc_111D6
+script_11EFE,12,2,6:atingido_1,tyris_reacao_00
+script_11F22,12,3,7:atingido_2,tyris_reacao_01
+script_11F52,12,2,8:atingido_forte_1 9:atingido_forte_2,tyris_reacao_02 tyris_reacao_03
+script_11F76,12,5,10:derrubado_1 11:derrubado_2,sub_1142C tyris_reacao_04
+script_11FBE,12,7,12:agarrado_e_arremessado,tyris_reacao_06
+script_1201E,12,7,15:arremessado_pelo_gigante,tyris_reacao_09
+script_1207E,12,2,17:atingido_por_magia,tyris_reacao_11
+script_1209A,12,3,10:derrubado_1,tyris_estado_17_atingido_por_magia
+script_120CA,12,3,18:levantando,loc_11658
+script_120FA,12,1,19:morrendo,sub_116DA
+script_12112,12,3,32:dormindo_no_bonus,cria_tyris_flare

@@ -1,0 +1,38 @@
+arquivo,endereco,formato,passos,duracao_em_quadros,paleta,visto_em_execucao,quadros
+script_0F0E0.gif,$0F0E0,12,4,771,$23,nao,203 203 203 203
+script_0F12A.gif,$0F12A,12,1,1,$23,nao,191
+script_0F144.gif,$0F144,12,4,24,$23,nao,181 182 183 184
+script_0F18E.gif,$0F18E,12,4,24,$23,nao,184 183 182 181
+script_0F1D8.gif,$0F1D8,12,4,24,$23,nao,185 186 187 188
+script_0F222.gif,$0F222,12,4,24,$23,nao,188 187 186 185
+script_0F26C.gif,$0F26C,12,4,16,$23,nao,189 194 190 195
+script_0F2B6.gif,$0F2B6,12,7,28,$23,nao,191 196 197 198 199 199 191
+script_0F330.gif,$0F330,12,2,263,$23,nao,202 200
+script_0F35A.gif,$0F35A,12,5,128,$23,nao,200 200 201 201 200
+script_0F404.gif,$0F404,12,6,62,$23,nao,191 191 192 193 193 192
+script_0F46E.gif,$0F46E,12,4,34,$23,nao,181 203 203 203
+script_0F4B8.gif,$0F4B8,12,1,12,$23,nao,203
+script_0FD26.gif,$0FD26,12,4,771,$43,nao,637 637 637 637
+script_0FD70.gif,$0FD70,12,1,6,$43,sim,625
+script_0FD8A.gif,$0FD8A,12,4,24,$43,sim,613 614 615 616
+script_0FDD4.gif,$0FDD4,12,4,24,$43,nao,617 618 619 620
+script_0FE1E.gif,$0FE1E,12,4,16,$43,nao,621 622 623 624
+script_0FE68.gif,$0FE68,12,7,52,$43,sim,625 625 629 630 631 631 625
+script_0FEDA.gif,$0FEDA,12,7,28,$23,nao,191 196 197 198 199 199 191
+script_0FF54.gif,$0FF54,12,1,255,$43,nao,636
+script_0FF6E.gif,$0FF6E,12,5,126,$43,nao,634 634 634 635 634
+script_0FFC8.gif,$0FFC8,12,6,62,$43,nao,625 625 632 633 633 632
+script_1001C.gif,$1001C,12,4,34,$43,sim,625 637 637 637
+script_10066.gif,$10066,12,1,8,$43,nao,637
+script_108DE.gif,$108DE,12,4,771,$44,nao,637 637 637 637
+script_10928.gif,$10928,12,1,6,$44,nao,625
+script_10942.gif,$10942,12,4,24,$44,nao,613 614 615 616
+script_1098C.gif,$1098C,12,4,24,$44,nao,617 618 619 620
+script_109D6.gif,$109D6,12,4,16,$44,nao,621 622 623 624
+script_10A20.gif,$10A20,12,7,74,$44,nao,625 625 626 627 628 627 626
+script_10A92.gif,$10A92,12,7,28,$23,nao,191 196 197 198 199 199 191
+script_10B0C.gif,$10B0C,12,1,255,$44,nao,636
+script_10B26.gif,$10B26,12,5,126,$44,nao,634 634 634 635 634
+script_10B80.gif,$10B80,12,6,62,$44,nao,625 625 632 633 633 632
+script_10BD4.gif,$10BD4,12,4,34,$44,nao,625 637 637 637
+script_10C1E.gif,$10C1E,12,1,8,$44,nao,637

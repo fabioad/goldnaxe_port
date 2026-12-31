@@ -1,0 +1,25 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: z80asm
+Upstream-Contact: https://savannah.nongnu.org/projects/z80asm
+Source: http://download.savannah.nongnu.org/releases/z80asm/.
+
+Files: *
+Copyright: 
+ Copyright (C) 2002-2007 Bas Wijnen <wijnen@debian.org>
+ Copyright (C) 2005 Jan Wilmans <jw@dds.nl>
+License: GPL-3+
+
+Files: debian/*
+Copyright: Copyright 2002-2023 Bas Wijnen <wijnen@debian.org>
+License: GPL-3+
+
+License: GPL-3+
+ Z80asm is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 3 of the License, or
+ (at your option) any later version.
+ .
+ On Debian systems, version 3 of the GPL license can be found in
+ /usr/share/common-licenses/GPL-3 .
+ The latest version of the GPL can be found in
+ /usr/share/common-licenses/GPL .

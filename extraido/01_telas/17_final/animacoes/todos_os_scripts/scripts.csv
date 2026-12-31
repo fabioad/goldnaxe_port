@@ -1,0 +1,32 @@
+arquivo,endereco,formato,passos,duracao_em_quadros,paleta,visto_em_execucao,quadros
+script_36B9C.gif,$36B9C,8,3,10,$60,sim,564 562 563
+script_36BF8.gif,$36BF8,8,3,415,$8A,sim,1058 1057 1058
+script_36C12.gif,$36C12,8,3,415,$8B,sim,1064 1063 1064
+script_36C2C.gif,$36C2C,8,3,415,$8C,sim,1070 1069 1070
+script_36C46.gif,$36C46,8,4,24,$8A,sim,1062 1059 1060 1061
+script_36C68.gif,$36C68,8,4,20,$8B,sim,1068 1065 1066 1067
+script_36C8A.gif,$36C8A,8,4,24,$8C,sim,1074 1071 1072 1073
+script_36D26.gif,$36D26,8,2,48,$1A,sim,123 163
+script_36D38.gif,$36D38,8,6,36,$1A,sim,137 138 139 140 141 142
+script_36D6A.gif,$36D6A,8,2,48,$78,sim,985 986
+script_36D7C.gif,$36D7C,8,6,36,$78,sim,978 979 980 981 982 983
+script_36DAE.gif,$36DAE,8,2,18,$62,sim,764 763
+script_36DC0.gif,$36DC0,8,6,36,$62,sim,712 713 714 715 716 717
+script_36DF2.gif,$36DF2,8,1,16,$6F,sim,791
+script_36DFC.gif,$36DFC,8,6,24,$6F,sim,797 798 799 800 801 802
+script_36E2E.gif,$36E2E,8,2,20,$38,sim,271 270
+script_36E40.gif,$36E40,8,6,36,$38,sim,247 248 249 250 251 252
+script_36E72.gif,$36E72,8,2,48,$88,sim,1088 1089
+script_36E84.gif,$36E84,8,6,48,$88,sim,1086 1087 1088 1089 1090 1091
+script_36EB6.gif,$36EB6,8,1,12,$23,sim,203
+script_36EC0.gif,$36EC0,8,4,24,$23,sim,189 194 190 195
+script_36EE2.gif,$36EE2,8,1,8,$44,sim,637
+script_36EEC.gif,$36EEC,8,4,24,$44,sim,621 622 623 624
+script_36F0E.gif,$36F0E,8,3,90,$3D,sim,509 510 509
+script_36F28.gif,$36F28,8,8,20,$3D,sim,490 491 492 493 492 491 490 489
+script_36F6A.gif,$36F6A,8,1,1,$13,sim,14
+script_36F74.gif,$36F74,8,6,36,$13,sim,32 33 34 35 36 37
+script_36FA6.gif,$36FA6,8,1,1,$14,sim,311
+script_36FB0.gif,$36FB0,8,6,24,$14,sim,326 327 328 329 330 331
+script_36FE2.gif,$36FE2,8,1,1,$15,sim,884
+script_36FEC.gif,$36FEC,8,6,24,$15,sim,902 903 904 905 906 907

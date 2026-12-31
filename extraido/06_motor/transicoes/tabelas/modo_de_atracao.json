@@ -1,0 +1,242 @@
+[
+ {
+  "lista": 0,
+  "endereco": "$02ABA",
+  "sequencia": [
+   {
+    "rotina": "$0075A",
+    "nome": "aviso do FBI"
+   },
+   {
+    "rotina": "$00710",
+    "nome": "titulo"
+   },
+   {
+    "rotina": "$007AC",
+    "nome": "demonstracao 3"
+   },
+   {
+    "rotina": "$007CA",
+    "nome": "biografia 1"
+   },
+   {
+    "rotina": "$007B6",
+    "nome": "demonstracao 4"
+   },
+   {
+    "rotina": "$007D0",
+    "nome": "biografia 2"
+   },
+   {
+    "rotina": "$007C0",
+    "nome": "demonstracao 5"
+   },
+   {
+    "rotina": "$007D6",
+    "nome": "biografia 3"
+   },
+   {
+    "rotina": "$007DC",
+    "nome": "biografia 4"
+   },
+   {
+    "rotina": "$00710",
+    "nome": "titulo"
+   },
+   {
+    "rotina": "$00798",
+    "nome": "demonstracao 1"
+   },
+   {
+    "rotina": "$00754",
+    "nome": "abertura"
+   },
+   {
+    "rotina": "$00710",
+    "nome": "titulo"
+   },
+   {
+    "rotina": "$007A2",
+    "nome": "demonstracao 2"
+   }
+  ]
+ },
+ {
+  "lista": 1,
+  "endereco": "$02AF4",
+  "sequencia": [
+   {
+    "rotina": "$007A2",
+    "nome": "demonstracao 2"
+   },
+   {
+    "rotina": "$00710",
+    "nome": "titulo"
+   },
+   {
+    "rotina": "$007AC",
+    "nome": "demonstracao 3"
+   },
+   {
+    "rotina": "$007CA",
+    "nome": "biografia 1"
+   },
+   {
+    "rotina": "$007B6",
+    "nome": "demonstracao 4"
+   },
+   {
+    "rotina": "$007D0",
+    "nome": "biografia 2"
+   },
+   {
+    "rotina": "$007C0",
+    "nome": "demonstracao 5"
+   },
+   {
+    "rotina": "$007D6",
+    "nome": "biografia 3"
+   },
+   {
+    "rotina": "$007DC",
+    "nome": "biografia 4"
+   },
+   {
+    "rotina": "$00710",
+    "nome": "titulo"
+   },
+   {
+    "rotina": "$00798",
+    "nome": "demonstracao 1"
+   },
+   {
+    "rotina": "$00710",
+    "nome": "titulo"
+   },
+   {
+    "rotina": "$00754",
+    "nome": "abertura"
+   },
+   {
+    "rotina": "$00710",
+    "nome": "titulo"
+   }
+  ]
+ },
+ {
+  "lista": 2,
+  "endereco": "$02B2E",
+  "sequencia": [
+   {
+    "rotina": "$007A2",
+    "nome": "demonstracao 2"
+   },
+   {
+    "rotina": "$0075A",
+    "nome": "aviso do FBI"
+   },
+   {
+    "rotina": "$00710",
+    "nome": "titulo"
+   },
+   {
+    "rotina": "$007AC",
+    "nome": "demonstracao 3"
+   },
+   {
+    "rotina": "$007CA",
+    "nome": "biografia 1"
+   },
+   {
+    "rotina": "$007B6",
+    "nome": "demonstracao 4"
+   },
+   {
+    "rotina": "$007D0",
+    "nome": "biografia 2"
+   },
+   {
+    "rotina": "$007C0",
+    "nome": "demonstracao 5"
+   },
+   {
+    "rotina": "$007D6",
+    "nome": "biografia 3"
+   },
+   {
+    "rotina": "$007DC",
+    "nome": "biografia 4"
+   },
+   {
+    "rotina": "$00710",
+    "nome": "titulo"
+   },
+   {
+    "rotina": "$00798",
+    "nome": "demonstracao 1"
+   },
+   {
+    "rotina": "$0075A",
+    "nome": "aviso do FBI"
+   },
+   {
+    "rotina": "$00710",
+    "nome": "titulo"
+   }
+  ]
+ },
+ {
+  "lista": 3,
+  "endereco": "$02B68",
+  "sequencia": [
+   {
+    "rotina": "$007A2",
+    "nome": "demonstracao 2"
+   },
+   {
+    "rotina": "$00710",
+    "nome": "titulo"
+   },
+   {
+    "rotina": "$007AC",
+    "nome": "demonstracao 3"
+   },
+   {
+    "rotina": "$007CA",
+    "nome": "biografia 1"
+   },
+   {
+    "rotina": "$007B6",
+    "nome": "demonstracao 4"
+   },
+   {
+    "rotina": "$007D0",
+    "nome": "biografia 2"
+   },
+   {
+    "rotina": "$007C0",
+    "nome": "demonstracao 5"
+   },
+   {
+    "rotina": "$007D6",
+    "nome": "biografia 3"
+   },
+   {
+    "rotina": "$007DC",
+    "nome": "biografia 4"
+   },
+   {
+    "rotina": "$00710",
+    "nome": "titulo"
+   },
+   {
+    "rotina": "$00798",
+    "nome": "demonstracao 1"
+   },
+   {
+    "rotina": "$00710",
+    "nome": "titulo"
+   }
+  ]
+ }
+]

@@ -1,0 +1,11 @@
+script,bytes_por_passo,passos,estado_ativado_junto,rotulos_que_o_usam
+script_09FE8,12,8,,cria_objeto_099C8
+script_0A04A,12,8,,cria_objeto_099DA
+script_0A0AC,12,8,,cria_objeto_099EC loc_09B1C
+script_0A10E,12,8,,cria_objeto_099FE loc_09B1C
+script_0A170,12,5,,loc_09C1A
+script_0A1AE,12,9,,loc_09C88
+script_0A228,12,6,,loc_09EC8 loc_09F86
+script_0A280,12,12,,loc_09F3A
+script_0A342,12,2,0,cria_objeto_09A5A
+script_0A35C,12,2,1,cria_objeto_09A9A

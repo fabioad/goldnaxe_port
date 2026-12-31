@@ -1,0 +1,4415 @@
+{
+ "script_2F11E": {
+  "endereco": "$2F11E",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 69,
+  "paleta_acoplada": 100,
+  "ancora": [
+   66,
+   76
+  ],
+  "passos": [
+   {
+    "dur": 30,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 294,
+    "flip": 1,
+    "dx": 14,
+    "dy": -24
+   }
+  ]
+ },
+ "script_2F138": {
+  "endereco": "$2F138",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 69,
+  "paleta_acoplada": 100,
+  "ancora": [
+   34,
+   69
+  ],
+  "passos": [
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 10,
+    "dy": 11,
+    "quadro": 613,
+    "caixa": [
+     -22,
+     2,
+     -71,
+     -11
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 9,
+    "dy": 12,
+    "quadro": 614,
+    "caixa": [
+     -21,
+     3,
+     -72,
+     -12
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 6,
+    "dy": 2,
+    "quadro": 615,
+    "caixa": [
+     -18,
+     6,
+     -62,
+     -2
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 7,
+    "dy": 3,
+    "quadro": 616,
+    "caixa": [
+     -19,
+     5,
+     -63,
+     -3
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 289,
+    "flip": 1,
+    "dx": -2,
+    "dy": -24
+   },
+   {
+    "quadro": 289,
+    "flip": 1,
+    "dx": -1,
+    "dy": -24
+   },
+   {
+    "quadro": 289,
+    "flip": 1,
+    "dx": 2,
+    "dy": -15
+   },
+   {
+    "quadro": 289,
+    "flip": 1,
+    "dx": 1,
+    "dy": -15
+   }
+  ]
+ },
+ "script_2F182": {
+  "endereco": "$2F182",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 69,
+  "paleta_acoplada": 100,
+  "ancora": [
+   34,
+   69
+  ],
+  "passos": [
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 7,
+    "dy": 3,
+    "quadro": 616,
+    "caixa": [
+     -19,
+     5,
+     -63,
+     -3
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 6,
+    "dy": 2,
+    "quadro": 615,
+    "caixa": [
+     -18,
+     6,
+     -62,
+     -2
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 9,
+    "dy": 12,
+    "quadro": 614,
+    "caixa": [
+     -21,
+     3,
+     -72,
+     -12
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 10,
+    "dy": 11,
+    "quadro": 613,
+    "caixa": [
+     -22,
+     2,
+     -71,
+     -11
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 289,
+    "flip": 1,
+    "dx": 1,
+    "dy": -15
+   },
+   {
+    "quadro": 289,
+    "flip": 1,
+    "dx": 2,
+    "dy": -15
+   },
+   {
+    "quadro": 289,
+    "flip": 1,
+    "dx": -1,
+    "dy": -24
+   },
+   {
+    "quadro": 289,
+    "flip": 1,
+    "dx": -2,
+    "dy": -24
+   }
+  ]
+ },
+ "script_2F1CC": {
+  "endereco": "$2F1CC",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": null,
+  "ancora": [
+   34,
+   59
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 10,
+    "dy": 11,
+    "quadro": 613,
+    "caixa": [
+     -22,
+     2,
+     -71,
+     -11
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 9,
+    "dy": 12,
+    "quadro": 614,
+    "caixa": [
+     -21,
+     3,
+     -72,
+     -12
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 6,
+    "dy": 2,
+    "quadro": 615,
+    "caixa": [
+     -18,
+     6,
+     -62,
+     -2
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 7,
+    "dy": 3,
+    "quadro": 616,
+    "caixa": [
+     -19,
+     5,
+     -63,
+     -3
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_2F208": {
+  "endereco": "$2F208",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 69,
+  "paleta_acoplada": 100,
+  "ancora": [
+   42,
+   69
+  ],
+  "passos": [
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 617,
+    "caixa": [
+     -7,
+     17,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -6,
+    "dy": 5,
+    "quadro": 618,
+    "caixa": [
+     -6,
+     18,
+     -65,
+     -5
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 4,
+    "dy": 3,
+    "quadro": 619,
+    "caixa": [
+     -16,
+     8,
+     -63,
+     -3
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -4,
+    "dy": 3,
+    "quadro": 620,
+    "caixa": [
+     -8,
+     16,
+     -63,
+     -3
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 290,
+    "flip": 1,
+    "dx": 11,
+    "dy": -18
+   },
+   {
+    "quadro": 290,
+    "flip": 1,
+    "dx": 12,
+    "dy": -22
+   },
+   {
+    "quadro": 290,
+    "flip": 1,
+    "dx": 2,
+    "dy": -21
+   },
+   {
+    "quadro": 290,
+    "flip": 1,
+    "dx": 10,
+    "dy": -20
+   }
+  ]
+ },
+ "script_2F252": {
+  "endereco": "$2F252",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 69,
+  "paleta_acoplada": 100,
+  "ancora": [
+   42,
+   69
+  ],
+  "passos": [
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -4,
+    "dy": 3,
+    "quadro": 620,
+    "caixa": [
+     -8,
+     16,
+     -63,
+     -3
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 4,
+    "dy": 3,
+    "quadro": 619,
+    "caixa": [
+     -16,
+     8,
+     -63,
+     -3
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -6,
+    "dy": 5,
+    "quadro": 618,
+    "caixa": [
+     -6,
+     18,
+     -65,
+     -5
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 617,
+    "caixa": [
+     -7,
+     17,
+     -60,
+     0
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 290,
+    "flip": 1,
+    "dx": 10,
+    "dy": -20
+   },
+   {
+    "quadro": 290,
+    "flip": 1,
+    "dx": 2,
+    "dy": -21
+   },
+   {
+    "quadro": 290,
+    "flip": 1,
+    "dx": 12,
+    "dy": -22
+   },
+   {
+    "quadro": 290,
+    "flip": 1,
+    "dx": 11,
+    "dy": -18
+   }
+  ]
+ },
+ "script_2F29C": {
+  "endereco": "$2F29C",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": null,
+  "ancora": [
+   42,
+   66
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 617,
+    "caixa": [
+     -7,
+     17,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -6,
+    "dy": 5,
+    "quadro": 618,
+    "caixa": [
+     -6,
+     18,
+     -65,
+     -5
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 4,
+    "dy": 3,
+    "quadro": 619,
+    "caixa": [
+     -16,
+     8,
+     -63,
+     -3
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -4,
+    "dy": 3,
+    "quadro": 620,
+    "caixa": [
+     -8,
+     16,
+     -63,
+     -3
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_2F2D8": {
+  "endereco": "$2F2D8",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 69,
+  "paleta_acoplada": 100,
+  "ancora": [
+   67,
+   74
+  ],
+  "passos": [
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 2,
+    "dy": 0,
+    "quadro": 621,
+    "caixa": [
+     -14,
+     10,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 622,
+    "caixa": [
+     -7,
+     17,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -2,
+    "dy": -2,
+    "quadro": 623,
+    "caixa": [
+     -10,
+     14,
+     -58,
+     2
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -5,
+    "dy": -2,
+    "quadro": 624,
+    "caixa": [
+     -7,
+     17,
+     -58,
+     2
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 291,
+    "flip": 1,
+    "dx": 7,
+    "dy": -20
+   },
+   {
+    "quadro": 291,
+    "flip": 1,
+    "dx": 14,
+    "dy": -22
+   },
+   {
+    "quadro": 291,
+    "flip": 1,
+    "dx": 11,
+    "dy": -18
+   },
+   {
+    "quadro": 291,
+    "flip": 1,
+    "dx": 14,
+    "dy": -20
+   }
+  ]
+ },
+ "script_2F322": {
+  "endereco": "$2F322",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 69,
+  "paleta_acoplada": 100,
+  "ancora": [
+   67,
+   74
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 2,
+    "dy": 0,
+    "quadro": 621,
+    "caixa": [
+     -14,
+     10,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 622,
+    "caixa": [
+     -7,
+     17,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -2,
+    "dy": -2,
+    "quadro": 623,
+    "caixa": [
+     -10,
+     14,
+     -58,
+     2
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -5,
+    "dy": -2,
+    "quadro": 624,
+    "caixa": [
+     -7,
+     17,
+     -58,
+     2
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 291,
+    "flip": 1,
+    "dx": 7,
+    "dy": -20
+   },
+   {
+    "quadro": 291,
+    "flip": 1,
+    "dx": 14,
+    "dy": -22
+   },
+   {
+    "quadro": 291,
+    "flip": 1,
+    "dx": 11,
+    "dy": -18
+   },
+   {
+    "quadro": 291,
+    "flip": 1,
+    "dx": 14,
+    "dy": -20
+   }
+  ]
+ },
+ "script_2F36C": {
+  "endereco": "$2F36C",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": null,
+  "ancora": [
+   67,
+   67
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 2,
+    "dy": 0,
+    "quadro": 621,
+    "caixa": [
+     -14,
+     10,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 622,
+    "caixa": [
+     -7,
+     17,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -2,
+    "dy": -2,
+    "quadro": 623,
+    "caixa": [
+     -10,
+     14,
+     -58,
+     2
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -5,
+    "dy": -2,
+    "quadro": 624,
+    "caixa": [
+     -7,
+     17,
+     -58,
+     2
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_2F3A8": {
+  "endereco": "$2F3A8",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 69,
+  "paleta_acoplada": 100,
+  "ancora": [
+   66,
+   77
+  ],
+  "passos": [
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": -4,
+    "dy": 0,
+    "quadro": 629,
+    "caixa": [
+     -8,
+     16,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 16,
+    "flags": 1,
+    "dx": -4,
+    "dy": 0,
+    "quadro": 630,
+    "caixa": [
+     -8,
+     16,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -2,
+    "dy": 0,
+    "quadro": 631,
+    "caixa": [
+     -10,
+     14,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 26,
+    "flags": 1,
+    "dx": -2,
+    "dy": 0,
+    "quadro": 631,
+    "caixa": [
+     -10,
+     14,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 294,
+    "flip": 1,
+    "dx": 14,
+    "dy": -24
+   },
+   {
+    "quadro": 294,
+    "flip": 1,
+    "dx": 14,
+    "dy": -24
+   },
+   {
+    "quadro": 294,
+    "flip": 1,
+    "dx": 11,
+    "dy": -24
+   },
+   {
+    "quadro": 294,
+    "flip": 1,
+    "dx": 11,
+    "dy": -25
+   },
+   {
+    "quadro": 294,
+    "flip": 1,
+    "dx": 11,
+    "dy": -23
+   },
+   {
+    "quadro": 294,
+    "flip": 1,
+    "dx": 11,
+    "dy": -23
+   },
+   {
+    "quadro": 294,
+    "flip": 1,
+    "dx": 14,
+    "dy": -24
+   }
+  ]
+ },
+ "script_2F422": {
+  "endereco": "$2F422",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 69,
+  "paleta_acoplada": null,
+  "ancora": [
+   -43,
+   49
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 59,
+    "dy": -24,
+    "quadro": 639,
+    "caixa": [
+     -59,
+     -59,
+     24,
+     24
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": 52,
+    "dy": -38,
+    "quadro": 638,
+    "caixa": [
+     -52,
+     -52,
+     38,
+     38
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": 59,
+    "dy": -24,
+    "quadro": 639,
+    "caixa": [
+     -59,
+     -59,
+     24,
+     24
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 75,
+    "dy": -2,
+    "quadro": 640,
+    "caixa": [
+     -75,
+     -75,
+     2,
+     2
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 75,
+    "dy": -3,
+    "quadro": 641,
+    "caixa": [
+     -75,
+     -75,
+     3,
+     3
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 75,
+    "dy": -4,
+    "quadro": 642,
+    "caixa": [
+     -75,
+     -75,
+     4,
+     4
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 75,
+    "dy": -2,
+    "quadro": 640,
+    "caixa": [
+     -75,
+     -75,
+     2,
+     2
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 75,
+    "dy": -3,
+    "quadro": 641,
+    "caixa": [
+     -75,
+     -75,
+     3,
+     3
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 75,
+    "dy": -4,
+    "quadro": 642,
+    "caixa": [
+     -75,
+     -75,
+     4,
+     4
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_2F49A": {
+  "endereco": "$2F49A",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 69,
+  "paleta_acoplada": 100,
+  "ancora": [
+   60,
+   76
+  ],
+  "passos": [
+   {
+    "dur": 255,
+    "flags": 1,
+    "dx": 0,
+    "dy": -4,
+    "quadro": 636,
+    "caixa": [
+     -12,
+     12,
+     -56,
+     4
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 294,
+    "flip": 1,
+    "dx": 9,
+    "dy": -20
+   }
+  ]
+ },
+ "script_2F4B4": {
+  "endereco": "$2F4B4",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 69,
+  "paleta_acoplada": 100,
+  "ancora": [
+   58,
+   93
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 60,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 60,
+    "flags": 1,
+    "dx": 2,
+    "dy": 0,
+    "quadro": 635,
+    "caixa": [
+     -14,
+     10,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 292,
+    "flip": 1,
+    "dx": -7,
+    "dy": -28
+   },
+   {
+    "quadro": 292,
+    "flip": 1,
+    "dx": -7,
+    "dy": -28
+   },
+   {
+    "quadro": 292,
+    "flip": 1,
+    "dx": -7,
+    "dy": -28
+   },
+   {
+    "quadro": 292,
+    "flip": 1,
+    "dx": 3,
+    "dy": -30
+   },
+   {
+    "quadro": 292,
+    "flip": 1,
+    "dx": -7,
+    "dy": -28
+   }
+  ]
+ },
+ "script_2F50E": {
+  "endereco": "$2F50E",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 69,
+  "paleta_acoplada": null,
+  "ancora": [
+   58,
+   76
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 60,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 60,
+    "flags": 1,
+    "dx": 2,
+    "dy": 0,
+    "quadro": 635,
+    "caixa": [
+     -14,
+     10,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_2F556": {
+  "endereco": "$2F556",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": null,
+  "ancora": [
+   66,
+   85
+  ],
+  "passos": [
+   {
+    "dur": 30,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -4,
+    "dy": 0,
+    "quadro": 632,
+    "caixa": [
+     -8,
+     16,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 633,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 633,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 12,
+    "flags": 1,
+    "dx": -4,
+    "dy": 0,
+    "quadro": 632,
+    "caixa": [
+     -8,
+     16,
+     -60,
+     0
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_2F5AA": {
+  "endereco": "$2F5AA",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 69,
+  "paleta_acoplada": 100,
+  "ancora": [
+   66,
+   76
+  ],
+  "passos": [
+   {
+    "dur": 10,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": 5,
+    "dy": 0,
+    "quadro": 637,
+    "caixa": [
+     -5,
+     -5,
+     40,
+     40
+    ]
+   },
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": 5,
+    "dy": 0,
+    "quadro": 637,
+    "caixa": [
+     -5,
+     -5,
+     40,
+     40
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 294,
+    "flip": 1,
+    "dx": 14,
+    "dy": -24
+   },
+   {
+    "quadro": 297,
+    "flip": 1,
+    "dx": -12,
+    "dy": 0
+   },
+   {
+    "quadro": 298,
+    "flip": 1,
+    "dx": 2,
+    "dy": 0
+   }
+  ]
+ },
+ "script_2F5E4": {
+  "endereco": "$2F5E4",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": null,
+  "ancora": [
+   37,
+   32
+  ],
+  "passos": [
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": 5,
+    "dy": 0,
+    "quadro": 637,
+    "caixa": [
+     -5,
+     -5,
+     40,
+     40
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_301D0": {
+  "endereco": "$301D0",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 100,
+  "ancora": [
+   66,
+   81
+  ],
+  "passos": [
+   {
+    "dur": 30,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 745,
+    "flip": 1,
+    "dx": 6,
+    "dy": -19
+   }
+  ]
+ },
+ "script_301EA": {
+  "endereco": "$301EA",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 100,
+  "ancora": [
+   34,
+   67
+  ],
+  "passos": [
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 10,
+    "dy": 11,
+    "quadro": 613,
+    "caixa": [
+     -22,
+     2,
+     -71,
+     -11
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 9,
+    "dy": 12,
+    "quadro": 614,
+    "caixa": [
+     -21,
+     3,
+     -72,
+     -12
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 6,
+    "dy": 2,
+    "quadro": 615,
+    "caixa": [
+     -18,
+     6,
+     -62,
+     -2
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 7,
+    "dy": 3,
+    "quadro": 616,
+    "caixa": [
+     -19,
+     5,
+     -63,
+     -3
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 743,
+    "flip": 1,
+    "dx": -7,
+    "dy": -22
+   },
+   {
+    "quadro": 743,
+    "flip": 1,
+    "dx": -5,
+    "dy": -23
+   },
+   {
+    "quadro": 743,
+    "flip": 1,
+    "dx": -3,
+    "dy": -14
+   },
+   {
+    "quadro": 743,
+    "flip": 1,
+    "dx": -3,
+    "dy": -14
+   }
+  ]
+ },
+ "script_30234": {
+  "endereco": "$30234",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 100,
+  "ancora": [
+   34,
+   67
+  ],
+  "passos": [
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 7,
+    "dy": 3,
+    "quadro": 616,
+    "caixa": [
+     -19,
+     5,
+     -63,
+     -3
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 6,
+    "dy": 2,
+    "quadro": 615,
+    "caixa": [
+     -18,
+     6,
+     -62,
+     -2
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 9,
+    "dy": 12,
+    "quadro": 614,
+    "caixa": [
+     -21,
+     3,
+     -72,
+     -12
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 10,
+    "dy": 11,
+    "quadro": 613,
+    "caixa": [
+     -22,
+     2,
+     -71,
+     -11
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 743,
+    "flip": 1,
+    "dx": -3,
+    "dy": -14
+   },
+   {
+    "quadro": 743,
+    "flip": 1,
+    "dx": -3,
+    "dy": -14
+   },
+   {
+    "quadro": 743,
+    "flip": 1,
+    "dx": -5,
+    "dy": -23
+   },
+   {
+    "quadro": 743,
+    "flip": 1,
+    "dx": -7,
+    "dy": -22
+   }
+  ]
+ },
+ "script_3027E": {
+  "endereco": "$3027E",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": null,
+  "ancora": [
+   34,
+   59
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 10,
+    "dy": 11,
+    "quadro": 613,
+    "caixa": [
+     -22,
+     2,
+     -71,
+     -11
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 9,
+    "dy": 12,
+    "quadro": 614,
+    "caixa": [
+     -21,
+     3,
+     -72,
+     -12
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 6,
+    "dy": 2,
+    "quadro": 615,
+    "caixa": [
+     -18,
+     6,
+     -62,
+     -2
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 7,
+    "dy": 3,
+    "quadro": 616,
+    "caixa": [
+     -19,
+     5,
+     -63,
+     -3
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_302BA": {
+  "endereco": "$302BA",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 100,
+  "ancora": [
+   42,
+   73
+  ],
+  "passos": [
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 617,
+    "caixa": [
+     -7,
+     17,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -6,
+    "dy": 5,
+    "quadro": 618,
+    "caixa": [
+     -6,
+     18,
+     -65,
+     -5
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 4,
+    "dy": 3,
+    "quadro": 619,
+    "caixa": [
+     -16,
+     8,
+     -63,
+     -3
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -4,
+    "dy": 3,
+    "quadro": 620,
+    "caixa": [
+     -8,
+     16,
+     -63,
+     -3
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 744,
+    "flip": 1,
+    "dx": 7,
+    "dy": -14
+   },
+   {
+    "quadro": 744,
+    "flip": 1,
+    "dx": 8,
+    "dy": -18
+   },
+   {
+    "quadro": 744,
+    "flip": 1,
+    "dx": -2,
+    "dy": -17
+   },
+   {
+    "quadro": 744,
+    "flip": 1,
+    "dx": 6,
+    "dy": -16
+   }
+  ]
+ },
+ "script_30304": {
+  "endereco": "$30304",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 100,
+  "ancora": [
+   42,
+   73
+  ],
+  "passos": [
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -4,
+    "dy": 3,
+    "quadro": 620,
+    "caixa": [
+     -8,
+     16,
+     -63,
+     -3
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 4,
+    "dy": 3,
+    "quadro": 619,
+    "caixa": [
+     -16,
+     8,
+     -63,
+     -3
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -6,
+    "dy": 5,
+    "quadro": 618,
+    "caixa": [
+     -6,
+     18,
+     -65,
+     -5
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 617,
+    "caixa": [
+     -7,
+     17,
+     -60,
+     0
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 744,
+    "flip": 1,
+    "dx": 6,
+    "dy": -16
+   },
+   {
+    "quadro": 744,
+    "flip": 1,
+    "dx": -2,
+    "dy": -17
+   },
+   {
+    "quadro": 744,
+    "flip": 1,
+    "dx": 8,
+    "dy": -18
+   },
+   {
+    "quadro": 744,
+    "flip": 1,
+    "dx": 7,
+    "dy": -14
+   }
+  ]
+ },
+ "script_3034E": {
+  "endereco": "$3034E",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": null,
+  "ancora": [
+   42,
+   66
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 617,
+    "caixa": [
+     -7,
+     17,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -6,
+    "dy": 5,
+    "quadro": 618,
+    "caixa": [
+     -6,
+     18,
+     -65,
+     -5
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 4,
+    "dy": 3,
+    "quadro": 619,
+    "caixa": [
+     -16,
+     8,
+     -63,
+     -3
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -4,
+    "dy": 3,
+    "quadro": 620,
+    "caixa": [
+     -8,
+     16,
+     -63,
+     -3
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_3038A": {
+  "endereco": "$3038A",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 100,
+  "ancora": [
+   67,
+   83
+  ],
+  "passos": [
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 2,
+    "dy": 0,
+    "quadro": 621,
+    "caixa": [
+     -14,
+     10,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 622,
+    "caixa": [
+     -7,
+     17,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -2,
+    "dy": -2,
+    "quadro": 623,
+    "caixa": [
+     -10,
+     14,
+     -58,
+     2
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -5,
+    "dy": -2,
+    "quadro": 624,
+    "caixa": [
+     -7,
+     17,
+     -58,
+     2
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 745,
+    "flip": 1,
+    "dx": -2,
+    "dy": -19
+   },
+   {
+    "quadro": 745,
+    "flip": 1,
+    "dx": 5,
+    "dy": -21
+   },
+   {
+    "quadro": 745,
+    "flip": 1,
+    "dx": 2,
+    "dy": -17
+   },
+   {
+    "quadro": 745,
+    "flip": 1,
+    "dx": 5,
+    "dy": -19
+   }
+  ]
+ },
+ "script_303D4": {
+  "endereco": "$303D4",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 100,
+  "ancora": [
+   67,
+   83
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 2,
+    "dy": 0,
+    "quadro": 621,
+    "caixa": [
+     -14,
+     10,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 622,
+    "caixa": [
+     -7,
+     17,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -2,
+    "dy": -2,
+    "quadro": 623,
+    "caixa": [
+     -10,
+     14,
+     -58,
+     2
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -5,
+    "dy": -2,
+    "quadro": 624,
+    "caixa": [
+     -7,
+     17,
+     -58,
+     2
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 745,
+    "flip": 1,
+    "dx": -2,
+    "dy": -19
+   },
+   {
+    "quadro": 745,
+    "flip": 1,
+    "dx": 5,
+    "dy": -21
+   },
+   {
+    "quadro": 745,
+    "flip": 1,
+    "dx": 2,
+    "dy": -17
+   },
+   {
+    "quadro": 745,
+    "flip": 1,
+    "dx": 5,
+    "dy": -19
+   }
+  ]
+ },
+ "script_3041E": {
+  "endereco": "$3041E",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": null,
+  "ancora": [
+   67,
+   67
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 2,
+    "dy": 0,
+    "quadro": 621,
+    "caixa": [
+     -14,
+     10,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 622,
+    "caixa": [
+     -7,
+     17,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -2,
+    "dy": -2,
+    "quadro": 623,
+    "caixa": [
+     -10,
+     14,
+     -58,
+     2
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -5,
+    "dy": -2,
+    "quadro": 624,
+    "caixa": [
+     -7,
+     17,
+     -58,
+     2
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_3045A": {
+  "endereco": "$3045A",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 100,
+  "ancora": [
+   66,
+   82
+  ],
+  "passos": [
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": -4,
+    "dy": 0,
+    "quadro": 629,
+    "caixa": [
+     -8,
+     16,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 16,
+    "flags": 1,
+    "dx": -4,
+    "dy": 0,
+    "quadro": 630,
+    "caixa": [
+     -8,
+     16,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -2,
+    "dy": 0,
+    "quadro": 631,
+    "caixa": [
+     -10,
+     14,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 26,
+    "flags": 1,
+    "dx": -2,
+    "dy": 0,
+    "quadro": 631,
+    "caixa": [
+     -10,
+     14,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 745,
+    "flip": 1,
+    "dx": 6,
+    "dy": -19
+   },
+   {
+    "quadro": 745,
+    "flip": 1,
+    "dx": 6,
+    "dy": -19
+   },
+   {
+    "quadro": 745,
+    "flip": 1,
+    "dx": 3,
+    "dy": -19
+   },
+   {
+    "quadro": 745,
+    "flip": 1,
+    "dx": 3,
+    "dy": -20
+   },
+   {
+    "quadro": 745,
+    "flip": 1,
+    "dx": 3,
+    "dy": -18
+   },
+   {
+    "quadro": 745,
+    "flip": 1,
+    "dx": 3,
+    "dy": -18
+   },
+   {
+    "quadro": 745,
+    "flip": 1,
+    "dx": 6,
+    "dy": -19
+   }
+  ]
+ },
+ "script_304D4": {
+  "endereco": "$304D4",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": null,
+  "ancora": [
+   -43,
+   49
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 59,
+    "dy": -24,
+    "quadro": 639,
+    "caixa": [
+     -59,
+     -59,
+     24,
+     24
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": 52,
+    "dy": -38,
+    "quadro": 638,
+    "caixa": [
+     -52,
+     -52,
+     38,
+     38
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": 59,
+    "dy": -24,
+    "quadro": 639,
+    "caixa": [
+     -59,
+     -59,
+     24,
+     24
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 75,
+    "dy": -2,
+    "quadro": 640,
+    "caixa": [
+     -75,
+     -75,
+     2,
+     2
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 75,
+    "dy": -3,
+    "quadro": 641,
+    "caixa": [
+     -75,
+     -75,
+     3,
+     3
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 75,
+    "dy": -4,
+    "quadro": 642,
+    "caixa": [
+     -75,
+     -75,
+     4,
+     4
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 75,
+    "dy": -2,
+    "quadro": 640,
+    "caixa": [
+     -75,
+     -75,
+     2,
+     2
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 75,
+    "dy": -3,
+    "quadro": 641,
+    "caixa": [
+     -75,
+     -75,
+     3,
+     3
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 75,
+    "dy": -4,
+    "quadro": 642,
+    "caixa": [
+     -75,
+     -75,
+     4,
+     4
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_3054C": {
+  "endereco": "$3054C",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 100,
+  "ancora": [
+   60,
+   71
+  ],
+  "passos": [
+   {
+    "dur": 255,
+    "flags": 1,
+    "dx": 0,
+    "dy": -4,
+    "quadro": 636,
+    "caixa": [
+     -12,
+     12,
+     -56,
+     4
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 746,
+    "flip": 1,
+    "dx": -3,
+    "dy": -8
+   }
+  ]
+ },
+ "script_30566": {
+  "endereco": "$30566",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 101,
+  "ancora": [
+   58,
+   84
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 60,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 60,
+    "flags": 1,
+    "dx": 2,
+    "dy": 0,
+    "quadro": 635,
+    "caixa": [
+     -14,
+     10,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 746,
+    "flip": 1,
+    "dx": -16,
+    "dy": -22
+   },
+   {
+    "quadro": 746,
+    "flip": 1,
+    "dx": -16,
+    "dy": -22
+   },
+   {
+    "quadro": 746,
+    "flip": 1,
+    "dx": -16,
+    "dy": -22
+   },
+   {
+    "quadro": 746,
+    "flip": 1,
+    "dx": -5,
+    "dy": -25
+   },
+   {
+    "quadro": 746,
+    "flip": 1,
+    "dx": -16,
+    "dy": -22
+   }
+  ]
+ },
+ "script_305C0": {
+  "endereco": "$305C0",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": null,
+  "ancora": [
+   58,
+   76
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 60,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 60,
+    "flags": 1,
+    "dx": 2,
+    "dy": 0,
+    "quadro": 635,
+    "caixa": [
+     -14,
+     10,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_30608": {
+  "endereco": "$30608",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": null,
+  "ancora": [
+   66,
+   85
+  ],
+  "passos": [
+   {
+    "dur": 30,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -4,
+    "dy": 0,
+    "quadro": 632,
+    "caixa": [
+     -8,
+     16,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 633,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 633,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 12,
+    "flags": 1,
+    "dx": -4,
+    "dy": 0,
+    "quadro": 632,
+    "caixa": [
+     -8,
+     16,
+     -60,
+     0
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_3065C": {
+  "endereco": "$3065C",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 101,
+  "ancora": [
+   66,
+   81
+  ],
+  "passos": [
+   {
+    "dur": 10,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": 5,
+    "dy": 0,
+    "quadro": 637,
+    "caixa": [
+     -5,
+     -5,
+     40,
+     40
+    ]
+   },
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": 5,
+    "dy": 0,
+    "quadro": 637,
+    "caixa": [
+     -5,
+     -5,
+     40,
+     40
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 745,
+    "flip": 1,
+    "dx": 6,
+    "dy": -19
+   },
+   {
+    "quadro": 747,
+    "flip": 1,
+    "dx": -7,
+    "dy": 0
+   },
+   {
+    "quadro": 748,
+    "flip": 1,
+    "dx": -3,
+    "dy": 0
+   }
+  ]
+ },
+ "script_30696": {
+  "endereco": "$30696",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": null,
+  "ancora": [
+   37,
+   32
+  ],
+  "passos": [
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": 5,
+    "dy": 0,
+    "quadro": 637,
+    "caixa": [
+     -5,
+     -5,
+     40,
+     40
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_312AE": {
+  "endereco": "$312AE",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 119,
+  "ancora": [
+   66,
+   71
+  ],
+  "passos": [
+   {
+    "dur": 30,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 975,
+    "flip": 1,
+    "dx": 14,
+    "dy": -28
+   }
+  ]
+ },
+ "script_312C8": {
+  "endereco": "$312C8",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 119,
+  "ancora": [
+   34,
+   63
+  ],
+  "passos": [
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 10,
+    "dy": 11,
+    "quadro": 613,
+    "caixa": [
+     -22,
+     2,
+     -71,
+     -11
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 9,
+    "dy": 12,
+    "quadro": 614,
+    "caixa": [
+     -21,
+     3,
+     -72,
+     -12
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 6,
+    "dy": 2,
+    "quadro": 615,
+    "caixa": [
+     -18,
+     6,
+     -62,
+     -2
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 7,
+    "dy": 3,
+    "quadro": 616,
+    "caixa": [
+     -19,
+     5,
+     -63,
+     -3
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 972,
+    "flip": 1,
+    "dx": -1,
+    "dy": -27
+   },
+   {
+    "quadro": 972,
+    "flip": 1,
+    "dx": 0,
+    "dy": -27
+   },
+   {
+    "quadro": 972,
+    "flip": 1,
+    "dx": 3,
+    "dy": -18
+   },
+   {
+    "quadro": 972,
+    "flip": 1,
+    "dx": 2,
+    "dy": -18
+   }
+  ]
+ },
+ "script_31312": {
+  "endereco": "$31312",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 119,
+  "ancora": [
+   34,
+   63
+  ],
+  "passos": [
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 7,
+    "dy": 3,
+    "quadro": 616,
+    "caixa": [
+     -19,
+     5,
+     -63,
+     -3
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 6,
+    "dy": 2,
+    "quadro": 615,
+    "caixa": [
+     -18,
+     6,
+     -62,
+     -2
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 9,
+    "dy": 12,
+    "quadro": 614,
+    "caixa": [
+     -21,
+     3,
+     -72,
+     -12
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 10,
+    "dy": 11,
+    "quadro": 613,
+    "caixa": [
+     -22,
+     2,
+     -71,
+     -11
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 972,
+    "flip": 1,
+    "dx": 2,
+    "dy": -18
+   },
+   {
+    "quadro": 972,
+    "flip": 1,
+    "dx": 3,
+    "dy": -18
+   },
+   {
+    "quadro": 972,
+    "flip": 1,
+    "dx": 0,
+    "dy": -27
+   },
+   {
+    "quadro": 972,
+    "flip": 1,
+    "dx": -1,
+    "dy": -27
+   }
+  ]
+ },
+ "script_3135C": {
+  "endereco": "$3135C",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": null,
+  "ancora": [
+   34,
+   59
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 10,
+    "dy": 11,
+    "quadro": 613,
+    "caixa": [
+     -22,
+     2,
+     -71,
+     -11
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 9,
+    "dy": 12,
+    "quadro": 614,
+    "caixa": [
+     -21,
+     3,
+     -72,
+     -12
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 6,
+    "dy": 2,
+    "quadro": 615,
+    "caixa": [
+     -18,
+     6,
+     -62,
+     -2
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 7,
+    "dy": 3,
+    "quadro": 616,
+    "caixa": [
+     -19,
+     5,
+     -63,
+     -3
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_31398": {
+  "endereco": "$31398",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 121,
+  "ancora": [
+   42,
+   66
+  ],
+  "passos": [
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 617,
+    "caixa": [
+     -7,
+     17,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -6,
+    "dy": 5,
+    "quadro": 618,
+    "caixa": [
+     -6,
+     18,
+     -65,
+     -5
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 4,
+    "dy": 3,
+    "quadro": 619,
+    "caixa": [
+     -16,
+     8,
+     -63,
+     -3
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -4,
+    "dy": 3,
+    "quadro": 620,
+    "caixa": [
+     -8,
+     16,
+     -63,
+     -3
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 973,
+    "flip": 1,
+    "dx": 10,
+    "dy": -17
+   },
+   {
+    "quadro": 973,
+    "flip": 1,
+    "dx": 12,
+    "dy": -21
+   },
+   {
+    "quadro": 973,
+    "flip": 1,
+    "dx": 3,
+    "dy": -20
+   },
+   {
+    "quadro": 973,
+    "flip": 1,
+    "dx": 10,
+    "dy": -19
+   }
+  ]
+ },
+ "script_313E2": {
+  "endereco": "$313E2",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 121,
+  "ancora": [
+   42,
+   66
+  ],
+  "passos": [
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -4,
+    "dy": 3,
+    "quadro": 620,
+    "caixa": [
+     -8,
+     16,
+     -63,
+     -3
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 4,
+    "dy": 3,
+    "quadro": 619,
+    "caixa": [
+     -16,
+     8,
+     -63,
+     -3
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -6,
+    "dy": 5,
+    "quadro": 618,
+    "caixa": [
+     -6,
+     18,
+     -65,
+     -5
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 617,
+    "caixa": [
+     -7,
+     17,
+     -60,
+     0
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 973,
+    "flip": 1,
+    "dx": 10,
+    "dy": -19
+   },
+   {
+    "quadro": 973,
+    "flip": 1,
+    "dx": 3,
+    "dy": -20
+   },
+   {
+    "quadro": 973,
+    "flip": 1,
+    "dx": 12,
+    "dy": -21
+   },
+   {
+    "quadro": 973,
+    "flip": 1,
+    "dx": 10,
+    "dy": -17
+   }
+  ]
+ },
+ "script_3142C": {
+  "endereco": "$3142C",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": null,
+  "ancora": [
+   42,
+   66
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 617,
+    "caixa": [
+     -7,
+     17,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -6,
+    "dy": 5,
+    "quadro": 618,
+    "caixa": [
+     -6,
+     18,
+     -65,
+     -5
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 4,
+    "dy": 3,
+    "quadro": 619,
+    "caixa": [
+     -16,
+     8,
+     -63,
+     -3
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -4,
+    "dy": 3,
+    "quadro": 620,
+    "caixa": [
+     -8,
+     16,
+     -63,
+     -3
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_31468": {
+  "endereco": "$31468",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 121,
+  "ancora": [
+   67,
+   73
+  ],
+  "passos": [
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": 2,
+    "dy": 0,
+    "quadro": 621,
+    "caixa": [
+     -14,
+     10,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 622,
+    "caixa": [
+     -7,
+     17,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -2,
+    "dy": -2,
+    "quadro": 623,
+    "caixa": [
+     -10,
+     14,
+     -58,
+     2
+    ]
+   },
+   {
+    "dur": 6,
+    "flags": 1,
+    "dx": -5,
+    "dy": -2,
+    "quadro": 624,
+    "caixa": [
+     -7,
+     17,
+     -58,
+     2
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 975,
+    "flip": 1,
+    "dx": 6,
+    "dy": -28
+   },
+   {
+    "quadro": 975,
+    "flip": 1,
+    "dx": 13,
+    "dy": -30
+   },
+   {
+    "quadro": 975,
+    "flip": 1,
+    "dx": 10,
+    "dy": -26
+   },
+   {
+    "quadro": 975,
+    "flip": 1,
+    "dx": 13,
+    "dy": -28
+   }
+  ]
+ },
+ "script_314B2": {
+  "endereco": "$314B2",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 119,
+  "ancora": [
+   67,
+   73
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 2,
+    "dy": 0,
+    "quadro": 621,
+    "caixa": [
+     -14,
+     10,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 622,
+    "caixa": [
+     -7,
+     17,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -2,
+    "dy": -2,
+    "quadro": 623,
+    "caixa": [
+     -10,
+     14,
+     -58,
+     2
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -5,
+    "dy": -2,
+    "quadro": 624,
+    "caixa": [
+     -7,
+     17,
+     -58,
+     2
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 975,
+    "flip": 1,
+    "dx": 6,
+    "dy": -28
+   },
+   {
+    "quadro": 975,
+    "flip": 1,
+    "dx": 13,
+    "dy": -30
+   },
+   {
+    "quadro": 975,
+    "flip": 1,
+    "dx": 10,
+    "dy": -26
+   },
+   {
+    "quadro": 975,
+    "flip": 1,
+    "dx": 13,
+    "dy": -28
+   }
+  ]
+ },
+ "script_314FC": {
+  "endereco": "$314FC",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": null,
+  "ancora": [
+   67,
+   67
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 2,
+    "dy": 0,
+    "quadro": 621,
+    "caixa": [
+     -14,
+     10,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 622,
+    "caixa": [
+     -7,
+     17,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -2,
+    "dy": -2,
+    "quadro": 623,
+    "caixa": [
+     -10,
+     14,
+     -58,
+     2
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -5,
+    "dy": -2,
+    "quadro": 624,
+    "caixa": [
+     -7,
+     17,
+     -58,
+     2
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_31538": {
+  "endereco": "$31538",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 119,
+  "ancora": [
+   66,
+   75
+  ],
+  "passos": [
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": -4,
+    "dy": 0,
+    "quadro": 629,
+    "caixa": [
+     -8,
+     16,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 16,
+    "flags": 1,
+    "dx": -4,
+    "dy": 0,
+    "quadro": 630,
+    "caixa": [
+     -8,
+     16,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -2,
+    "dy": 0,
+    "quadro": 631,
+    "caixa": [
+     -10,
+     14,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 26,
+    "flags": 1,
+    "dx": -2,
+    "dy": 0,
+    "quadro": 631,
+    "caixa": [
+     -10,
+     14,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 975,
+    "flip": 1,
+    "dx": 14,
+    "dy": -28
+   },
+   {
+    "quadro": 975,
+    "flip": 1,
+    "dx": 14,
+    "dy": -28
+   },
+   {
+    "quadro": 975,
+    "flip": 1,
+    "dx": 11,
+    "dy": -28
+   },
+   {
+    "quadro": 975,
+    "flip": 1,
+    "dx": 11,
+    "dy": -28
+   },
+   {
+    "quadro": 975,
+    "flip": 1,
+    "dx": 11,
+    "dy": -27
+   },
+   {
+    "quadro": 975,
+    "flip": 1,
+    "dx": 11,
+    "dy": -27
+   },
+   {
+    "quadro": 975,
+    "flip": 1,
+    "dx": 14,
+    "dy": -28
+   }
+  ]
+ },
+ "script_315B2": {
+  "endereco": "$315B2",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": null,
+  "ancora": [
+   -43,
+   49
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 59,
+    "dy": -24,
+    "quadro": 639,
+    "caixa": [
+     -59,
+     -59,
+     24,
+     24
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": 52,
+    "dy": -38,
+    "quadro": 638,
+    "caixa": [
+     -52,
+     -52,
+     38,
+     38
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": 59,
+    "dy": -24,
+    "quadro": 639,
+    "caixa": [
+     -59,
+     -59,
+     24,
+     24
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 75,
+    "dy": -2,
+    "quadro": 640,
+    "caixa": [
+     -75,
+     -75,
+     2,
+     2
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 75,
+    "dy": -3,
+    "quadro": 641,
+    "caixa": [
+     -75,
+     -75,
+     3,
+     3
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 75,
+    "dy": -4,
+    "quadro": 642,
+    "caixa": [
+     -75,
+     -75,
+     4,
+     4
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 75,
+    "dy": -2,
+    "quadro": 640,
+    "caixa": [
+     -75,
+     -75,
+     2,
+     2
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 75,
+    "dy": -3,
+    "quadro": 641,
+    "caixa": [
+     -75,
+     -75,
+     3,
+     3
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 75,
+    "dy": -4,
+    "quadro": 642,
+    "caixa": [
+     -75,
+     -75,
+     4,
+     4
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_3162A": {
+  "endereco": "$3162A",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 119,
+  "ancora": [
+   60,
+   70
+  ],
+  "passos": [
+   {
+    "dur": 255,
+    "flags": 1,
+    "dx": 0,
+    "dy": -4,
+    "quadro": 636,
+    "caixa": [
+     -12,
+     12,
+     -56,
+     4
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 974,
+    "flip": 1,
+    "dx": 2,
+    "dy": -17
+   }
+  ]
+ },
+ "script_31644": {
+  "endereco": "$31644",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 119,
+  "ancora": [
+   58,
+   83
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 60,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 60,
+    "flags": 1,
+    "dx": 2,
+    "dy": 0,
+    "quadro": 635,
+    "caixa": [
+     -14,
+     10,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 974,
+    "flip": 1,
+    "dx": -11,
+    "dy": -31
+   },
+   {
+    "quadro": 974,
+    "flip": 1,
+    "dx": -11,
+    "dy": -31
+   },
+   {
+    "quadro": 974,
+    "flip": 1,
+    "dx": -11,
+    "dy": -31
+   },
+   {
+    "quadro": 974,
+    "flip": 1,
+    "dx": 0,
+    "dy": -34
+   },
+   {
+    "quadro": 974,
+    "flip": 1,
+    "dx": -11,
+    "dy": -31
+   }
+  ]
+ },
+ "script_3169E": {
+  "endereco": "$3169E",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": null,
+  "ancora": [
+   58,
+   76
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 60,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 60,
+    "flags": 1,
+    "dx": 2,
+    "dy": 0,
+    "quadro": 635,
+    "caixa": [
+     -14,
+     10,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 2,
+    "flags": 1,
+    "dx": 13,
+    "dy": 0,
+    "quadro": 634,
+    "caixa": [
+     -25,
+     -1,
+     -60,
+     0
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_316E6": {
+  "endereco": "$316E6",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": null,
+  "ancora": [
+   66,
+   85
+  ],
+  "passos": [
+   {
+    "dur": 30,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -4,
+    "dy": 0,
+    "quadro": 632,
+    "caixa": [
+     -8,
+     16,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 4,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 633,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 633,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 12,
+    "flags": 1,
+    "dx": -4,
+    "dy": 0,
+    "quadro": 632,
+    "caixa": [
+     -8,
+     16,
+     -60,
+     0
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "script_3173A": {
+  "endereco": "$3173A",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": 119,
+  "ancora": [
+   66,
+   71
+  ],
+  "passos": [
+   {
+    "dur": 10,
+    "flags": 1,
+    "dx": -6,
+    "dy": 0,
+    "quadro": 625,
+    "caixa": [
+     -6,
+     18,
+     -60,
+     0
+    ]
+   },
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": 5,
+    "dy": 0,
+    "quadro": 637,
+    "caixa": [
+     -5,
+     -5,
+     40,
+     40
+    ]
+   },
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": 5,
+    "dy": 0,
+    "quadro": 637,
+    "caixa": [
+     -5,
+     -5,
+     40,
+     40
+    ]
+   }
+  ],
+  "acoplado": [
+   {
+    "quadro": 975,
+    "flip": 1,
+    "dx": 14,
+    "dy": -28
+   },
+   {
+    "quadro": 976,
+    "flip": 1,
+    "dx": -14,
+    "dy": 0
+   },
+   {
+    "quadro": 977,
+    "flip": 1,
+    "dx": -4,
+    "dy": 0
+   }
+  ]
+ },
+ "script_31774": {
+  "endereco": "$31774",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 67,
+  "paleta_acoplada": null,
+  "ancora": [
+   37,
+   32
+  ],
+  "passos": [
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": 5,
+    "dy": 0,
+    "quadro": 637,
+    "caixa": [
+     -5,
+     -5,
+     40,
+     40
+    ]
+   }
+  ],
+  "acoplado": null
+ }
+}

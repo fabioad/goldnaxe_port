@@ -1,0 +1,29 @@
+script,bytes_por_passo,passos,estado_ativado_junto,rotulos_que_o_usam
+script_08FA6,4,16,,magia_tyris_niveis_1_a_4
+script_08FE6,8,4,,loc_0831C
+script_09008,8,3,,magia_tyris_nivel_5
+script_09022,8,2,,loc_08490
+script_09034,8,4,,loc_08490
+script_09056,8,3,,loc_089FE
+script_09070,8,3,,loc_08A14
+script_0908A,8,3,,loc_084A4
+script_090D2,8,1,,loc_08530
+script_090DC,8,3,,loc_08530
+script_09108,8,3,,(por tabela de ponteiros)
+script_09122,8,2,,(por tabela de ponteiros)
+script_09134,8,2,,(por tabela de ponteiros)
+script_0914C,8,6,,loc_08656
+script_0917E,8,4,,sub_08C90
+script_091E6,8,1,,(por tabela de ponteiros)
+script_091F0,8,1,,(por tabela de ponteiros)
+script_091FA,8,1,,(por tabela de ponteiros)
+script_09206,8,3,,(por tabela de ponteiros)
+script_09222,8,2,,(por tabela de ponteiros)
+script_09236,8,1,,(por tabela de ponteiros)
+script_09242,8,1,,(por tabela de ponteiros)
+script_0924E,8,3,,(por tabela de ponteiros)
+script_0926A,8,3,,(por tabela de ponteiros)
+script_09286,8,3,,(por tabela de ponteiros)
+script_092A2,8,3,,(por tabela de ponteiros)
+script_092BC,8,3,,(por tabela de ponteiros)
+script_092D6,8,2,,(por tabela de ponteiros)

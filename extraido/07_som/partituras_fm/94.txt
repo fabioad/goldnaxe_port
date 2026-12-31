@@ -1,0 +1,15 @@
+Comando $94, cabecalho em $15CC do Z80, 2 canal(is)
+
+canal 0: YM2151 1, multiplicador de duracao 1, dados $15DF, transposicao 5
+  15DF: f1 28            instrumento 40
+  15E1: 22 01            nota A#2, duracao 1
+  15E3: 18 04            nota C2, duracao 4
+  15E5: 00 10            pausa, duracao 16
+  15E7: e4               fim_do_canal
+
+canal 1: YM2151 2, multiplicador de duracao 1, dados $15DF, transposicao 6
+  15DF: f1 28            instrumento 40
+  15E1: 22 01            nota A#2, duracao 1
+  15E3: 18 04            nota C2, duracao 4
+  15E5: 00 10            pausa, duracao 16
+  15E7: e4               fim_do_canal

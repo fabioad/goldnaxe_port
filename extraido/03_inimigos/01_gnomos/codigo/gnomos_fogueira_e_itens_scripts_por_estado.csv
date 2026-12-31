@@ -1,0 +1,15 @@
+script,bytes_por_passo,passos,estado_ativado_junto,rotulos_que_o_usam
+script_1870A,12,1,,loc_17DBC sub_17BF8
+script_18722,12,1,,loc_17DBC
+script_1873A,12,3,0,loc_180A6 sub_17D30
+script_1876A,12,8,,loc_18308 loc_185BC loc_185D0
+script_187D6,12,8,,loc_18308 loc_185BC loc_185D0
+script_18842,12,8,,loc_182FA loc_1858E
+script_188AE,12,8,,loc_182FA loc_1858E
+script_1891A,12,5,4,loc_1834C loc_183E2
+script_18962,12,5,4,loc_1834C loc_183E2
+script_189AA,12,5,10,gnomo_estado_06
+script_189F2,12,5,10,gnomo_estado_06
+script_18A3A,12,6,11,gnomo_estado_10
+script_18A8E,12,1,11,gnomo_estado_10
+script_18AA6,12,3,,cria_objeto_17B88

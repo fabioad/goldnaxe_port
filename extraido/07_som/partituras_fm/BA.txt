@@ -1,0 +1,41 @@
+Comando $BA, cabecalho em $1E0C do Z80, 2 canal(is)
+
+canal 0: YM2151 3, multiplicador de duracao 1, dados $1E1F, transposicao -2
+  1E1F: f1 42            instrumento 66
+  1E21: 08 06            nota G#0, duracao 6
+  1E23: 00 02            pausa, duracao 2
+  1E25: 20 02            nota G#2, duracao 2
+  1E27: 1c 02            nota E2, duracao 2
+  1E29: 18 02            nota C2, duracao 2
+  1E2B: 10 02            nota E1, duracao 2
+  1E2D: 0c 02            nota C1, duracao 2
+  1E2F: 08 02            nota G#0, duracao 2
+  1E31: 0c 02            nota C1, duracao 2
+  1E33: 0e 02            nota D1, duracao 2
+  1E35: 04 08            nota E0, duracao 8
+  1E37: 08 04            nota G#0, duracao 4
+  1E39: f4               ligadura
+  1E3A: 04 10            nota E0, duracao 16
+  1E3C: ee               modo_deslizamento_desliga_com_ligadura
+  1E3D: 00 60            pausa, duracao 96
+  1E3F: e4               fim_do_canal
+
+canal 1: YM2151 4, multiplicador de duracao 1, dados $1E40, transposicao -3
+  1E40: f1 43            instrumento 67
+  1E42: 08 06            nota G#0, duracao 6
+  1E44: 00 02            pausa, duracao 2
+  1E46: 10 02            nota E1, duracao 2
+  1E48: 14 02            nota G#1, duracao 2
+  1E4A: 12 02            nota F#1, duracao 2
+  1E4C: 10 02            nota E1, duracao 2
+  1E4E: 0c 02            nota C1, duracao 2
+  1E50: 08 02            nota G#0, duracao 2
+  1E52: 0c 02            nota C1, duracao 2
+  1E54: 0e 02            nota D1, duracao 2
+  1E56: 04 08            nota E0, duracao 8
+  1E58: 08 04            nota G#0, duracao 4
+  1E5A: f4               ligadura
+  1E5B: 04 10            nota E0, duracao 16
+  1E5D: ee               modo_deslizamento_desliga_com_ligadura
+  1E5E: 00 60            pausa, duracao 96
+  1E60: e4               fim_do_canal

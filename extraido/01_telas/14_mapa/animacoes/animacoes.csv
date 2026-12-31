@@ -1,0 +1,17 @@
+objeto,manipulador,arquivo,script,formato,passos,paleta,quadros_de_tela_vistos
+pena_do_mapa,$0726A,quadro_1042_pal80.png,,,1,$80,2806
+rainha_solta_c,$0B766,script_0D0AC_pal5B.gif,$0D0AC,8,3,$5B,4
+rei_solto,$0B7CA,script_0D0D0_pal5C.gif,$0D0D0,8,4,$5C,4
+corrente_c,$0B87A,script_0D180_pal8D.gif,$0D180,8,1,$8D,4
+corrente_c,$0B87A,script_0D18A_pal8D.gif,$0D18A,8,1,$8D,4
+corrente_d,$0B8FE,script_0D194_pal8D.gif,$0D194,8,1,$8D,24
+corrente_d,$0B8FE,script_0D19E_pal8D.gif,$0D19E,8,1,$8D,24
+ax_battler,$0D3FE,script_0E03E_pal13.gif,$0E03E,12,6,$13,4
+ax_battler,$0D3FE,script_0E13A_pal13.gif,$0E13A,12,10,$13,4
+tyris_flare,$10CE4,script_1192A_pal14.gif,$1192A,12,1,$14,4
+tyris_flare,$10CE4,script_11DA0_pal14.gif,$11DA0,12,10,$14,4
+gilius_thunderhead,$144C0,script_151FC_pal15.gif,$151FC,12,8,$15,4
+fogueira,$17BE6,script_18AA6_pal6C.gif,$18AA6,12,3,$6C,16
+frasco_ou_comida,$17E9C,script_1870A_pal4A.gif,$1870A,12,1,$4A,8
+frasco_ou_comida,$17E9C,script_18722_pal7F.gif,$18722,12,1,$7F,4
+death_adder,$34E56,script_36070_pal50.gif,$36070,12,1,$50,4

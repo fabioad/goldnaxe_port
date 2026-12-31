@@ -1,0 +1,52 @@
+arquivo,endereco,formato,passos,duracao_em_quadros,paleta,visto_em_execucao,quadros
+script_2BD70.gif,$2BD70,12,1,1,$23,sim,191
+script_2BD8A.gif,$2BD8A,12,4,24,$23,sim,181 182 183 184
+script_2BDD4.gif,$2BDD4,12,4,24,$23,sim,184 183 182 181
+script_2BE1E.gif,$2BE1E,12,4,16,$23,nao,181 182 183 184
+script_2BE5A.gif,$2BE5A,12,4,24,$23,sim,185 186 187 188
+script_2BEA4.gif,$2BEA4,12,4,24,$23,sim,188 187 186 185
+script_2BEEE.gif,$2BEEE,12,4,16,$23,nao,185 186 187 188
+script_2BF2A.gif,$2BF2A,12,4,24,$23,nao,189 194 190 195
+script_2BF74.gif,$2BF74,12,4,16,$23,nao,189 194 190 195
+script_2BFBE.gif,$2BFBE,12,4,16,$23,nao,189 194 190 195
+script_2BFFA.gif,$2BFFA,12,13,64,$23,sim,191 191 196 197 198 199 199 191 196 197 198 199 191
+script_2C0D4.gif,$2C0D4,12,2,263,$23,nao,202 200
+script_2C0FE.gif,$2C0FE,12,5,128,$23,nao,200 200 201 201 200
+script_2C158.gif,$2C158,12,5,128,$23,nao,200 200 201 201 200
+script_2C1A0.gif,$2C1A0,12,6,62,$23,sim,191 191 192 193 193 192
+script_2C20A.gif,$2C20A,12,3,26,$23,sim,181 203 203
+script_2C244.gif,$2C244,12,1,12,$23,sim,203
+script_2CE16.gif,$2CE16,12,1,1,$23,sim,191
+script_2CE30.gif,$2CE30,12,4,24,$23,sim,181 182 183 184
+script_2CE7A.gif,$2CE7A,12,4,24,$23,sim,184 183 182 181
+script_2CEC4.gif,$2CEC4,12,4,16,$23,sim,181 182 183 184
+script_2CF00.gif,$2CF00,12,4,24,$23,sim,185 186 187 188
+script_2CF4A.gif,$2CF4A,12,4,24,$23,nao,188 187 186 185
+script_2CF94.gif,$2CF94,12,4,16,$23,sim,185 186 187 188
+script_2CFD0.gif,$2CFD0,12,4,24,$23,sim,189 194 190 195
+script_2D01A.gif,$2D01A,12,4,16,$23,nao,189 194 190 195
+script_2D064.gif,$2D064,12,4,16,$23,sim,189 194 190 195
+script_2D0A0.gif,$2D0A0,12,13,64,$23,sim,191 191 196 197 198 199 199 191 196 197 198 199 191
+script_2D17A.gif,$2D17A,12,2,263,$23,nao,202 200
+script_2D1A4.gif,$2D1A4,12,5,128,$23,nao,200 200 201 201 200
+script_2D1FE.gif,$2D1FE,12,5,128,$23,nao,200 200 201 201 200
+script_2D246.gif,$2D246,12,6,62,$23,sim,191 191 192 193 193 192
+script_2D2B0.gif,$2D2B0,12,3,26,$23,sim,181 203 203
+script_2D2EA.gif,$2D2EA,12,1,12,$23,sim,203
+script_2DEDC.gif,$2DEDC,12,1,1,$23,nao,191
+script_2DEF6.gif,$2DEF6,12,4,24,$23,nao,181 182 183 184
+script_2DF40.gif,$2DF40,12,4,24,$23,nao,184 183 182 181
+script_2DF8A.gif,$2DF8A,12,4,16,$23,nao,181 182 183 184
+script_2DFC6.gif,$2DFC6,12,4,24,$23,nao,185 186 187 188
+script_2E010.gif,$2E010,12,4,24,$23,nao,188 187 186 185
+script_2E05A.gif,$2E05A,12,4,16,$23,nao,185 186 187 188
+script_2E096.gif,$2E096,12,4,24,$23,nao,189 194 190 195
+script_2E0E0.gif,$2E0E0,12,4,16,$23,nao,189 194 190 195
+script_2E12A.gif,$2E12A,12,4,16,$23,nao,189 194 190 195
+script_2E166.gif,$2E166,12,13,64,$23,nao,191 191 196 197 198 199 199 191 196 197 198 199 191
+script_2E240.gif,$2E240,12,2,263,$23,nao,202 200
+script_2E26A.gif,$2E26A,12,5,128,$23,nao,200 200 201 201 200
+script_2E2C4.gif,$2E2C4,12,5,128,$23,nao,200 200 201 201 200
+script_2E30C.gif,$2E30C,12,6,62,$23,nao,191 191 192 193 193 192
+script_2E376.gif,$2E376,12,3,26,$23,nao,181 203 203
+script_2E3B0.gif,$2E3B0,12,1,12,$23,nao,203

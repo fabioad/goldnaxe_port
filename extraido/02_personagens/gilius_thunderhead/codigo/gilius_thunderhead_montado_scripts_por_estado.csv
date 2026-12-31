@@ -1,0 +1,36 @@
+script,bytes_por_passo,passos,estado_ativado_junto,rotulos_que_o_usam
+script_1619A,12,4,31,loc_15E90
+script_161E4,12,1,0,loc_15A36
+script_161FE,12,4,,loc_15B8E loc_15BFA
+script_16248,12,4,,(por tabela de ponteiros)
+script_16292,12,4,,loc_15B8E
+script_162DC,12,4,,(por tabela de ponteiros)
+script_16326,12,4,2,loc_15BA6
+script_16370,12,7,22,gilius_na_cauda_golpe_0
+script_163EA,12,2,3,loc_15C48
+script_16414,12,5,4,loc_15CC8 loc_15DA2
+script_1646E,12,6,6,sub_15EE4
+script_164D8,12,3,11,sub_15EBA
+script_16512,12,1,18 19,sub_15F42 sub_15F9A
+script_16D80,12,4,31,loc_16A76
+script_16DCA,12,1,0,loc_16622
+script_16DE4,12,4,,loc_1677A loc_167E6
+script_16E2E,12,4,,loc_1677A
+script_16E78,12,4,2,loc_16792
+script_16EC2,12,7,22,gilius_no_azul_golpe_0
+script_16F3C,12,1,3,loc_16834
+script_16F56,12,5,4,loc_168B4 loc_1698E
+script_16FB0,12,6,6,sub_16ACA
+script_17004,12,3,11,sub_16AA0
+script_1703E,12,1,18 19,sub_16B28 sub_16B80
+script_178B6,12,4,31,loc_175AC
+script_17900,12,1,0,loc_1714E
+script_1791A,12,4,,loc_172A6 loc_17312
+script_17964,12,4,,loc_172A6
+script_179AE,12,4,2,loc_172BE
+script_179F8,12,7,22,gilius_no_vermelho_golpe_0
+script_17A72,12,1,3,loc_17360
+script_17A8C,12,5,4,loc_173E0 loc_174BA
+script_17AE6,12,6,6,sub_17600
+script_17B3A,12,3,11,sub_175D6
+script_17B74,12,1,18 19,sub_1765E sub_176B6

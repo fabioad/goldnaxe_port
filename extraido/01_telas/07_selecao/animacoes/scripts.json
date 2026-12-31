@@ -1,0 +1,184 @@
+{
+ "personagem_no_carrossel/script_0296A_pal13": {
+  "endereco": "$0296A",
+  "formato": 8,
+  "interpretador": "$BE34",
+  "paleta": 19,
+  "paleta_acoplada": null,
+  "ancora": [
+   22,
+   83
+  ],
+  "passos": [
+   {
+    "dur": 1,
+    "flags": 0,
+    "dx": 2,
+    "dy": 0,
+    "quadro": 450
+   }
+  ],
+  "acoplado": null
+ },
+ "personagem_no_carrossel/script_02974_pal14": {
+  "endereco": "$02974",
+  "formato": 8,
+  "interpretador": "$BE34",
+  "paleta": 20,
+  "paleta_acoplada": null,
+  "ancora": [
+   33,
+   82
+  ],
+  "passos": [
+   {
+    "dur": 1,
+    "flags": 0,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 451
+   }
+  ],
+  "acoplado": null
+ },
+ "personagem_no_carrossel/script_0297E_pal15": {
+  "endereco": "$0297E",
+  "formato": 8,
+  "interpretador": "$BE34",
+  "paleta": 21,
+  "paleta_acoplada": null,
+  "ancora": [
+   33,
+   78
+  ],
+  "passos": [
+   {
+    "dur": 1,
+    "flags": 0,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 452
+   }
+  ],
+  "acoplado": null
+ },
+ "personagem_no_carrossel/script_02988_pal45": {
+  "endereco": "$02988",
+  "formato": 8,
+  "interpretador": "$BE34",
+  "paleta": 69,
+  "paleta_acoplada": null,
+  "ancora": [
+   14,
+   62
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 0,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 0
+   },
+   {
+    "dur": 4,
+    "flags": 0,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 582
+   },
+   {
+    "dur": 3,
+    "flags": 1,
+    "dx": 0,
+    "dy": -4,
+    "quadro": 582
+   },
+   {
+    "dur": 4,
+    "flags": 0,
+    "dx": 0,
+    "dy": -8,
+    "quadro": 583
+   },
+   {
+    "dur": 3,
+    "flags": 1,
+    "dx": 0,
+    "dy": -12,
+    "quadro": 583
+   },
+   {
+    "dur": 3,
+    "flags": 0,
+    "dx": 0,
+    "dy": -16,
+    "quadro": 584
+   }
+  ],
+  "acoplado": null
+ },
+ "personagem_no_carrossel/script_029BA_pal13": {
+  "endereco": "$029BA",
+  "formato": 8,
+  "interpretador": "$BE34",
+  "paleta": 19,
+  "paleta_acoplada": null,
+  "ancora": [
+   22,
+   83
+  ],
+  "passos": [
+   {
+    "dur": 1,
+    "flags": 0,
+    "dx": 2,
+    "dy": 0,
+    "quadro": 450
+   }
+  ],
+  "acoplado": null
+ },
+ "personagem_no_carrossel/script_029C4_pal14": {
+  "endereco": "$029C4",
+  "formato": 8,
+  "interpretador": "$BE34",
+  "paleta": 20,
+  "paleta_acoplada": null,
+  "ancora": [
+   33,
+   82
+  ],
+  "passos": [
+   {
+    "dur": 1,
+    "flags": 0,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 451
+   }
+  ],
+  "acoplado": null
+ },
+ "personagem_no_carrossel/script_029CE_pal15": {
+  "endereco": "$029CE",
+  "formato": 8,
+  "interpretador": "$BE34",
+  "paleta": 21,
+  "paleta_acoplada": null,
+  "ancora": [
+   33,
+   78
+  ],
+  "passos": [
+   {
+    "dur": 1,
+    "flags": 0,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 452
+   }
+  ],
+  "acoplado": null
+ }
+}

@@ -1,0 +1,30 @@
+script,bytes_por_passo,passos,estado_ativado_junto,rotulos_que_o_usam
+script_0DFEA,12,1,0:parado,cria_ax_battler loc_0D4B4
+script_0E002,12,4,31:lancando_magia,loc_0DA56
+script_0E03E,12,6,,loc_01568 loc_016AC loc_0D618 loc_0D684
+script_0E092,12,6,,loc_0D618
+script_0E0E6,12,6,2:correndo,loc_0D630
+script_0E13A,12,10,20:golpe_1,ax_golpe_0
+script_0E1E4,12,7,21:golpe_1_sequencia,loc_0DE8A
+script_0E25E,12,7,22:golpe_2,ax_golpe_1
+script_0E2D8,12,7,23:golpe_com_o_cabo_1,ax_golpe_2
+script_0E338,12,6,24:golpe_com_o_cabo_2,ax_golpe_3
+script_0E38C,12,8,25:golpe_finalizador,ax_golpe_4
+script_0E416,12,8,26:chute,ax_golpe_5
+script_0E482,12,6,27:arremesso,ax_golpe_6
+script_0E4D6,12,10,28:ataque_giratorio,loc_0D9CE
+script_0E580,12,1,3:ataque_correndo,loc_0D6D2
+script_0E598,12,5,4:salto,loc_0D752 loc_0D83C loc_0D8DE
+script_0E5E0,12,3,29:ataque_no_salto,loc_0D872
+script_0E61A,12,1,30:ataque_descendente,loc_0D8F0
+script_0E634,12,3,6:atingido_1,ax_reacao_00
+script_0E664,12,3,7:atingido_2,ax_reacao_01
+script_0E694,12,2,8:atingido_forte_1 9:atingido_forte_2,ax_reacao_02 ax_reacao_03
+script_0E6B8,12,5,10:derrubado_1 11:derrubado_2,ax_reacao_04 sub_0DB46
+script_0E700,12,7,12:agarrado_e_arremessado,ax_reacao_06
+script_0E760,12,7,15:arremessado_pelo_gigante,ax_reacao_09
+script_0E7C0,12,2,17:atingido_por_magia,ax_reacao_11
+script_0E7DC,12,3,10:derrubado_1,ax_estado_17_atingido_por_magia
+script_0E80C,12,3,18:levantando,loc_0DD54
+script_0E83C,12,1,19:morrendo,sub_0DDD6
+script_0E854,12,3,32:dormindo_no_bonus,cria_ax_battler

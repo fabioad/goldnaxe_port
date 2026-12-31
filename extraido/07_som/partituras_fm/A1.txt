@@ -1,0 +1,21 @@
+Comando $A1, cabecalho em $16DD do Z80, 2 canal(is)
+
+canal 0: YM2151 1, multiplicador de duracao 1, dados $16F0, transposicao 8
+  16F0: f1 2f            instrumento 47
+  16F2: 2c 01            nota G#3, duracao 1
+  16F4: 14 04            nota G#1, duracao 4
+  16F6: f4               ligadura
+  16F7: 04 04            nota E0, duracao 4
+  16F9: ee               modo_deslizamento_desliga_com_ligadura
+  16FA: 00 30            pausa, duracao 48
+  16FC: e4               fim_do_canal
+
+canal 1: YM2151 2, multiplicador de duracao 1, dados $16F0, transposicao 9
+  16F0: f1 2f            instrumento 47
+  16F2: 2c 01            nota G#3, duracao 1
+  16F4: 14 04            nota G#1, duracao 4
+  16F6: f4               ligadura
+  16F7: 04 04            nota E0, duracao 4
+  16F9: ee               modo_deslizamento_desliga_com_ligadura
+  16FA: 00 30            pausa, duracao 48
+  16FC: e4               fim_do_canal

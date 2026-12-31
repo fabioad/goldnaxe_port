@@ -1,0 +1,38 @@
+script,bytes_por_passo,passos,estado_ativado_junto,rotulos_que_o_usam
+script_0F0E0,12,4,31,loc_0EDD6
+script_0F12A,12,1,0,loc_0E97C
+script_0F144,12,4,,loc_0EAD4 loc_0EB40
+script_0F18E,12,4,,(por tabela de ponteiros)
+script_0F1D8,12,4,,loc_0EAD4
+script_0F222,12,4,,(por tabela de ponteiros)
+script_0F26C,12,4,2,loc_0EAEC
+script_0F2B6,12,7,22,ax_na_cauda_golpe_0
+script_0F330,12,2,3,loc_0EB8E
+script_0F35A,12,5,4,loc_0EC0E loc_0ECE8
+script_0F404,12,6,6,sub_0EE2A
+script_0F46E,12,4,11,sub_0EE00
+script_0F4B8,12,1,18 19,sub_0EE88 sub_0EEE0
+script_0FD26,12,4,31,loc_0FA1C
+script_0FD70,12,1,0,loc_0F5C8
+script_0FD8A,12,4,,loc_0F720 loc_0F78C
+script_0FDD4,12,4,,loc_0F720
+script_0FE1E,12,4,2,loc_0F738
+script_0FE68,12,7,22,ax_no_azul_golpe_0
+script_0FEDA,12,7,,(por tabela de ponteiros)
+script_0FF54,12,1,3,loc_0F7DA
+script_0FF6E,12,5,4,loc_0F85A loc_0F934
+script_0FFC8,12,6,6,sub_0FA70
+script_1001C,12,4,11,sub_0FA46
+script_10066,12,1,18 19,sub_0FACE sub_0FB26
+script_108DE,12,4,31,loc_105D4
+script_10928,12,1,0,loc_10176
+script_10942,12,4,,loc_102CE loc_1033A
+script_1098C,12,4,,loc_102CE
+script_109D6,12,4,2,loc_102E6
+script_10A20,12,7,22,ax_no_vermelho_golpe_0
+script_10A92,12,7,,(por tabela de ponteiros)
+script_10B0C,12,1,3,loc_10388
+script_10B26,12,5,4,loc_10408 loc_104E2
+script_10B80,12,6,6,sub_10628
+script_10BD4,12,4,11,sub_105FE
+script_10C1E,12,1,18 19,sub_10686 sub_106DE

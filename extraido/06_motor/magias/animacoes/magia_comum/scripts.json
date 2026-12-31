@@ -1,0 +1,44 @@
+{
+ "script_07CC0": {
+  "endereco": "$07CC0",
+  "formato": 8,
+  "interpretador": "$BE34",
+  "paleta": 74,
+  "paleta_acoplada": null,
+  "ancora": [
+   14,
+   24
+  ],
+  "passos": [
+   {
+    "dur": 4,
+    "flags": 0,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 1045
+   },
+   {
+    "dur": 32,
+    "flags": 0,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 517
+   },
+   {
+    "dur": 8,
+    "flags": 0,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 517
+   },
+   {
+    "dur": 4,
+    "flags": 0,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 1044
+   }
+  ],
+  "acoplado": null
+ }
+}

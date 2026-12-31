@@ -1,0 +1,161 @@
+Comando $B7, cabecalho em $1C8C do Z80, 2 canal(is)
+
+canal 0: YM2151 1, multiplicador de duracao 1, dados $1C9F, transposicao 2
+  1C9F: f1 3f            instrumento 63
+  1CA1: 08 04            nota G#0, duracao 4
+  1CA3: f4               ligadura
+  1CA4: 0c 04            nota C1, duracao 4
+  1CA6: 0e 06            nota D1, duracao 6
+  1CA8: 10 02            nota E1, duracao 2
+  1CAA: 0e 08            nota D1, duracao 8
+  1CAC: 08 08            nota G#0, duracao 8
+  1CAE: 0a 0c            nota A#0, duracao 12
+  1CB0: 0c 02            nota C1, duracao 2
+  1CB2: 10 08            nota E1, duracao 8
+  1CB4: 0e 08            nota D1, duracao 8
+  1CB6: 0c 04            nota C1, duracao 4
+  1CB8: 12 02            nota F#1, duracao 2
+  1CBA: 10 04            nota E1, duracao 4
+  1CBC: 0e 08            nota D1, duracao 8
+  1CBE: 0c 04            nota C1, duracao 4
+  1CC0: 0d 02            nota C#1, duracao 2
+  1CC2: 0e 08            nota D1, duracao 8
+  1CC4: 0c 08            nota C1, duracao 8
+  1CC6: 08 04            nota G#0, duracao 4
+  1CC8: 0c 02            nota C1, duracao 2
+  1CCA: 10 08            nota E1, duracao 8
+  1CCC: 12 08            nota F#1, duracao 8
+  1CCE: 13 04            nota G1, duracao 4
+  1CD0: 12 02            nota F#1, duracao 2
+  1CD2: 11 08            nota F1, duracao 8
+  1CD4: 12 08            nota F#1, duracao 8
+  1CD6: 11 04            nota F1, duracao 4
+  1CD8: 10 02            nota E1, duracao 2
+  1CDA: 12 04            nota F#1, duracao 4
+  1CDC: 10 08            nota E1, duracao 8
+  1CDE: 0e 04            nota D1, duracao 4
+  1CE0: 10 02            nota E1, duracao 2
+  1CE2: 12 08            nota F#1, duracao 8
+  1CE4: 10 08            nota E1, duracao 8
+  1CE6: 0c 04            nota C1, duracao 4
+  1CE8: 0e 02            nota D1, duracao 2
+  1CEA: 10 04            nota E1, duracao 4
+  1CEC: 0c 08            nota C1, duracao 8
+  1CEE: 08 04            nota G#0, duracao 4
+  1CF0: 0c 02            nota C1, duracao 2
+  1CF2: 0e 08            nota D1, duracao 8
+  1CF4: 12 08            nota F#1, duracao 8
+  1CF6: 10 04            nota E1, duracao 4
+  1CF8: 12 02            nota F#1, duracao 2
+  1CFA: 11 08            nota F1, duracao 8
+  1CFC: 12 08            nota F#1, duracao 8
+  1CFE: 11 04            nota F1, duracao 4
+  1D00: 10 02            nota E1, duracao 2
+  1D02: 12 04            nota F#1, duracao 4
+  1D04: 10 08            nota E1, duracao 8
+  1D06: 0e 04            nota D1, duracao 4
+  1D08: 10 02            nota E1, duracao 2
+  1D0A: 12 08            nota F#1, duracao 8
+  1D0C: 10 08            nota E1, duracao 8
+  1D0E: 0c 04            nota C1, duracao 4
+  1D10: 0e 02            nota D1, duracao 2
+  1D12: 10 04            nota E1, duracao 4
+  1D14: 0c 08            nota C1, duracao 8
+  1D16: 08 04            nota G#0, duracao 4
+  1D18: 0c 02            nota C1, duracao 2
+  1D1A: 0e 08            nota D1, duracao 8
+  1D1C: 12 08            nota F#1, duracao 8
+  1D1E: 10 04            nota E1, duracao 4
+  1D20: 12 02            nota F#1, duracao 2
+  1D22: 10 08            nota E1, duracao 8
+  1D24: 0e 08            nota D1, duracao 8
+  1D26: 0d 04            nota C#1, duracao 4
+  1D28: 0c 02            nota C1, duracao 2
+  1D2A: 0b 08            nota B0, duracao 8
+  1D2C: 0c 0c            nota C1, duracao 12
+  1D2E: 0a 01            nota A#0, duracao 1
+  1D30: 08 04            nota G#0, duracao 4
+  1D32: 04 06            nota E0, duracao 6
+  1D34: ee               modo_deslizamento_desliga_com_ligadura
+  1D35: 00 80            pausa, duracao 128
+  1D37: e4               fim_do_canal
+
+canal 1: YM2151 2, multiplicador de duracao 1, dados $1C9F, transposicao 3
+  1C9F: f1 3f            instrumento 63
+  1CA1: 08 04            nota G#0, duracao 4
+  1CA3: f4               ligadura
+  1CA4: 0c 04            nota C1, duracao 4
+  1CA6: 0e 06            nota D1, duracao 6
+  1CA8: 10 02            nota E1, duracao 2
+  1CAA: 0e 08            nota D1, duracao 8
+  1CAC: 08 08            nota G#0, duracao 8
+  1CAE: 0a 0c            nota A#0, duracao 12
+  1CB0: 0c 02            nota C1, duracao 2
+  1CB2: 10 08            nota E1, duracao 8
+  1CB4: 0e 08            nota D1, duracao 8
+  1CB6: 0c 04            nota C1, duracao 4
+  1CB8: 12 02            nota F#1, duracao 2
+  1CBA: 10 04            nota E1, duracao 4
+  1CBC: 0e 08            nota D1, duracao 8
+  1CBE: 0c 04            nota C1, duracao 4
+  1CC0: 0d 02            nota C#1, duracao 2
+  1CC2: 0e 08            nota D1, duracao 8
+  1CC4: 0c 08            nota C1, duracao 8
+  1CC6: 08 04            nota G#0, duracao 4
+  1CC8: 0c 02            nota C1, duracao 2
+  1CCA: 10 08            nota E1, duracao 8
+  1CCC: 12 08            nota F#1, duracao 8
+  1CCE: 13 04            nota G1, duracao 4
+  1CD0: 12 02            nota F#1, duracao 2
+  1CD2: 11 08            nota F1, duracao 8
+  1CD4: 12 08            nota F#1, duracao 8
+  1CD6: 11 04            nota F1, duracao 4
+  1CD8: 10 02            nota E1, duracao 2
+  1CDA: 12 04            nota F#1, duracao 4
+  1CDC: 10 08            nota E1, duracao 8
+  1CDE: 0e 04            nota D1, duracao 4
+  1CE0: 10 02            nota E1, duracao 2
+  1CE2: 12 08            nota F#1, duracao 8
+  1CE4: 10 08            nota E1, duracao 8
+  1CE6: 0c 04            nota C1, duracao 4
+  1CE8: 0e 02            nota D1, duracao 2
+  1CEA: 10 04            nota E1, duracao 4
+  1CEC: 0c 08            nota C1, duracao 8
+  1CEE: 08 04            nota G#0, duracao 4
+  1CF0: 0c 02            nota C1, duracao 2
+  1CF2: 0e 08            nota D1, duracao 8
+  1CF4: 12 08            nota F#1, duracao 8
+  1CF6: 10 04            nota E1, duracao 4
+  1CF8: 12 02            nota F#1, duracao 2
+  1CFA: 11 08            nota F1, duracao 8
+  1CFC: 12 08            nota F#1, duracao 8
+  1CFE: 11 04            nota F1, duracao 4
+  1D00: 10 02            nota E1, duracao 2
+  1D02: 12 04            nota F#1, duracao 4
+  1D04: 10 08            nota E1, duracao 8
+  1D06: 0e 04            nota D1, duracao 4
+  1D08: 10 02            nota E1, duracao 2
+  1D0A: 12 08            nota F#1, duracao 8
+  1D0C: 10 08            nota E1, duracao 8
+  1D0E: 0c 04            nota C1, duracao 4
+  1D10: 0e 02            nota D1, duracao 2
+  1D12: 10 04            nota E1, duracao 4
+  1D14: 0c 08            nota C1, duracao 8
+  1D16: 08 04            nota G#0, duracao 4
+  1D18: 0c 02            nota C1, duracao 2
+  1D1A: 0e 08            nota D1, duracao 8
+  1D1C: 12 08            nota F#1, duracao 8
+  1D1E: 10 04            nota E1, duracao 4
+  1D20: 12 02            nota F#1, duracao 2
+  1D22: 10 08            nota E1, duracao 8
+  1D24: 0e 08            nota D1, duracao 8
+  1D26: 0d 04            nota C#1, duracao 4
+  1D28: 0c 02            nota C1, duracao 2
+  1D2A: 0b 08            nota B0, duracao 8
+  1D2C: 0c 0c            nota C1, duracao 12
+  1D2E: 0a 01            nota A#0, duracao 1
+  1D30: 08 04            nota G#0, duracao 4
+  1D32: 04 06            nota E0, duracao 6
+  1D34: ee               modo_deslizamento_desliga_com_ligadura
+  1D35: 00 80            pausa, duracao 128
+  1D37: e4               fim_do_canal

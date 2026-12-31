@@ -1,0 +1,91 @@
+Comando $BC, cabecalho em $203A do Z80, 2 canal(is)
+
+canal 0: YM2151 3, multiplicador de duracao 1, dados $204D, transposicao -3
+  204D: f1 48            instrumento 72
+  204F: 48 02            nota C6, duracao 2
+  2051: ed               modo_deslizamento_liga
+  2052: 38 20 10         desliza G#4 -> G#2, duracao 16
+  2055: f4               ligadura
+  2056: 20 10 10         desliza G#2 -> E1, duracao 16
+  2059: 10 0c 10         desliza E1 -> C1, duracao 16
+  205C: 0c 0c 18         desliza C1 -> C1, duracao 24
+  205F: 10 18 0c         desliza E1 -> C2, duracao 12
+  2062: 10 18 0c         desliza E1 -> C2, duracao 12
+  2065: 10 18 0a         desliza E1 -> C2, duracao 10
+  2068: 10 18 08         desliza E1 -> C2, duracao 8
+  206B: 14 22 0a         desliza G#1 -> A#2, duracao 10
+  206E: 14 22 08         desliza G#1 -> A#2, duracao 8
+  2071: 14 22 08         desliza G#1 -> A#2, duracao 8
+  2074: 16 24 08         desliza A#1 -> C3, duracao 8
+  2077: 18 28 08         desliza C2 -> E3, duracao 8
+  207A: 1a 2c 08         desliza D2 -> G#3, duracao 8
+  207D: 12 2c 06         desliza F#1 -> G#3, duracao 6
+  2080: 12 2c 06         desliza F#1 -> G#3, duracao 6
+  2083: 12 2c 06         desliza F#1 -> G#3, duracao 6
+  2086: 10 2a 08         desliza E1 -> F#3, duracao 8
+  2089: 0c 24 0a         desliza C1 -> C3, duracao 10
+  208C: 08 22 0a         desliza G#0 -> A#2, duracao 10
+  208F: 04 1c 0c         desliza E0 -> E2, duracao 12
+  2092: 04 10 0c         desliza E0 -> E1, duracao 12
+  2095: 10 24 0c         desliza E1 -> C3, duracao 12
+  2098: 24 10 0c         desliza C3 -> E1, duracao 12
+  209B: 12 1c 10         desliza F#1 -> E2, duracao 16
+  209E: 10 18 10         desliza E1 -> C2, duracao 16
+  20A1: 0c 24 14         desliza C1 -> C3, duracao 20
+  20A4: ee               modo_deslizamento_desliga_com_ligadura
+  20A5: 00 08            pausa, duracao 8
+  20A7: ed               modo_deslizamento_liga
+  20A8: f1 49            instrumento 73
+  20AA: 10 20 30         desliza E1 -> G#2, duracao 48
+  20AD: f4               ligadura
+  20AE: 30 20 20         desliza C4 -> G#2, duracao 32
+  20B1: 20 38 20         desliza G#2 -> G#4, duracao 32
+  20B4: 38 48 10         desliza G#4 -> C6, duracao 16
+  20B7: ee               modo_deslizamento_desliga_com_ligadura
+  20B8: 00 60            pausa, duracao 96
+  20BA: e4               fim_do_canal
+
+canal 1: YM2151 4, multiplicador de duracao 1, dados $204D, transposicao 2
+  204D: f1 48            instrumento 72
+  204F: 48 02            nota C6, duracao 2
+  2051: ed               modo_deslizamento_liga
+  2052: 38 20 10         desliza G#4 -> G#2, duracao 16
+  2055: f4               ligadura
+  2056: 20 10 10         desliza G#2 -> E1, duracao 16
+  2059: 10 0c 10         desliza E1 -> C1, duracao 16
+  205C: 0c 0c 18         desliza C1 -> C1, duracao 24
+  205F: 10 18 0c         desliza E1 -> C2, duracao 12
+  2062: 10 18 0c         desliza E1 -> C2, duracao 12
+  2065: 10 18 0a         desliza E1 -> C2, duracao 10
+  2068: 10 18 08         desliza E1 -> C2, duracao 8
+  206B: 14 22 0a         desliza G#1 -> A#2, duracao 10
+  206E: 14 22 08         desliza G#1 -> A#2, duracao 8
+  2071: 14 22 08         desliza G#1 -> A#2, duracao 8
+  2074: 16 24 08         desliza A#1 -> C3, duracao 8
+  2077: 18 28 08         desliza C2 -> E3, duracao 8
+  207A: 1a 2c 08         desliza D2 -> G#3, duracao 8
+  207D: 12 2c 06         desliza F#1 -> G#3, duracao 6
+  2080: 12 2c 06         desliza F#1 -> G#3, duracao 6
+  2083: 12 2c 06         desliza F#1 -> G#3, duracao 6
+  2086: 10 2a 08         desliza E1 -> F#3, duracao 8
+  2089: 0c 24 0a         desliza C1 -> C3, duracao 10
+  208C: 08 22 0a         desliza G#0 -> A#2, duracao 10
+  208F: 04 1c 0c         desliza E0 -> E2, duracao 12
+  2092: 04 10 0c         desliza E0 -> E1, duracao 12
+  2095: 10 24 0c         desliza E1 -> C3, duracao 12
+  2098: 24 10 0c         desliza C3 -> E1, duracao 12
+  209B: 12 1c 10         desliza F#1 -> E2, duracao 16
+  209E: 10 18 10         desliza E1 -> C2, duracao 16
+  20A1: 0c 24 14         desliza C1 -> C3, duracao 20
+  20A4: ee               modo_deslizamento_desliga_com_ligadura
+  20A5: 00 08            pausa, duracao 8
+  20A7: ed               modo_deslizamento_liga
+  20A8: f1 49            instrumento 73
+  20AA: 10 20 30         desliza E1 -> G#2, duracao 48
+  20AD: f4               ligadura
+  20AE: 30 20 20         desliza C4 -> G#2, duracao 32
+  20B1: 20 38 20         desliza G#2 -> G#4, duracao 32
+  20B4: 38 48 10         desliza G#4 -> C6, duracao 16
+  20B7: ee               modo_deslizamento_desliga_com_ligadura
+  20B8: 00 60            pausa, duracao 96
+  20BA: e4               fim_do_canal

@@ -1,0 +1,123 @@
+Comando $B3, cabecalho em $1FB5 do Z80, 2 canal(is)
+
+canal 0: YM2151 1, multiplicador de duracao 1, dados $1FC8, transposicao -3
+  1FC8: f1 47            instrumento 71
+  1FCA: 20 04            nota G#2, duracao 4
+  1FCC: f4               ligadura
+  1FCD: 1c 04            nota E2, duracao 4
+  1FCF: 10 06            nota E1, duracao 6
+  1FD1: 18 02            nota C2, duracao 2
+  1FD3: 10 08            nota E1, duracao 8
+  1FD5: f4               ligadura
+  1FD6: 0c 0c            nota C1, duracao 12
+  1FD8: 1c 02            nota E2, duracao 2
+  1FDA: 14 08            nota G#1, duracao 8
+  1FDC: 1c 08            nota E2, duracao 8
+  1FDE: 12 04            nota F#1, duracao 4
+  1FE0: 18 02            nota C2, duracao 2
+  1FE2: 12 04            nota F#1, duracao 4
+  1FE4: 10 08            nota E1, duracao 8
+  1FE6: 14 04            nota G#1, duracao 4
+  1FE8: 1c 02            nota E2, duracao 2
+  1FEA: 14 08            nota G#1, duracao 8
+  1FEC: 12 08            nota F#1, duracao 8
+  1FEE: 1c 04            nota E2, duracao 4
+  1FF0: 18 02            nota C2, duracao 2
+  1FF2: 16 08            nota A#1, duracao 8
+  1FF4: 14 08            nota G#1, duracao 8
+  1FF6: 1a 04            nota D2, duracao 4
+  1FF8: 18 02            nota C2, duracao 2
+  1FFA: 16 08            nota A#1, duracao 8
+  1FFC: 18 08            nota C2, duracao 8
+  1FFE: 14 04            nota G#1, duracao 4
+  2000: 18 02            nota C2, duracao 2
+  2002: 14 04            nota G#1, duracao 4
+  2004: 18 08            nota C2, duracao 8
+  2006: 14 04            nota G#1, duracao 4
+  2008: 12 02            nota F#1, duracao 2
+  200A: 18 08            nota C2, duracao 8
+  200C: 12 08            nota F#1, duracao 8
+  200E: 16 04            nota A#1, duracao 4
+  2010: 18 02            nota C2, duracao 2
+  2012: 1c 04            nota E2, duracao 4
+  2014: 10 08            nota E1, duracao 8
+  2016: 08 04            nota G#0, duracao 4
+  2018: 18 02            nota C2, duracao 2
+  201A: 14 08            nota G#1, duracao 8
+  201C: 12 08            nota F#1, duracao 8
+  201E: 1a 04            nota D2, duracao 4
+  2020: 18 02            nota C2, duracao 2
+  2022: 10 08            nota E1, duracao 8
+  2024: 12 08            nota F#1, duracao 8
+  2026: 16 04            nota A#1, duracao 4
+  2028: 12 02            nota F#1, duracao 2
+  202A: 10 08            nota E1, duracao 8
+  202C: 0c 0c            nota C1, duracao 12
+  202E: 00 04            pausa, duracao 4
+  2030: 08 01            nota G#0, duracao 1
+  2032: 0c 04            nota C1, duracao 4
+  2034: 08 06            nota G#0, duracao 6
+  2036: ee               modo_deslizamento_desliga_com_ligadura
+  2037: 00 80            pausa, duracao 128
+  2039: e4               fim_do_canal
+
+canal 1: YM2151 2, multiplicador de duracao 1, dados $1FC8, transposicao 5
+  1FC8: f1 47            instrumento 71
+  1FCA: 20 04            nota G#2, duracao 4
+  1FCC: f4               ligadura
+  1FCD: 1c 04            nota E2, duracao 4
+  1FCF: 10 06            nota E1, duracao 6
+  1FD1: 18 02            nota C2, duracao 2
+  1FD3: 10 08            nota E1, duracao 8
+  1FD5: f4               ligadura
+  1FD6: 0c 0c            nota C1, duracao 12
+  1FD8: 1c 02            nota E2, duracao 2
+  1FDA: 14 08            nota G#1, duracao 8
+  1FDC: 1c 08            nota E2, duracao 8
+  1FDE: 12 04            nota F#1, duracao 4
+  1FE0: 18 02            nota C2, duracao 2
+  1FE2: 12 04            nota F#1, duracao 4
+  1FE4: 10 08            nota E1, duracao 8
+  1FE6: 14 04            nota G#1, duracao 4
+  1FE8: 1c 02            nota E2, duracao 2
+  1FEA: 14 08            nota G#1, duracao 8
+  1FEC: 12 08            nota F#1, duracao 8
+  1FEE: 1c 04            nota E2, duracao 4
+  1FF0: 18 02            nota C2, duracao 2
+  1FF2: 16 08            nota A#1, duracao 8
+  1FF4: 14 08            nota G#1, duracao 8
+  1FF6: 1a 04            nota D2, duracao 4
+  1FF8: 18 02            nota C2, duracao 2
+  1FFA: 16 08            nota A#1, duracao 8
+  1FFC: 18 08            nota C2, duracao 8
+  1FFE: 14 04            nota G#1, duracao 4
+  2000: 18 02            nota C2, duracao 2
+  2002: 14 04            nota G#1, duracao 4
+  2004: 18 08            nota C2, duracao 8
+  2006: 14 04            nota G#1, duracao 4
+  2008: 12 02            nota F#1, duracao 2
+  200A: 18 08            nota C2, duracao 8
+  200C: 12 08            nota F#1, duracao 8
+  200E: 16 04            nota A#1, duracao 4
+  2010: 18 02            nota C2, duracao 2
+  2012: 1c 04            nota E2, duracao 4
+  2014: 10 08            nota E1, duracao 8
+  2016: 08 04            nota G#0, duracao 4
+  2018: 18 02            nota C2, duracao 2
+  201A: 14 08            nota G#1, duracao 8
+  201C: 12 08            nota F#1, duracao 8
+  201E: 1a 04            nota D2, duracao 4
+  2020: 18 02            nota C2, duracao 2
+  2022: 10 08            nota E1, duracao 8
+  2024: 12 08            nota F#1, duracao 8
+  2026: 16 04            nota A#1, duracao 4
+  2028: 12 02            nota F#1, duracao 2
+  202A: 10 08            nota E1, duracao 8
+  202C: 0c 0c            nota C1, duracao 12
+  202E: 00 04            pausa, duracao 4
+  2030: 08 01            nota G#0, duracao 1
+  2032: 0c 04            nota C1, duracao 4
+  2034: 08 06            nota G#0, duracao 6
+  2036: ee               modo_deslizamento_desliga_com_ligadura
+  2037: 00 80            pausa, duracao 128
+  2039: e4               fim_do_canal

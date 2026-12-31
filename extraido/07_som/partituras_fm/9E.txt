@@ -1,0 +1,17 @@
+Comando $9E, cabecalho em $17DE do Z80, 2 canal(is)
+
+canal 0: YM2151 1, multiplicador de duracao 1, dados $17F1, transposicao -3
+  17F1: f1 34            instrumento 52
+  17F3: 3a 08            nota A#4, duracao 8
+  17F5: f1 36            instrumento 54
+  17F7: 42 08            nota F#5, duracao 8
+  17F9: 00 80            pausa, duracao 128
+  17FB: e4               fim_do_canal
+
+canal 1: YM2151 2, multiplicador de duracao 1, dados $17FC, transposicao 3
+  17FC: f1 35            instrumento 53
+  17FE: 28 08            nota E3, duracao 8
+  1800: f1 36            instrumento 54
+  1802: 30 08            nota C4, duracao 8
+  1804: 00 80            pausa, duracao 128
+  1806: e4               fim_do_canal

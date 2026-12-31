@@ -1,0 +1,69 @@
+script,bytes_por_passo,passos,estado_ativado_junto,rotulos_que_o_usam
+script_199BC,12,2,,cria_objeto_18BA6
+script_199E0,12,2,0:parado,loc_18C42 loc_18D76 sub_18B72
+script_19A04,12,6,,loc_190CC
+script_19A58,12,6,,loc_190E2
+script_19AAC,12,6,,loc_190E8
+script_19B00,12,6,,loc_190F6
+script_19B54,12,6,,loc_19128
+script_19BA8,12,6,,loc_1913E
+script_19BFC,12,10,16:ataque_1,elmo_1_golpe_0
+script_19CA6,12,7,17:ataque_1_sequencia,inimigo_atualiza
+script_19D20,12,7,18:ataque_2,elmo_1_golpe_1
+script_19D9A,12,8,21:ataque_5,elmo_1_golpe_2
+script_19E24,12,1,3:salto_da_investida,loc_191D6
+script_19E3C,12,5,4:salto_de_degrau,loc_19252 loc_192EC
+script_19E84,12,7,25:pulo_contra_montado,loc_1932A
+script_19EFE,12,3,6:atingido_1,elmo_1_reacao_00
+script_19F2E,12,3,7:atingido_2,elmo_1_reacao_01
+script_19F5E,12,2,8:atingido_forte_1 9:atingido_forte_2,elmo_1_reacao_02 elmo_1_reacao_03
+script_19F82,12,5,10:derrubado_1 11:derrubado_2,elmo_1_reacao_04 sub_1952C
+script_19FCA,12,7,12:arremessado,elmo_1_reacao_06
+script_1A02A,12,3,13:levantando,loc_196A4
+script_1A05A,12,2,14:morrendo,soldado_morre
+script_1A07E,12,1,15:sumindo,sub_19750
+script_1AD82,12,2,0:parado,loc_1A1DC sub_1A0C4
+script_1ADA6,12,6,,loc_1A536
+script_1ADFA,12,6,,loc_1A54C
+script_1AE4E,12,6,,loc_1A552
+script_1AEA2,12,6,,loc_1A560
+script_1AEF6,12,6,,loc_1A592
+script_1AF4A,12,6,,loc_1A5A8
+script_1AF9E,12,10,16:ataque_1,elmo_2_golpe_0
+script_1B048,12,7,17:ataque_1_sequencia,loc_1ABF2
+script_1B0C2,12,7,18:ataque_2,elmo_2_golpe_1
+script_1B13C,12,8,21:ataque_5,elmo_2_golpe_2
+script_1B1C6,12,1,3:salto_da_investida,loc_1A640
+script_1B1DE,12,5,4:salto_de_degrau,loc_1A6BC loc_1A756
+script_1B226,12,7,25:pulo_contra_montado,loc_1A794
+script_1B2A0,12,3,6:atingido_1,elmo_2_reacao_00
+script_1B2D0,12,3,7:atingido_2,elmo_2_reacao_01
+script_1B300,12,2,8:atingido_forte_1 9:atingido_forte_2,elmo_2_reacao_02 elmo_2_reacao_03
+script_1B324,12,5,10:derrubado_1 11:derrubado_2,elmo_2_reacao_04 sub_1A97A
+script_1B36C,12,7,12:arremessado,elmo_2_reacao_06
+script_1B3CC,12,3,13:levantando,loc_1AAAA
+script_1B3FC,12,2,14:morrendo,sub_1AB0E
+script_1B420,12,1,15:sumindo,sub_1AB56
+script_1C140,12,2,0:parado,loc_1B57E
+script_1C164,12,1,,sub_1B47C
+script_1C17C,12,6,,loc_1B8F6
+script_1C1D0,12,6,,loc_1B90C
+script_1C224,12,6,,loc_1B912
+script_1C278,12,6,,loc_1B920
+script_1C2CC,12,6,,loc_1B952
+script_1C320,12,6,,loc_1B968
+script_1C374,12,10,16:ataque_1,elmo_3_golpe_0
+script_1C41E,12,7,17:ataque_1_sequencia,loc_1BFC0
+script_1C498,12,7,18:ataque_2,elmo_3_golpe_1
+script_1C512,12,8,21:ataque_5,elmo_3_golpe_2
+script_1C59C,12,1,3:salto_da_investida,loc_1BA00
+script_1C5B4,12,5,4:salto_de_degrau,loc_1BA7C loc_1BB16
+script_1C5FC,12,7,25:pulo_contra_montado,loc_1BB54
+script_1C676,12,3,6:atingido_1,elmo_3_reacao_00
+script_1C6A6,12,3,7:atingido_2,elmo_3_reacao_01
+script_1C6D6,12,2,8:atingido_forte_1 9:atingido_forte_2,elmo_3_reacao_02 elmo_3_reacao_03
+script_1C6FA,12,5,10:derrubado_1 11:derrubado_2,elmo_3_reacao_04 sub_1BD40
+script_1C742,12,7,12:arremessado,elmo_3_reacao_06
+script_1C7A2,12,3,13:levantando,loc_1BE70
+script_1C7D2,12,2,14:morrendo,sub_1BED4
+script_1C7F6,12,1,15:sumindo,sub_1BF1C

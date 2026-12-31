@@ -1,0 +1,9 @@
+arquivo,endereco,formato,passos,duracao_em_quadros,paleta,visto_em_execucao,quadros
+script_09844.gif,$09844,8,16,26,$5D,sim,0 542 543 544 542 543 544 545 546 547 547 546 545 544 543 542
+script_098C6.gif,$098C6,8,3,6,$5D,sim,574 574 573
+script_098E0.gif,$098E0,8,3,6,$5D,sim,573 573 574
+script_098FA.gif,$098FA,8,4,8,$5D,sim,572 569 570 571
+script_0991C.gif,$0991C,8,3,12,$5D,sim,541 539 540
+script_09936.gif,$09936,8,5,10,$5D,sim,567 566 568 566 568
+script_09960.gif,$09960,8,5,10,$5D,nao,567 566 568 566 568
+script_0998A.gif,$0998A,8,6,25,$60,sim,565 560 561 562 563 564

@@ -1,0 +1,27 @@
+Comando $AA, cabecalho em $22F5 do Z80, 2 canal(is)
+
+canal 0: YM2151 3, multiplicador de duracao 1, dados $2308, transposicao 4
+  2308: f1 57            instrumento 87
+  230A: 25 04            nota C#3, duracao 4
+  230C: ed               modo_deslizamento_liga
+  230D: 36 3a 04         desliza F#4 -> A#4, duracao 4
+  2310: f4               ligadura
+  2311: 3a 3d 08         desliza A#4 -> C#5, duracao 8
+  2314: 3d 42 04         desliza C#5 -> F#5, duracao 4
+  2317: ee               modo_deslizamento_desliga_com_ligadura
+  2318: 00 40            pausa, duracao 64
+  231A: e4               fim_do_canal
+
+canal 1: YM2151 4, multiplicador de duracao 1, dados $231B, transposicao 4
+  231B: f1 57            instrumento 87
+  231D: f7 18 0f         escreve_registrador_de_operador 24 15
+  2320: 00 04            pausa, duracao 4
+  2322: 25 04            nota C#3, duracao 4
+  2324: ed               modo_deslizamento_liga
+  2325: 36 3a 04         desliza F#4 -> A#4, duracao 4
+  2328: f4               ligadura
+  2329: 3a 3d 08         desliza A#4 -> C#5, duracao 8
+  232C: 3d 42 04         desliza C#5 -> F#5, duracao 4
+  232F: ee               modo_deslizamento_desliga_com_ligadura
+  2330: 00 3c            pausa, duracao 60
+  2332: e4               fim_do_canal

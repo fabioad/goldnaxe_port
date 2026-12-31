@@ -1,0 +1,86 @@
+script,bytes_por_passo,passos,estado_ativado_junto,rotulos_que_o_usam
+script_249CE,8,5,,loc_23B18
+script_24A00,12,6,,cria_objeto_23BDA
+script_24A54,12,1,0:parado,loc_23C12 loc_23C80 loc_23D7E
+script_24A6C,12,6,,loc_2407A
+script_24AC0,12,6,,loc_24090
+script_24B14,12,6,,loc_24096
+script_24B68,12,6,,loc_240A4
+script_24BBC,12,6,,loc_240D6
+script_24C10,12,6,,loc_240EC
+script_24C64,12,8,16:ataque_1,loc_243FC
+script_24CEE,12,7,17:ataque_1_sequencia,loc_2484C
+script_24D68,12,9,18:ataque_2,esqueleto_1_golpe_1
+script_24E02,12,7,19:ataque_3,esqueleto_1_golpe_2
+script_24E62,12,6,20:ataque_4,esqueleto_1_golpe_3
+script_24EB6,12,9,21:ataque_5,esqueleto_1_golpe_4
+script_24F50,12,8,22:ataque_6,esqueleto_1_golpe_5
+script_24FBC,12,11,24:ataque_giratorio,loc_24444
+script_25076,12,1,3:salto_da_investida,loc_2419C
+script_2508E,12,5,4:salto_de_degrau,loc_24232 loc_242F8
+script_250D6,12,7,25:pulo_contra_montado,loc_24336
+script_25150,12,7,5:salto_de_degrau_alto,loc_24226
+script_251CA,12,2,6:atingido_1,esqueleto_1_reacao_00
+script_251EE,12,3,7:atingido_2,esqueleto_1_reacao_01
+script_2521E,12,2,8:atingido_forte_1 9:atingido_forte_2,esqueleto_1_reacao_02 esqueleto_1_reacao_03
+script_25242,12,5,10:derrubado_1 11:derrubado_2,esqueleto_1_reacao_04 sub_245D4
+script_2528A,12,7,12:arremessado,esqueleto_1_reacao_06
+script_252EA,12,3,13:levantando,loc_24704
+script_2531A,12,2,14:morrendo,sub_24768
+script_2533E,12,1,15:sumindo,sub_247B0
+script_261CC,12,6,,cria_objeto_2538A
+script_26220,12,1,0:parado,loc_253C2 loc_25430 loc_2554A
+script_26238,12,6,,loc_25846
+script_2628C,12,6,,loc_2585C
+script_262E0,12,6,,loc_25862
+script_26334,12,6,,loc_25870
+script_26388,12,6,,loc_258A2
+script_263DC,12,6,,loc_258B8
+script_26430,12,8,16:ataque_1,loc_25BC8
+script_264BA,12,7,17:ataque_1_sequencia,loc_26018
+script_26534,12,9,18:ataque_2,esqueleto_2_golpe_1
+script_265CE,12,7,19:ataque_3,esqueleto_2_golpe_2
+script_2662E,12,6,20:ataque_4,esqueleto_2_golpe_3
+script_26682,12,9,21:ataque_5,esqueleto_2_golpe_4
+script_2671C,12,8,22:ataque_6,esqueleto_2_golpe_5
+script_26788,12,11,24:ataque_giratorio,loc_25C10
+script_26842,12,1,3:salto_da_investida,loc_25968
+script_2685A,12,5,4:salto_de_degrau,loc_259FE loc_25AC4
+script_268A2,12,7,25:pulo_contra_montado,loc_25B02
+script_2691C,12,7,5:salto_de_degrau_alto,loc_259F2
+script_26996,12,2,6:atingido_1,esqueleto_2_reacao_00
+script_269BA,12,3,7:atingido_2,esqueleto_2_reacao_01
+script_269EA,12,2,8:atingido_forte_1 9:atingido_forte_2,esqueleto_2_reacao_02 esqueleto_2_reacao_03
+script_26A0E,12,5,10:derrubado_1 11:derrubado_2,esqueleto_2_reacao_04 sub_25DA0
+script_26A56,12,7,12:arremessado,esqueleto_2_reacao_06
+script_26AB6,12,3,13:levantando,loc_25ED0
+script_26AE6,12,2,14:morrendo,sub_25F34
+script_26B0A,12,1,15:sumindo,sub_25F7C
+script_278D6,12,6,,(por tabela de ponteiros)
+script_2792A,12,1,0:parado,loc_26B52 loc_26C46
+script_27942,12,6,,loc_26F60
+script_27996,12,6,,loc_26F76
+script_279EA,12,6,,loc_26F7C
+script_27A3E,12,6,,loc_26F8A
+script_27A92,12,6,,loc_26FBC
+script_27AE6,12,6,,loc_26FD2
+script_27B3A,12,8,16:ataque_1,loc_272E2
+script_27BC4,12,7,17:ataque_1_sequencia,loc_27728
+script_27C3E,12,9,18:ataque_2,esqueleto_3_golpe_1
+script_27CD8,12,7,19:ataque_3,esqueleto_3_golpe_2
+script_27D38,12,6,20:ataque_4,esqueleto_3_golpe_3
+script_27D8C,12,9,21:ataque_5,esqueleto_3_golpe_4
+script_27E26,12,8,22:ataque_6,esqueleto_3_golpe_5
+script_27E92,12,11,24:ataque_giratorio,loc_2732A
+script_27F4C,12,1,3:salto_da_investida,loc_27082
+script_27F64,12,5,4:salto_de_degrau,loc_27118 loc_271DE
+script_27FAC,12,7,25:pulo_contra_montado,loc_2721C
+script_28026,12,7,5:salto_de_degrau_alto,loc_2710C
+script_280A0,12,2,6:atingido_1,esqueleto_3_reacao_00
+script_280C4,12,3,7:atingido_2,esqueleto_3_reacao_01
+script_280F4,12,2,8:atingido_forte_1 9:atingido_forte_2,esqueleto_3_reacao_02 esqueleto_3_reacao_03
+script_28118,12,5,10:derrubado_1 11:derrubado_2,esqueleto_3_reacao_04 sub_274BA
+script_28160,12,7,12:arremessado,esqueleto_3_reacao_06
+script_281C0,12,3,13:levantando,loc_275DA
+script_281F0,12,1,14:morrendo,sub_2763E
+script_28208,12,1,15:sumindo,sub_2768C

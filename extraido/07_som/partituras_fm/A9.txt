@@ -1,0 +1,49 @@
+Comando $A9, cabecalho em $223D do Z80, 2 canal(is)
+
+canal 0: YM2151 1, multiplicador de duracao 1, dados $2250, transposicao 4
+  2250: f1 54            instrumento 84
+  2252: 08 04            nota G#0, duracao 4
+  2254: f4               ligadura
+  2255: 06 04            nota F#0, duracao 4
+  2257: 0a 06            nota A#0, duracao 6
+  2259: 14 02            nota G#1, duracao 2
+  225B: 16 08            nota A#1, duracao 8
+  225D: 18 08            nota C2, duracao 8
+  225F: 1a 04            nota D2, duracao 4
+  2261: 18 02            nota C2, duracao 2
+  2263: 1a 04            nota D2, duracao 4
+  2265: 1c 04            nota E2, duracao 4
+  2267: 1a 08            nota D2, duracao 8
+  2269: 1c 02            nota E2, duracao 2
+  226B: 1a 08            nota D2, duracao 8
+  226D: 18 08            nota C2, duracao 8
+  226F: 16 04            nota A#1, duracao 4
+  2271: 10 04            nota E1, duracao 4
+  2273: 04 04            nota E0, duracao 4
+  2275: ee               modo_deslizamento_desliga_com_ligadura
+  2276: 00 80            pausa, duracao 128
+  2278: e4               fim_do_canal
+
+canal 1: YM2151 2, multiplicador de duracao 1, dados $2279, transposicao 7
+  2279: f1 55            instrumento 85
+  227B: 20 04            nota G#2, duracao 4
+  227D: f4               ligadura
+  227E: 22 04            nota A#2, duracao 4
+  2280: 24 06            nota C3, duracao 6
+  2282: 2c 02            nota G#3, duracao 2
+  2284: 24 08            nota C3, duracao 8
+  2286: 20 08            nota G#2, duracao 8
+  2288: 1c 04            nota E2, duracao 4
+  228A: 21 02            nota A2, duracao 2
+  228C: 20 04            nota G#2, duracao 4
+  228E: 22 04            nota A#2, duracao 4
+  2290: 20 08            nota G#2, duracao 8
+  2292: 22 02            nota A#2, duracao 2
+  2294: 20 08            nota G#2, duracao 8
+  2296: 1e 08            nota F#2, duracao 8
+  2298: 20 04            nota G#2, duracao 4
+  229A: 18 04            nota C2, duracao 4
+  229C: 08 04            nota G#0, duracao 4
+  229E: ee               modo_deslizamento_desliga_com_ligadura
+  229F: 00 80            pausa, duracao 128
+  22A1: e4               fim_do_canal

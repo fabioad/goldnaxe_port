@@ -1,0 +1,23 @@
+Comando $A3, cabecalho em $1724 do Z80, 2 canal(is)
+
+canal 0: YM2151 1, multiplicador de duracao 1, dados $1737, transposicao 18
+  1737: f1 31            instrumento 49
+  1739: 25 08            nota C#3, duracao 8
+  173B: 00 08            pausa, duracao 8
+  173D: 25 04            nota C#3, duracao 4
+  173F: 25 08            nota C#3, duracao 8
+  1741: f7 18 0c         escreve_registrador_de_operador 24 12
+  1744: 25 04            nota C#3, duracao 4
+  1746: 00 40            pausa, duracao 64
+  1748: e4               fim_do_canal
+
+canal 1: YM2151 2, multiplicador de duracao 1, dados $1749, transposicao 18
+  1749: f1 31            instrumento 49
+  174B: 24 02            nota C3, duracao 2
+  174D: 25 06            nota C#3, duracao 6
+  174F: 00 0c            pausa, duracao 12
+  1751: 25 08            nota C#3, duracao 8
+  1753: f7 18 0c         escreve_registrador_de_operador 24 12
+  1756: 25 04            nota C#3, duracao 4
+  1758: 00 40            pausa, duracao 64
+  175A: e4               fim_do_canal

@@ -1,0 +1,9 @@
+Comando $82, cabecalho em $0F62 do Z80, 1 canal(is)
+
+canal 0: YM2151 0, multiplicador de duracao 5, dados $0F76, transposicao 3
+  0F76: f1 01            instrumento 1
+  0F78: ed               modo_deslizamento_liga
+  0F79: 38 25 0a         desliza G#4 -> C#3, duracao 10
+  0F7C: f4               ligadura
+  0F7D: 28 03 06         desliza E3 -> D#0, duracao 6
+  0F80: fa               fim_do_canal

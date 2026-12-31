@@ -1,0 +1,129 @@
+{
+ "distancia_mantida_sem_vaga": {
+  "endereco": "$19894",
+  "valores": [
+   "$5100",
+   "$3100",
+   "$4100",
+   "$2100",
+   "$1900",
+   "$3900",
+   "$2900",
+   "$4900"
+  ],
+  "nota": "Indice: +$3D do objeto, renovado em $18C76. Os dois bytes de cada palavra sao lidos pelo codigo de $18F16."
+ },
+ "velocidade_por_direcao": {
+  "endereco": "$198A4",
+  "valores": [
+   [
+    0,
+    0
+   ],
+   [
+    128,
+    0
+   ],
+   [
+    -128,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    -128
+   ],
+   [
+    90,
+    -90
+   ],
+   [
+    -90,
+    -90
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    128
+   ],
+   [
+    90,
+    90
+   ],
+   [
+    -90,
+    90
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "nota": "Pares (dx, dz) em 1/256 de pixel, indexados pelos quatro bits de direcao."
+ },
+ "vagas_de_ataque": {
+  "P1": [
+   "$ED5C",
+   "$ED5D"
+  ],
+  "P2": [
+   "$ED5E",
+   "$ED5F"
+  ],
+  "codigo": "$CADC, $CB1C, $CB42, $CBA0",
+  "nota": "Uma vaga por lado de cada jogador. So quem ocupa uma vaga avanca; os demais mantem distancia."
+ },
+ "registro_por_inimigo": {
+  "endereco": "$ED60 na RAM",
+  "bytes": 10,
+  "campos": [
+   "slot",
+   "jogador mais proximo (1/2)",
+   "distancia ao quadrado ate P1 (long)",
+   "distancia ao quadrado ate P2 (long)"
+  ]
+ },
+ "investida": {
+  "codigo": "$18F48",
+  "condicao": "|dZ| < 3 e |dX| >= $60"
+ },
+ "ritmo": {
+  "codigo": "$1938C e $A95A",
+  "nota": "Cada inimigo so decide atacar no quadro em que (contador $EC2A e 7) = +$F do objeto."
+ },
+ "escolha_do_golpe": {
+  "codigo": "$A95A/$AA7E (inimigo), $A98E/$A9F2 (jogador)",
+  "exige": "|dZ| < 8 e |diferenca de altura| < $20",
+  "resultado": {
+   "0": "combo A",
+   "1": "combo B",
+   "2": "golpe com o cabo 1",
+   "3": "golpe com o cabo 2",
+   "4": "finalizador, distancia >= $20",
+   "5": "golpe contra caido",
+   "6": "agarrao, distancia < $18"
+  }
+ }
+}

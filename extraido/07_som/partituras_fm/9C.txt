@@ -1,0 +1,17 @@
+Comando $9C, cabecalho em $1799 do Z80, 2 canal(is)
+
+canal 0: YM2151 5, multiplicador de duracao 1, dados $17AC, transposicao 0
+  17AC: f1 33            instrumento 51
+  17AE: 31 04            nota C#4, duracao 4
+  17B0: 00 04            pausa, duracao 4
+  17B2: 3d 08            nota C#5, duracao 8
+  17B4: 00 30            pausa, duracao 48
+  17B6: e4               fim_do_canal
+
+canal 1: YM2151 6, multiplicador de duracao 1, dados $17AC, transposicao 5
+  17AC: f1 33            instrumento 51
+  17AE: 31 04            nota C#4, duracao 4
+  17B0: 00 04            pausa, duracao 4
+  17B2: 3d 08            nota C#5, duracao 8
+  17B4: 00 30            pausa, duracao 48
+  17B6: e4               fim_do_canal

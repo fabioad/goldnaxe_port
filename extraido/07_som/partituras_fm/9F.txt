@@ -1,0 +1,43 @@
+Comando $9F, cabecalho em $1807 do Z80, 2 canal(is)
+
+canal 0: YM2151 3, multiplicador de duracao 1, dados $181A, transposicao 4
+  181A: f1 37            instrumento 55
+  181C: 08 04            nota G#0, duracao 4
+  181E: f4               ligadura
+  181F: 0c 04            nota C1, duracao 4
+  1821: 10 06            nota E1, duracao 6
+  1823: 12 02            nota F#1, duracao 2
+  1825: 10 08            nota E1, duracao 8
+  1827: f4               ligadura
+  1828: 0c 0c            nota C1, duracao 12
+  182A: ee               modo_deslizamento_desliga_com_ligadura
+  182B: 00 04            pausa, duracao 4
+  182D: f7 18 0a         escreve_registrador_de_operador 24 10
+  1830: 08 01            nota G#0, duracao 1
+  1832: 0c 04            nota C1, duracao 4
+  1834: f4               ligadura
+  1835: 04 06            nota E0, duracao 6
+  1837: ee               modo_deslizamento_desliga_com_ligadura
+  1838: 00 80            pausa, duracao 128
+  183A: e4               fim_do_canal
+
+canal 1: YM2151 4, multiplicador de duracao 1, dados $181A, transposicao 5
+  181A: f1 37            instrumento 55
+  181C: 08 04            nota G#0, duracao 4
+  181E: f4               ligadura
+  181F: 0c 04            nota C1, duracao 4
+  1821: 10 06            nota E1, duracao 6
+  1823: 12 02            nota F#1, duracao 2
+  1825: 10 08            nota E1, duracao 8
+  1827: f4               ligadura
+  1828: 0c 0c            nota C1, duracao 12
+  182A: ee               modo_deslizamento_desliga_com_ligadura
+  182B: 00 04            pausa, duracao 4
+  182D: f7 18 0a         escreve_registrador_de_operador 24 10
+  1830: 08 01            nota G#0, duracao 1
+  1832: 0c 04            nota C1, duracao 4
+  1834: f4               ligadura
+  1835: 04 06            nota E0, duracao 6
+  1837: ee               modo_deslizamento_desliga_com_ligadura
+  1838: 00 80            pausa, duracao 128
+  183A: e4               fim_do_canal

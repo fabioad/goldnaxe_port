@@ -1,0 +1,20 @@
+{
+ "rom": "$42475-$46659",
+ "alturas": "$65C54-$660E2",
+ "banco_de_tiles": 2,
+ "camera_x_em_que_a_paleta_foi_vista": [
+  "$1000",
+  "$116B",
+  "$140B"
+ ],
+ "coluna_px_de_troca_na_montagem": {
+  "frente": [
+   432,
+   1152
+  ],
+  "fundo": [
+   432,
+   1152
+  ]
+ }
+}

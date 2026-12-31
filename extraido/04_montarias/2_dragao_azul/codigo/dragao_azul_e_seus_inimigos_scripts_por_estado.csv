@@ -1,0 +1,55 @@
+script,bytes_por_passo,passos,estado_ativado_junto,rotulos_que_o_usam
+script_2F11E,12,1,0,loc_2E602 sub_2E44E sub_2E498
+script_2F138,12,4,,loc_2E8C2
+script_2F182,12,4,,loc_2E8D8
+script_2F1CC,12,4,,loc_2EF0E
+script_2F208,12,4,,loc_2E8DE
+script_2F252,12,4,,loc_2E8EC
+script_2F29C,12,4,,loc_2EF0E
+script_2F2D8,12,4,,loc_2E91E
+script_2F322,12,4,,loc_2E934
+script_2F36C,12,4,,loc_2EF0E
+script_2F3A8,12,7,15,azul_a_estado_40
+script_2F422,12,9,,sub_2ECA8
+script_2F49A,12,1,3,loc_2E9CC
+script_2F4B4,12,5,4,loc_2EA48 loc_2EAE2
+script_2F50E,12,5,24,loc_2EB20
+script_2F556,12,6,6,sub_2ED96
+script_2F5AA,12,3,11,sub_2ED30
+script_2F5E4,12,1,12,loc_2EE48 sub_2E3C4
+script_301D0,12,1,0,loc_2F764 sub_2F62E
+script_301EA,12,4,,loc_2FA24
+script_30234,12,4,,loc_2FA3A
+script_3027E,12,4,,loc_2FFC8
+script_302BA,12,4,,loc_2FA40
+script_30304,12,4,,loc_2FA4E
+script_3034E,12,4,,loc_2FFC8
+script_3038A,12,4,,loc_2FA80
+script_303D4,12,4,,loc_2FA96
+script_3041E,12,4,,loc_2FFC8
+script_3045A,12,7,15,azul_b_estado_40
+script_304D4,12,9,,(por tabela de ponteiros)
+script_3054C,12,1,3,loc_2FB2E
+script_30566,12,5,4,loc_2FBAA loc_2FC44
+script_305C0,12,5,24,loc_2FC82
+script_30608,12,6,6,sub_2FE58
+script_3065C,12,3,11,sub_2FDF2
+script_30696,12,1,12,loc_2FF0C
+script_312AE,12,1,0,loc_3083A sub_30704
+script_312C8,12,4,,loc_30AFA
+script_31312,12,4,,loc_30B10
+script_3135C,12,4,,loc_3109E
+script_31398,12,4,,loc_30B16
+script_313E2,12,4,,loc_30B24
+script_3142C,12,4,,loc_3109E
+script_31468,12,4,,loc_30B56
+script_314B2,12,4,,loc_30B6C
+script_314FC,12,4,,loc_3109E
+script_31538,12,7,15,azul_c_estado_40
+script_315B2,12,9,,(por tabela de ponteiros)
+script_3162A,12,1,3,loc_30C04
+script_31644,12,5,4,loc_30C80 loc_30D1A
+script_3169E,12,5,24,loc_30D58
+script_316E6,12,6,6,sub_30F2E
+script_3173A,12,3,11,sub_30EC8
+script_31774,12,1,12,loc_30FE2

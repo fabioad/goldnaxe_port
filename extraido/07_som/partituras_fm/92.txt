@@ -1,0 +1,31 @@
+Comando $92, cabecalho em $1574 do Z80, 2 canal(is)
+
+canal 0: YM2151 1, multiplicador de duracao 1, dados $1587, transposicao 6
+  1587: f1 24            instrumento 36
+  1589: 04 02            nota E0, duracao 2
+  158B: 08 04            nota G#0, duracao 4
+  158D: 00 02            pausa, duracao 2
+  158F: f1 25            instrumento 37
+  1591: ed               modo_deslizamento_liga
+  1592: 08 30 05         desliza G#0 -> C4, duracao 5
+  1595: f4               ligadura
+  1596: 30 20 04         desliza C4 -> G#2, duracao 4
+  1599: 20 10 02         desliza G#2 -> E1, duracao 2
+  159C: ee               modo_deslizamento_desliga_com_ligadura
+  159D: 00 10            pausa, duracao 16
+  159F: e4               fim_do_canal
+
+canal 1: YM2151 2, multiplicador de duracao 1, dados $1587, transposicao 4
+  1587: f1 24            instrumento 36
+  1589: 04 02            nota E0, duracao 2
+  158B: 08 04            nota G#0, duracao 4
+  158D: 00 02            pausa, duracao 2
+  158F: f1 25            instrumento 37
+  1591: ed               modo_deslizamento_liga
+  1592: 08 30 05         desliza G#0 -> C4, duracao 5
+  1595: f4               ligadura
+  1596: 30 20 04         desliza C4 -> G#2, duracao 4
+  1599: 20 10 02         desliza G#2 -> E1, duracao 2
+  159C: ee               modo_deslizamento_desliga_com_ligadura
+  159D: 00 10            pausa, duracao 16
+  159F: e4               fim_do_canal

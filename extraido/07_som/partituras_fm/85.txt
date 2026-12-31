@@ -1,0 +1,6 @@
+Comando $85, cabecalho em $1049 do Z80, 1 canal(is)
+
+canal 0: YM2151 0, multiplicador de duracao 1, dados $1053, transposicao 0
+  1053: f1 0d            instrumento 13
+  1055: 32 50            nota D4, duracao 80
+  1057: fa               fim_do_canal

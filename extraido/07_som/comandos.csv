@@ -1,0 +1,90 @@
+comando,grupo,segundos,pico,cortado_pela_janela,endereco_na_rom,bytes,taxa_hz,correlacao_com_a_gravacao,canais,prioridade,chamadas,rotinas_que_tocam
+$41,amostras_adpcm,1.075,14697,,$10000,3940,8000,0.979,,,2,sub_013F6
+$42,amostras_adpcm,0.643,6080,,$10F70,2387,8000,0.812,,,1,gnomo
+$43,amostras_adpcm,0.628,6562,,$118D0,2343,8000,0.823,,,1,sub_17D30
+$44,amostras_adpcm,0.268,9498,,$12200,904,8000,0.966,,,1,gnomo_estado_06
+$45,amostras_adpcm,0.828,13226,,$12590,2271,8000,0.958,,,0,
+$46,amostras_adpcm,0.47,13675,,$12E80,1690,8000,0.989,,,3,gilius_estado_12_agarrado_e_arremessado; gilius_estado_15_arremessado_pelo_gigante; sub_14C08
+$47,amostras_adpcm,0.36,10734,,$14000,1253,8000,0.96,,,3,sub_1142C; tyris_estado_12_agarrado_e_arremessado; tyris_estado_15_arremessado_pelo_gigante
+$48,amostras_adpcm,0.485,11814,,$14910,1108,8000,0.934,,,3,sub_1142C; tyris_estado_12_agarrado_e_arremessado; tyris_estado_15_arremessado_pelo_gigante
+$49,amostras_adpcm,0.542,12709,,$14D70,1980,8000,0.981,,,4,amazona_1_estado_12_arremessado; amazona_2_estado_12_arremessado; sub_220B2; sub_23202
+$4A,amostras_adpcm,1.189,11798,,$15540,4277,8000,0.947,,,6,esqueleto_1_estado_12_arremessado; esqueleto_2_estado_12_arremessado; esqueleto_3_estado_12_arremessado; sub_245D4; sub_25DA0; sub_274BA
+$4B,amostras_adpcm,1.501,12911,,$16610,5522,8000,0.962,,,6,cavaleiro_reacao_06; gigante_verde_estado_12; gigante_vermelho_estado_12; machado_lancado; sub_289C6; sub_299E0
+$4C,amostras_adpcm,0.414,15103,,$18000,1472,8000,0.985,,,3,ax_estado_12_agarrado_e_arremessado; ax_estado_15_arremessado_pelo_gigante; sub_0DB46
+$4D,amostras_adpcm,1.528,12945,,$1C000,5943,8000,0.989,,,2,magia_gilius_nivel_1; magia_gilius_nivel_4
+$4E,amostras_adpcm,3.397,6785,,$18600,13458,8000,0.938,,,1,cria_objeto_099C0
+$4F,amostras_adpcm,4.317,13908,,$20000,17181,8000,0.984,,,1,magia_dragao_mandibula
+$50,amostras_adpcm,2.535,6626,,$25300,10032,8000,0.921,,,1,cria_objeto_09A9A
+$51,amostras_adpcm,2.549,12245,,$1D760,10046,8000,0.962,,,2,magia_gilius_niveis_2_e_3; sub_096D2
+$52,amostras_adpcm,3.332,12485,,$28000,13208,8000,0.96,,,1,cria_objeto_09A5A
+$53,amostras_adpcm,1.778,11464,,$2C000,6966,8000,0.965,,,8,maca_1_estado_12_arremessado; maca_2_estado_12_arremessado; maca_3_estado_12_arremessado; maca_4_estado_12_arremessado; sub_1D11A; sub_1E4F4; sub_1F8E8; sub_20CFA
+$54,amostras_adpcm,0.637,10811,,$2DB40,2371,8000,0.922,,,6,elmo_1_estado_12_arremessado; elmo_2_estado_12_arremessado; elmo_3_estado_12_arremessado; sub_1952C; sub_1A97A; sub_1BD40
+$81,percussao_fm,0.455,945,,$0F4E,,,,1,128,0,
+$82,percussao_fm,0.471,931,,$0F62,,,,1,128,0,
+$83,percussao_fm,0.487,907,,$0F6C,,,,1,128,0,
+$84,percussao_fm,0.163,569,,$0F81,,,,1,128,0,
+$85,percussao_fm,0.104,1046,,$1049,,,,1,128,0,
+$86,percussao_fm,0.716,549,,$103A,,,,1,128,0,
+$87,percussao_fm,0.509,2693,,$0FB0,,,,1,128,0,
+$88,percussao_fm,0.263,2573,,$0FC1,,,,1,128,0,
+$89,percussao_fm,0.179,738,,$0FD2,,,,1,128,0,
+$8A,percussao_fm,0.628,310,,$0FE1,,,,1,128,0,
+$8B,percussao_fm,0.144,186,,$0FF2,,,,1,128,0,
+$8C,percussao_fm,0.144,164,,$1001,,,,1,128,0,
+$8D,percussao_fm,0.45,941,,$0F58,,,,1,128,0,
+$8E,percussao_fm,0.724,390,,$1021,,,,1,128,0,
+$8F,percussao_fm,0.716,548,,$1030,,,,1,128,0,
+$90,efeitos_fm,0.269,1743,,$1521,,,,2,1,9,ax_estado_04_salto; ax_golpe_0; ax_golpe_4; gilius_estado_04_salto; gilius_golpe_0; gilius_golpe_4; tyris_estado_04_salto; tyris_golpe_0; tyris_golpe_4
+$91,efeitos_fm,0.331,3482,,$1548,,,,2,1,6,ax_reacao_00; ax_reacao_01; gilius_reacao_00; gilius_reacao_01; tyris_reacao_00; tyris_reacao_01
+$92,efeitos_fm,0.329,3461,,$1574,,,,2,1,0,
+$93,efeitos_fm,0.332,3561,,$15A0,,,,2,1,30,"[tabela $0A274 (cena dos aldeoes), entrada 3]; [tabela $0A274 (cena dos aldeoes), entrada 9]; amazona_1_reacao_00; amazona_1_reacao_01; amazona_2_reacao_00; amazona_2_reacao_01; cavaleiro_reacao_00; cavaleiro_reacao_01; death_adder_reacao_00; death_adder_reacao_01; elmo_1_reacao_00; elmo_1_reacao_01; elmo_2_reacao_00; elmo_2_reacao_01; elmo_3_reacao_00; elmo_3_reacao_01; gigante_verde_reacao_00; gigante_verde_reacao_01; gigante_vermelho_reacao_00; gigante_vermelho_reacao_01; maca_1_reacao_00; maca_1_reacao_01; maca_2_reacao_00; maca_2_reacao_01; maca_3_reacao_00; maca_3_reacao_01; maca_4_reacao_00; maca_4_reacao_01; sub_37756; sub_3776A"
+$94,efeitos_fm,0.195,3937,,$15CC,,,,2,1,34,amazona_1_reacao_02; amazona_1_reacao_03; amazona_2_reacao_02; amazona_2_reacao_03; ax_reacao_02; ax_reacao_03; cavaleiro_reacao_02; cavaleiro_reacao_03; death_adder_reacao_02; death_adder_reacao_03; elmo_1_reacao_02; elmo_1_reacao_03; elmo_2_reacao_02; elmo_2_reacao_03; elmo_3_reacao_02; elmo_3_reacao_03; esqueleto_1_reacao_02; esqueleto_1_reacao_03; esqueleto_2_reacao_02; esqueleto_2_reacao_03; esqueleto_3_reacao_02; esqueleto_3_reacao_03; gilius_reacao_02; gilius_reacao_03; maca_1_reacao_02; maca_1_reacao_03; maca_2_reacao_02; maca_2_reacao_03; maca_3_reacao_02; maca_3_reacao_03; maca_4_reacao_02; maca_4_reacao_03; tyris_reacao_02; tyris_reacao_03
+$95,efeitos_fm,0.313,3518,,$15E8,,,,2,1,35,ax_na_cauda_reacao_00; ax_no_azul_reacao_00; ax_no_vermelho_reacao_00; cavaleiro_reacao_06; death_adder_reacao_04; gilius_na_cauda_reacao_00; gilius_no_azul_reacao_00; gilius_no_vermelho_reacao_00; sub_0DB46; sub_1142C; sub_14C08; sub_1952C; sub_1A97A; sub_1BD40; sub_1D11A; sub_1E4F4; sub_1F8E8; sub_20CFA; sub_220B2; sub_23202; sub_289C6; sub_299E0; sub_2B9E8; sub_2CA9E; sub_2DB5C; sub_2ED96; sub_2FE58; sub_30F2E; sub_322F0; sub_33420; sub_34498; tyris_na_cauda_reacao_00; tyris_no_azul_reacao_00; tyris_no_vermelho_reacao_00
+$96,efeitos_fm,0.445,3812,,$1608,,,,2,1,0,
+$97,efeitos_fm,0.576,4795,,$1632,,,,2,1,32,amazona_1_estado_12_arremessado; amazona_2_estado_12_arremessado; ax_estado_15_arremessado_pelo_gigante; elmo_1_estado_12_arremessado; elmo_2_estado_12_arremessado; elmo_3_estado_12_arremessado; esqueleto_1_estado_12_arremessado; esqueleto_2_estado_12_arremessado; esqueleto_3_estado_12_arremessado; gilius_estado_15_arremessado_pelo_gigante; gnomo_estado_10; guerreiro_moribundo_b; maca_1_estado_12_arremessado; maca_2_estado_12_arremessado; maca_3_estado_12_arremessado; maca_4_estado_12_arremessado; soldado_morre; sub_0DDD6; sub_116DA; sub_14E98; sub_1AB0E; sub_1BED4; sub_1D2AE; sub_1E688; sub_1FA7C; sub_20E8E; sub_22246; sub_23396; sub_24768; sub_25F34; sub_2763E; tyris_estado_15_arremessado_pelo_gigante
+$98,efeitos_fm,0.305,2817,,$165F,,,,2,1,22,"[tabela $0A274 (cena dos aldeoes), entrada 1]; [tabela $0A274 (cena dos aldeoes), entrada 7]; cavaleiro_golpe_0; cavaleiro_golpe_5; death_adder_golpe_0; esqueleto_1_golpe_5; esqueleto_2_golpe_5; esqueleto_3_golpe_5; gigante_verde_golpe_0; gigante_verde_golpe_5; gigante_vermelho_golpe_0; gigante_vermelho_golpe_5; magia_gilius; sub_19410; sub_1A85E; sub_1BC24; sub_1CFFE; sub_1E3D8; sub_1F7CC; sub_20BDE; sub_21F96; sub_230E6"
+$99,efeitos_fm,0.216,1884,,$1686,,,,2,1,0,
+$9C,efeitos_fm,0.484,2842,,$1799,,,,2,3,1,sub_03456
+$9D,efeitos_fm,0.92,2831,,$17B7,,,,2,0,0,
+$9E,efeitos_fm,0.863,4008,,$17DE,,,,2,0,2,frasco_da_magia; sub_02404
+$9F,efeitos_fm,1.011,3076,,$1807,,,,2,0,2,bola_de_fogo; sub_02404
+$A0,efeitos_fm,0.896,5687,,$16A6,,,,2,1,9,cavaleiro_estado_10; death_adder_estado_12; gigante_verde_estado_12; gigante_vermelho_estado_12; pilha_de_corpos_a; sub_28B5A; sub_29B74; sub_2AA22; sub_35878
+$A1,efeitos_fm,0.531,3874,,$16DD,,,,2,1,3,ax_reacao_11; gilius_reacao_11; tyris_reacao_11
+$A2,efeitos_fm,0.534,3197,,$16FD,,,,2,1,6,ax_na_cauda_golpe_0; cauda_a_estado_40; cauda_b_estado_40; cauda_c_estado_40; gilius_na_cauda_golpe_0; tyris_na_cauda_golpe_0
+$A3,efeitos_fm,0.587,2457,,$1724,,,,2,1,2,gnomo; sub_17DA0
+$A4,efeitos_fm,0.479,2187,,$175B,,,,2,1,2,frasco_ou_comida
+$A5,efeitos_fm,0.593,4467,,$216F,,,,2,1,0,
+$A6,efeitos_fm,0.292,3211,,$21E0,,,,2,1,9,esqueleto_1_reacao_00; esqueleto_1_reacao_01; esqueleto_2_reacao_00; esqueleto_2_reacao_01; esqueleto_3_reacao_00; esqueleto_3_reacao_01; sub_245D4; sub_25DA0; sub_274BA
+$A7,efeitos_fm,0.561,3751,,$2216,,,,2,1,1,sub_23B02
+$A8,efeitos_fm,0.669,7584,,$22A2,,,,4,1,1,sub_2821C
+$A9,efeitos_fm,1.367,3441,,$223D,,,,2,1,1,sub_2ECA8
+$AA,efeitos_fm,0.642,1995,,$22F5,,,,2,1,1,aviso_go
+$B0,efeitos_fm,6.472,3511,,$183B,,,,2,2,1,magia_tyris_niveis_1_a_4
+$B1,efeitos_fm,2.639,4225,,$19D3,,,,2,2,1,magia_tyris_niveis_1_a_4
+$B2,efeitos_fm,2.676,4237,,$1A5B,,,,2,2,1,magia_tyris_nivel_5
+$B3,efeitos_fm,2.71,4143,,$1FB5,,,,2,2,1,magia_tyris_nivel_8
+$B4,efeitos_fm,1.051,4214,,$1ADD,,,,2,2,0,
+$B5,efeitos_fm,3.678,4067,,$1B07,,,,2,2,1,magia_tyris_nivel_7
+$B6,efeitos_fm,2.66,3478,,$1BA3,,,,2,2,0,
+$B7,efeitos_fm,4.009,4456,,$1C8C,,,,2,2,1,magia_ax_niveis_1_e_2
+$B8,efeitos_fm,4.081,6181,,$1D38,,,,2,2,2,magia_ax_niveis_3_e_4; magia_ax_nivel_5
+$B9,efeitos_fm,0.648,2842,,$1DE4,,,,2,2,1,death_adder_magia_b
+$BA,efeitos_fm,1.291,3685,,$1E0C,,,,2,2,1,death_adder_magia_b
+$BB,efeitos_fm,5.005,9280,,$1E61,,,,4,2,1,magia_ax_nivel_6
+$BC,efeitos_fm,4.315,3689,,$203A,,,,2,2,1,magia_tyris_nivel_6
+$BD,efeitos_fm,0.97,4884,,$20BB,,,,2,2,3,sub_080D6; sub_08AFA; sub_3207C
+$BE,efeitos_fm,0.692,3092,,$20E5,,,,2,1,3,ax_golpe_6; gilius_golpe_6; tyris_golpe_6
+$BF,efeitos_fm,0.691,3071,,$212A,,,,2,1,1,machado_lancado
+$C0,musica,,,,$2975,,,,8,,5,"[musica de chefe por fase, tabela $02A36, entrada 0]; [musica de chefe por fase, tabela $02A36, entrada 1]; [musica de chefe por fase, tabela $02A36, entrada 2]; [musica de chefe por fase, tabela $02A36, entrada 3]; [musica por fase, tabela $02A30, entrada 4]"
+$C1,musica,,,,$3919,,,,8,,2,"[musica por fase, tabela $02A30, entrada 0]; [musica por fase, tabela $02A30, entrada 5]"
+$C2,musica,,,,$4070,,,,8,,2,"[musica de chefe por fase, tabela $02A36, entrada 4]; [musica de chefe por fase, tabela $02A36, entrada 5]"
+$C3,musica,,,,$4DE4,,,,8,,1,"[musica por fase, tabela $02A30, entrada 1]"
+$C4,musica,,,,$5324,,,,8,,1,tela_game_over
+$C5,musica,,,,$54B0,,,,8,,1,tela_selecao
+$C6,musica,,,,$6D11,,,,8,,1,fase_bonus
+$C7,musica,,,,$703E,,,,6,,1,tela_mapa
+$C8,musica,,,,$63D9,,,,8,,1,"[musica por fase, tabela $02A30, entrada 2]"
+$C9,musica,,,,$7226,,,,8,,1,tela_fase
+$CA,musica,,,,$573B,,,,8,,1,tela_ranking
+$CB,musica,,,,$5DEE,,,,8,,1,"[musica por fase, tabela $02A30, entrada 3]"
+$CC,musica,,,,$7526,,,,8,,1,tela_final

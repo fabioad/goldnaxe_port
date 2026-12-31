@@ -1,0 +1,8 @@
+{
+ "preenche": "$19AC",
+ "abre": "$1A08",
+ "fecha": "$19CC",
+ "motor": "$1A20",
+ "passos": 14,
+ "quadros_por_passo": 4
+}

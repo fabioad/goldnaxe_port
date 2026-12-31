@@ -1,0 +1,6 @@
+Comando $89, cabecalho em $0FD2 do Z80, 1 canal(is)
+
+canal 0: YM2151 0, multiplicador de duracao 5, dados $0FDC, transposicao 0
+  0FDC: f1 08            instrumento 8
+  0FDE: 34 28            nota E4, duracao 40
+  0FE0: fa               fim_do_canal

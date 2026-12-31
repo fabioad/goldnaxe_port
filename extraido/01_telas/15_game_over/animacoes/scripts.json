@@ -1,0 +1,215 @@
+{
+ "personagem_do_ranking/script_05192_pal14": {
+  "endereco": "$05192",
+  "formato": 8,
+  "interpretador": "$BE34",
+  "paleta": 20,
+  "paleta_acoplada": null,
+  "ancora": [
+   33,
+   82
+  ],
+  "passos": [
+   {
+    "dur": 1,
+    "flags": 1,
+    "dx": -5,
+    "dy": 0,
+    "quadro": 451
+   }
+  ],
+  "acoplado": null
+ },
+ "espada_do_ranking/script_051A6_pal82": {
+  "endereco": "$051A6",
+  "formato": 8,
+  "interpretador": "$BE34",
+  "paleta": 130,
+  "paleta_acoplada": null,
+  "ancora": [
+   15,
+   10
+  ],
+  "passos": [
+   {
+    "dur": 16,
+    "flags": 0,
+    "dx": 3,
+    "dy": 0,
+    "quadro": 1056
+   }
+  ],
+  "acoplado": null
+ },
+ "guerreiro_moribundo_c/script_0A1AE_pal42": {
+  "endereco": "$0A1AE",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 66,
+  "paleta_acoplada": null,
+  "ancora": [
+   18,
+   55
+  ],
+  "passos": [
+   {
+    "dur": 30,
+    "flags": 1,
+    "dx": 28,
+    "dy": 12,
+    "quadro": 612,
+    "caixa": [
+     -28,
+     -28,
+     -12,
+     -12
+    ]
+   },
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 609,
+    "caixa": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "dur": 20,
+    "flags": 1,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 610,
+    "caixa": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 609,
+    "caixa": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "dur": 45,
+    "flags": 1,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 610,
+    "caixa": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "dur": 1,
+    "flags": 1,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 610,
+    "caixa": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "dur": 240,
+    "flags": 1,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 610,
+    "caixa": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "dur": 52,
+    "flags": 1,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 610,
+    "caixa": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "dur": 8,
+    "flags": 1,
+    "dx": 16,
+    "dy": 0,
+    "quadro": 611,
+    "caixa": [
+     -16,
+     -16,
+     0,
+     0
+    ]
+   }
+  ],
+  "acoplado": null
+ },
+ "soldado_de_elmo_1/script_199E0_pal1B": {
+  "endereco": "$199E0",
+  "formato": 12,
+  "interpretador": "$BD66",
+  "paleta": 27,
+  "paleta_acoplada": null,
+  "ancora": [
+   32,
+   55
+  ],
+  "passos": [
+   {
+    "dur": 16,
+    "flags": 1,
+    "dx": -8,
+    "dy": 2,
+    "quadro": 123,
+    "caixa": [
+     -2,
+     18,
+     -52,
+     -2
+    ]
+   },
+   {
+    "dur": 32,
+    "flags": 1,
+    "dx": -2,
+    "dy": 5,
+    "quadro": 163,
+    "caixa": [
+     -8,
+     12,
+     -55,
+     -5
+    ]
+   }
+  ],
+  "acoplado": null
+ }
+}

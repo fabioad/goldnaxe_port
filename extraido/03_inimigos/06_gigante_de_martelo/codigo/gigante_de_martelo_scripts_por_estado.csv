@@ -1,0 +1,41 @@
+script,bytes_por_passo,passos,estado_ativado_junto,rotulos_que_o_usam
+script_28DAA,12,2,0,cria_objeto_282D4 loc_28380 loc_28460
+script_28DCE,12,4,,loc_286FC
+script_28E0A,12,4,,loc_28712
+script_28E46,12,4,,loc_28718
+script_28E82,12,4,,loc_28726
+script_28EBE,12,6,,loc_28758
+script_28F12,12,6,,loc_2876E
+script_28F66,12,7,22,gigante_verde_golpe_5
+script_28FC6,12,12,22,gigante_verde_golpe_5
+script_29090,12,12,21,gigante_verde_golpe_0
+script_2915A,12,5,23,gigante_verde_golpe_6
+script_291A2,12,1,3,loc_287FC
+script_291BA,12,2,6,gigante_verde_reacao_00
+script_291DE,12,3,9,gigante_verde_reacao_01
+script_2920E,12,5,10 11,gigante_verde_reacao_04 sub_289C6
+script_29256,12,7,12,gigante_verde_reacao_06
+script_292B6,12,3,13,loc_28AF6
+script_292E6,12,2,14,sub_28B5A
+script_2930A,12,1,15,sub_28BA2
+script_2931A,8,4,,loc_28232
+script_29344,12,2,,loc_282F8
+script_29DC4,12,2,0,cria_objeto_29364 loc_29472
+script_29DE8,12,4,,loc_29710
+script_29E24,12,4,,loc_29726
+script_29E60,12,4,,loc_2972C
+script_29E9C,12,4,,loc_2973A
+script_29ED8,12,6,,loc_2976C
+script_29F2C,12,6,,loc_29782
+script_29F80,12,7,22,gigante_vermelho_golpe_5
+script_29FE0,12,12,22,gigante_vermelho_golpe_5
+script_2A0AA,12,12,21,gigante_vermelho_golpe_0
+script_2A174,12,5,23,gigante_vermelho_golpe_6
+script_2A1BC,12,1,3,loc_29810
+script_2A1D4,12,2,6,gigante_vermelho_reacao_00
+script_2A1F8,12,3,9,gigante_vermelho_reacao_01
+script_2A228,12,5,10 11,gigante_vermelho_reacao_04 sub_299E0
+script_2A270,12,7,12,gigante_vermelho_reacao_06
+script_2A2D0,12,3,13,loc_29B10
+script_2A300,12,2,14,sub_29B74
+script_2A324,12,1,15,sub_29BBC

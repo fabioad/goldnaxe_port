@@ -1,0 +1,74 @@
+inicio,fim,diretorio,arquivo,titulo,funcoes,funcoes_em_pseudo_c,instrucoes
+$00400,$0070F,06_motor/partida,partida_e_laco_da_atracao,Partida da maquina e laco da sequencia de atracao,7,7,202
+$00710,$00753,01_telas/01_titulo,titulo_principal,Titulo: rotina principal,1,1,15
+$00754,$00763,01_telas/06_abertura,abertura_entrada,Entradas da tabela de atracao para a abertura e o aviso do FBI,2,2,3
+$00764,$00797,01_telas/02_propaganda,propaganda_principal,Tela de propaganda: rotina principal,1,1,12
+$00798,$007C9,01_telas/03_demo,demo_entradas,Demonstracoes: cinco entradas ($ECCD = 0 a 4),5,5,10
+$007CA,$007E1,01_telas/04_biografias,biografias_entradas,Biografias: entradas da tabela de atracao,4,4,4
+$007E2,$00941,01_telas/05_letreiro_luzes,letreiro_luzes,Letreiro de luzes feito de sprites com zoom,3,3,88
+$00942,$00CE9,06_motor/partida,inicializacao_de_partida_e_demo,"Inicializacao de variaveis de jogo, partida e demonstracao",8,8,210
+$00CEA,$00F55,01_telas/07_selecao,selecao_principal,Selecao de personagem: rotina principal e contagem,6,6,156
+$00F56,$01805,01_telas/fases_comum,fase_laco_principal,Fase: preparacao e laco principal,1,1,534
+$01806,$018A9,01_telas/fases_comum,fase_encerramento,Fase: encerramento e passagem para mapa e bonus,0,0,35
+$018AA,$019AB,01_telas/13_bonus,bonus_dos_gnomos,Bonus dos gnomos: acampamento a noite,0,0,56
+$019AC,$01ACF,06_motor/transicoes,transicao_janela,Transicao comum: janela retangular na camada de texto,5,5,92
+$01AD0,$01B9B,01_telas/15_game_over,game_over_principal,Game over: rotina principal,3,3,51
+$01B9C,$01FA9,06_motor/partida,apoio_das_telas,"Apoio das telas: limpeza, registradores de pagina e textos",19,19,296
+$01FAA,$020A3,06_motor/cenario,descompressao_do_cenario,Impressao de texto e descompressao do cenario e do mapa de alturas,6,6,91
+$020A4,$020FB,06_motor/cenario,apoio_do_cenario,Apoio do cenario,3,3,32
+$020FC,$028D7,01_telas/07_selecao,selecao_objetos,"Selecao de personagem: carrossel, placas e espadas",19,19,551
+$028D8,$02F5F,06_motor/partida,tabelas_de_atracao_textos_e_letreiro,"Tabelas da sequencia de atracao, musicas, bancos de tiles e letras do letreiro",0,0,0
+$02F60,$0395F,06_motor/partida,interrupcao_entradas_e_fila_de_som,"Interrupcao de quadro, entradas, creditos, fila de som, seno e aleatorio",22,22,653
+$03960,$03CC7,06_motor/cenario,limpeza_de_video_e_paletas_de_fase,Limpeza da memoria de video e carga das paletas de fase ($66E90),24,24,268
+$03CC8,$03F03,06_motor/objetos,laco_dos_objetos,Laco que chama o manipulador de cada objeto,7,7,167
+$03F04,$040C3,06_motor/objetos,paletas_de_sprite,Alocacao das 16 linhas de paleta de sprite e piscada,6,6,148
+$040C4,$0458D,06_motor/objetos,desenho_dos_sprites,"Desenho: quadro, zoom, recorte e registro de sprite do hardware",14,14,415
+$0458E,$046AF,06_motor/objetos,fisica,"Fisica: velocidade, aceleracao, gravidade e aleatorio",13,13,95
+$046B0,$04809,06_motor/cenario,camera_e_tabelas_de_pagina,Tabelas de pagina e de rolagem do cenario,0,0,0
+$0480A,$053D7,01_telas/16_ranking,ranking,"Ranking: calculo da forca, letras e personagem",29,29,685
+$053D8,$05977,01_telas/01_titulo,titulo_animacao,"Titulo: letras que voam, espada e sangue",10,10,293
+$05978,$06A57,01_telas/18_teste,modo_de_teste,Modo de teste e ajustes (servico),40,40,669
+$06A58,$07109,06_motor/partida,placar_creditos_e_textos,"Placar, creditos, textos fixos e chave de protecao",35,35,370
+$0710A,$077B7,01_telas/14_mapa,mapa_de_transicao,"Mapa entre fases: pena, tracado e narracao letra a letra",13,13,213
+$077B8,$07D31,06_motor/magias,magia_comum,"Magia: despacho por personagem e nivel, frascos e particulas",28,28,372
+$07D32,$082F7,02_personagens/ax_battler,magia_da_terra,"Magia de Ax Battler: explosoes, nuvens e pedras",13,13,296
+$082F8,$092EB,02_personagens/tyris_flare,magia_do_fogo,"Magia de Tyris Flare: chamas, colunas, meteoros e dragao",26,26,826
+$092EC,$099BF,02_personagens/gilius_thunderhead,magia_do_trovao,Magia de Gilius Thunderhead: raios,15,15,350
+$099C0,$0A667,03_inimigos/00_figurantes,figurantes,"Figurantes: aldeoes em fuga, guerreiro moribundo e soldados da abertura da fase 1",22,22,365
+$0A668,$0A8CF,02_personagens/comum,jogador_inicio_e_retorno,"Jogadores: criacao, volta apos a morte, vitoria e magia recebida",11,11,165
+$0A8D0,$0AEAF,05_ia_e_posicionamento,escolha_de_ataque_e_colisao_de_golpes,Escolha do ataque por alcance e colisao entre golpe e corpo,12,12,432
+$0AEB0,$0B097,06_motor/objetos,arma_acoplada_e_sombra,"Arma acoplada, corpos em zoom do bonus e apoio",8,8,129
+$0B098,$0B64F,01_telas/fases_comum,decoracao_animada,"Decoracao animada: olhos, penas, nuvens e mar",8,8,334
+$0B650,$0BD2D,01_telas/12_fase5,cena_do_rei_e_death_adder,Fase 5: rei e rainha presos e entrada de Death Adder,23,23,407
+$0BD2E,$0BF41,06_motor/interpretadores,interpretadores_de_animacao,"Interpretadores de script de animacao ($BD66, $BE34, $BEBE)",6,6,160
+$0BF42,$0C0D9,06_motor/cenario,camera,"Camera: rolagem, limites e trechos travados",3,3,129
+$0C0DA,$0C38F,05_ia_e_posicionamento,aparicao_e_posicionamento_dos_inimigos,"Aparicao dos inimigos, reforcos e limites do chao",15,15,198
+$0C390,$0C42B,06_motor/cenario,seta_go,Aviso GO!,2,2,36
+$0C42C,$0C65F,06_motor/objetos,colisao_com_o_cenario,Colisao com o mapa de alturas do cenario,8,8,169
+$0C660,$0C923,02_personagens/comum,energia_e_barra,"Energia, barra de vida e dano recebido",9,9,215
+$0C924,$0CBD1,05_ia_e_posicionamento,alvos_vagas_e_montarias_livres,"Distancias, vagas de ataque ao redor dos jogadores e disputa por montaria",9,9,224
+$0CBD2,$0CCD5,04_montarias/comum,subir_e_descer_da_montaria,Troca de manipulador ao subir ou descer da montaria,3,3,12
+$0CCD6,$0CDDF,05_ia_e_posicionamento,limites_de_z_do_chao,Despacho de personagem e tabelas de limite de Z do chao por trecho,0,0,0
+$0CDE0,$0D397,06_motor/objetos,scripts_dos_objetos_comuns,Scripts de animacao dos objetos comuns,1,1,17
+$0D398,$0E87F,02_personagens/ax_battler,ax_battler_a_pe,"Ax Battler a pe: estados, golpes e scripts",38,38,693
+$0E880,$10C7D,02_personagens/ax_battler,ax_battler_montado,Ax Battler montado: tres montarias,61,61,1335
+$10C7E,$12133,02_personagens/tyris_flare,tyris_flare_a_pe,"Tyris Flare a pe: estados, golpes e scripts",38,38,702
+$12134,$14459,02_personagens/tyris_flare,tyris_flare_montada,Tyris Flare montada: tres montarias,61,61,1335
+$1445A,$1592F,02_personagens/gilius_thunderhead,gilius_thunderhead_a_pe,"Gilius Thunderhead a pe: estados, golpes e scripts",38,38,693
+$15930,$17B87,02_personagens/gilius_thunderhead,gilius_thunderhead_montado,Gilius Thunderhead montado: tres montarias,60,60,1318
+$17B88,$18B27,03_inimigos/01_gnomos,gnomos_fogueira_e_itens,"Gnomos ladroes, fogueira do acampamento, frascos e comida",28,28,704
+$18B28,$1C845,03_inimigos/02_soldado_de_elmo,soldado_de_elmo,"Soldado de elmo e clava, todas as cores",113,113,2490
+$1C846,$21853,03_inimigos/03_soldado_de_maca,soldado_de_maca,"Soldado de maca, todas as cores",142,142,3175
+$21854,$23B01,03_inimigos/04_amazona,amazona,"Amazona, todas as cores",66,66,1517
+$23B02,$2821B,03_inimigos/05_esqueleto,esqueleto,"Esqueletos, inclusive o que sai do chao e o reforco continuo",114,114,2614
+$2821C,$2A337,03_inimigos/06_gigante_de_martelo,gigante_de_martelo,Gigantes de martelo (chefes) e portao,56,56,1339
+$2A338,$2B0AD,03_inimigos/07_cavaleiro,cavaleiro,Cavaleiro de armadura e escudo,26,26,555
+$2B0AE,$2E3C3,04_montarias/1_montaria_de_cauda,montaria_de_cauda_e_seus_inimigos,Montaria de cauda: livre e com cada inimigo montado,95,95,2240
+$2E3C4,$31787,04_montarias/2_dragao_azul,dragao_azul_e_seus_inimigos,Dragao azul (sopro): livre e com cada inimigo montado,95,95,2288
+$31788,$34C8F,04_montarias/3_dragao_vermelho,dragao_vermelho_e_seus_inimigos,Dragao vermelho (bola de fogo): livre e com cada inimigo montado,105,105,2394
+$34C90,$36305,03_inimigos/08_death_adder,death_adder,"Death Adder: IA propria, machado e magia",38,38,987
+$36306,$3652D,01_telas/04_biografias,biografias_principal,Biografias: imagem e revelacao do texto por coluna,7,7,126
+$3652E,$37021,01_telas/17_final,final_principal,"Final: fliperama, desfile de personagens e creditos",12,12,367
+$37022,$370B7,01_telas/00_aviso_fbi,aviso_fbi_principal,Aviso do FBI: Winners Dont Use Drugs,2,2,38
+$370B8,$37D35,01_telas/06_abertura,abertura_principal,Abertura: decapitacao do soldado,22,22,613
+$37D36,$37E03,06_motor/cenario,ciclos_de_paleta,"Ciclos de paleta (agua, fogo) da fase",1,1,58

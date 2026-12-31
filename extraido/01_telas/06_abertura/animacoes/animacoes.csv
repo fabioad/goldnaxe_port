@@ -1,0 +1,14 @@
+objeto,manipulador,arquivo,script,formato,passos,paleta,quadros_de_tela_vistos
+ax_battler,$0D3FE,script_0DFEA_pal13.gif,$0DFEA,12,1,$13,184
+ax_battler,$0D3FE,script_0E03E_pal13.gif,$0E03E,12,6,$13,37
+ax_battler,$0D3FE,script_0E0E6_pal13.gif,$0E0E6,12,6,$13,25
+ax_battler,$0D3FE,script_0E13A_pal13.gif,$0E13A,12,10,$13,10
+ax_battler,$0D3FE,script_0E1E4_pal13.gif,$0E1E4,12,7,$13,19
+ax_battler,$0D3FE,script_0E25E_pal13.gif,$0E25E,12,7,$13,82
+soldado_da_abertura,$372F4,script_37AE2_pal18.gif,$37AE2,12,6,$18,64
+soldado_da_abertura,$372F4,script_37C86_pal18.gif,$37C86,12,6,$18,31
+soldado_da_abertura,$372F4,script_37CDA_pal18.gif,$37CDA,12,3,$18,29
+soldado_da_abertura,$372F4,script_37D0A_pal18.gif,$37D0A,12,3,$18,256
+cabeca_cortada,$3788A,quadro_1124_pal83.png,,,1,$83,22
+cabeca_cortada,$3788A,quadro_1125_pal83.png,,,1,$83,10
+sangue_da_abertura,$3796E,quadro_1075_pal85.png,,,1,$85,1357

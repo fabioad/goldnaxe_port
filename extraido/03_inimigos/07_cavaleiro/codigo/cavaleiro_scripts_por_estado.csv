@@ -1,0 +1,17 @@
+script,bytes_por_passo,passos,estado_ativado_junto,rotulos_que_o_usam
+script_2AC72,12,2,0,loc_2A346 loc_2A3EE loc_2A4CE
+script_2AC96,12,6,,loc_2A74E
+script_2ACEA,12,6,,loc_2A764
+script_2AD3E,12,6,,loc_2A76A
+script_2AD92,12,6,,loc_2A778
+script_2ADE6,12,7,22,cavaleiro_golpe_5
+script_2AE60,12,11,21,cavaleiro_golpe_0
+script_2AF1A,12,5,23,cavaleiro_golpe_6
+script_2AF62,12,2,6,cavaleiro_reacao_00
+script_2AF86,12,3,7,cavaleiro_reacao_01
+script_2AFB6,12,2,8 9,cavaleiro_reacao_02 cavaleiro_reacao_03
+script_2AFDA,12,5,10 11,cavaleiro_reacao_04 cavaleiro_reacao_06
+script_2B022,12,3,13,loc_2A9BE
+script_2B052,12,2,14,sub_2AA22
+script_2B076,12,1,15,sub_2AA6A
+script_2B08E,12,2,,loc_2A364

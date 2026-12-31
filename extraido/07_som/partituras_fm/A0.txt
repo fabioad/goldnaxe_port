@@ -1,0 +1,47 @@
+Comando $A0, cabecalho em $16A6 do Z80, 2 canal(is)
+
+canal 0: YM2151 1, multiplicador de duracao 1, dados $16B9, transposicao 8
+  16B9: f1 2e            instrumento 46
+  16BB: 24 01            nota C3, duracao 1
+  16BD: 08 04            nota G#0, duracao 4
+  16BF: f4               ligadura
+  16C0: 0c 06            nota C1, duracao 6
+  16C2: ee               modo_deslizamento_desliga_com_ligadura
+  16C3: 00 04            pausa, duracao 4
+  16C5: 12 01            nota F#1, duracao 1
+  16C7: 10 02            nota E1, duracao 2
+  16C9: f4               ligadura
+  16CA: 0c 0c            nota C1, duracao 12
+  16CC: ee               modo_deslizamento_desliga_com_ligadura
+  16CD: 00 04            pausa, duracao 4
+  16CF: f7 18 08         escreve_registrador_de_operador 24 8
+  16D2: 08 01            nota G#0, duracao 1
+  16D4: 0c 04            nota C1, duracao 4
+  16D6: f4               ligadura
+  16D7: 04 06            nota E0, duracao 6
+  16D9: ee               modo_deslizamento_desliga_com_ligadura
+  16DA: 00 40            pausa, duracao 64
+  16DC: e4               fim_do_canal
+
+canal 1: YM2151 2, multiplicador de duracao 1, dados $16B9, transposicao 9
+  16B9: f1 2e            instrumento 46
+  16BB: 24 01            nota C3, duracao 1
+  16BD: 08 04            nota G#0, duracao 4
+  16BF: f4               ligadura
+  16C0: 0c 06            nota C1, duracao 6
+  16C2: ee               modo_deslizamento_desliga_com_ligadura
+  16C3: 00 04            pausa, duracao 4
+  16C5: 12 01            nota F#1, duracao 1
+  16C7: 10 02            nota E1, duracao 2
+  16C9: f4               ligadura
+  16CA: 0c 0c            nota C1, duracao 12
+  16CC: ee               modo_deslizamento_desliga_com_ligadura
+  16CD: 00 04            pausa, duracao 4
+  16CF: f7 18 08         escreve_registrador_de_operador 24 8
+  16D2: 08 01            nota G#0, duracao 1
+  16D4: 0c 04            nota C1, duracao 4
+  16D6: f4               ligadura
+  16D7: 04 06            nota E0, duracao 6
+  16D9: ee               modo_deslizamento_desliga_com_ligadura
+  16DA: 00 40            pausa, duracao 64
+  16DC: e4               fim_do_canal

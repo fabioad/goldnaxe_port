@@ -1,0 +1,9 @@
+script,bytes_por_passo,passos,estado_ativado_junto,rotulos_que_o_usam
+script_09844,8,16,,magia_gilius_nivel_1
+script_098C6,8,3,,loc_093C4 loc_0949E magia_gilius_nivel_1 magia_gilius_nivel_4
+script_098E0,8,3,,loc_093C4 loc_0949E magia_gilius_nivel_1 magia_gilius_nivel_4
+script_098FA,8,4,,sub_096D2
+script_0991C,8,3,,sub_096D2
+script_09936,8,5,,loc_094EE
+script_09960,8,5,,loc_094EE
+script_0998A,8,6,,loc_097C8

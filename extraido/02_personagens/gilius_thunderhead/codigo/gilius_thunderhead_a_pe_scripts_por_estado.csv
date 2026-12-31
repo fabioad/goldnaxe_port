@@ -1,0 +1,30 @@
+script,bytes_por_passo,passos,estado_ativado_junto,rotulos_que_o_usam
+script_150AC,12,1,0:parado,cria_gilius_thunderhead loc_14576
+script_150C4,12,4,31:lancando_magia,loc_14B18
+script_15100,12,6,,loc_146DA loc_14746
+script_15154,12,6,,loc_146DA
+script_151A8,12,6,2:correndo,loc_146F2
+script_151FC,12,8,20:golpe_1,gilius_golpe_0
+script_15286,12,7,21:golpe_1_sequencia,loc_14F4C
+script_15300,12,7,22:golpe_2,gilius_golpe_1
+script_1537A,12,7,23:golpe_com_o_cabo_1,gilius_golpe_2
+script_153DA,12,6,24:golpe_com_o_cabo_2,gilius_golpe_3
+script_1542E,12,8,25:golpe_finalizador,gilius_golpe_4
+script_154B8,12,8,26:chute,gilius_golpe_5
+script_15524,12,6,27:arremesso,gilius_golpe_6
+script_15578,12,14,28:ataque_giratorio,loc_14A90
+script_1562C,12,1,3:ataque_correndo,loc_14794
+script_15644,12,5,4:salto,loc_14814 loc_148FE loc_149A0
+script_1568C,12,4,29:ataque_no_salto,loc_14934
+script_156D6,12,1,30:ataque_descendente,loc_149B2
+script_156EE,12,3,6:atingido_1,gilius_reacao_00
+script_1571E,12,3,7:atingido_2,gilius_reacao_01
+script_1574E,12,2,8:atingido_forte_1 9:atingido_forte_2,gilius_reacao_02 gilius_reacao_03
+script_15772,12,5,10:derrubado_1 11:derrubado_2,gilius_reacao_04 sub_14C08
+script_157BA,12,7,12:agarrado_e_arremessado,gilius_reacao_06
+script_1581A,12,7,15:arremessado_pelo_gigante,gilius_reacao_09
+script_1587A,12,2,17:atingido_por_magia,gilius_reacao_11
+script_15896,12,3,10:derrubado_1,gilius_estado_17_atingido_por_magia
+script_158C6,12,3,18:levantando,loc_14E16
+script_158F6,12,1,19:morrendo,sub_14E98
+script_1590E,12,3,32:dormindo_no_bonus,cria_gilius_thunderhead

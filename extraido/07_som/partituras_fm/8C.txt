@@ -1,0 +1,7 @@
+Comando $8C, cabecalho em $1001 do Z80, 1 canal(is)
+
+canal 0: YM2151 7, multiplicador de duracao 5, dados $100B, transposicao 0
+  100B: f1 05            instrumento 5
+  100D: ed               modo_deslizamento_liga
+  100E: 43 40 07         desliza G5 -> E5, duracao 7
+  1011: fa               fim_do_canal

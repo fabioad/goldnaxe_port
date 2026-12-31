@@ -1,0 +1,44 @@
+Comando $A8, cabecalho em $22A2 do Z80, 4 canal(is)
+
+canal 0: YM2151 1, multiplicador de duracao 1, dados $22C7, transposicao 0
+  22C7: f1 56            instrumento 86
+  22C9: 08 04            nota G#0, duracao 4
+  22CB: 00 04            pausa, duracao 4
+  22CD: ed               modo_deslizamento_liga
+  22CE: 10 02 08         desliza E1 -> D0, duracao 8
+  22D1: f4               ligadura
+  22D2: 08 02 04         desliza G#0 -> D0, duracao 4
+  22D5: ee               modo_deslizamento_desliga_com_ligadura
+  22D6: 00 40            pausa, duracao 64
+  22D8: e4               fim_do_canal
+
+canal 1: YM2151 2, multiplicador de duracao 1, dados $22D9, transposicao 12
+  22D9: f1 56            instrumento 86
+  22DB: f7 18 00         escreve_registrador_de_operador 24 0
+  22DE: 08 04            nota G#0, duracao 4
+  22E0: 00 04            pausa, duracao 4
+  22E2: ed               modo_deslizamento_liga
+  22E3: 10 02 08         desliza E1 -> D0, duracao 8
+  22E6: f4               ligadura
+  22E7: 08 02 04         desliza G#0 -> D0, duracao 4
+  22EA: ee               modo_deslizamento_desliga_com_ligadura
+  22EB: 00 40            pausa, duracao 64
+  22ED: e4               fim_do_canal
+
+canal 2: YM2151 3, multiplicador de duracao 1, dados $22C7, transposicao 2
+  22C7: f1 56            instrumento 86
+  22C9: 08 04            nota G#0, duracao 4
+  22CB: 00 04            pausa, duracao 4
+  22CD: ed               modo_deslizamento_liga
+  22CE: 10 02 08         desliza E1 -> D0, duracao 8
+  22D1: f4               ligadura
+  22D2: 08 02 04         desliza G#0 -> D0, duracao 4
+  22D5: ee               modo_deslizamento_desliga_com_ligadura
+  22D6: 00 40            pausa, duracao 64
+  22D8: e4               fim_do_canal
+
+canal 3: YM2151 4, multiplicador de duracao 1, dados $22EE, transposicao 14
+  22EE: f1 56            instrumento 86
+  22F0: 00 14            pausa, duracao 20
+  22F2: 00 40            pausa, duracao 64
+  22F4: e4               fim_do_canal

@@ -1,0 +1,80 @@
+[
+ {
+  "rotina": "$36306",
+  "blocos": "$6D5AE",
+  "cortina_de_texto": "$364EE",
+  "faixas": [
+   {
+    "deslocamento": "$02A6",
+    "linhas": 2,
+    "colunas": 17
+   },
+   {
+    "deslocamento": "$03B0",
+    "linhas": 2,
+    "colunas": 12
+   },
+   {
+    "deslocamento": "$05AE",
+    "linhas": 3,
+    "colunas": 13
+   }
+  ]
+ },
+ {
+  "rotina": "$36314",
+  "blocos": "$6DCE0",
+  "cortina_de_texto": "$36500",
+  "faixas": [
+   {
+    "deslocamento": "$02A2",
+    "linhas": 2,
+    "colunas": 18
+   },
+   {
+    "deslocamento": "$03B2",
+    "linhas": 2,
+    "colunas": 10
+   },
+   {
+    "deslocamento": "$05A4",
+    "linhas": 3,
+    "colunas": 17
+   }
+  ]
+ },
+ {
+  "rotina": "$36322",
+  "blocos": "$6E218",
+  "cortina_de_texto": "$36512",
+  "faixas": [
+   {
+    "deslocamento": "$0A90",
+    "linhas": 2,
+    "colunas": 28
+   },
+   {
+    "deslocamento": "$0BB6",
+    "linhas": 2,
+    "colunas": 9
+   },
+   {
+    "deslocamento": "$07AC",
+    "linhas": 4,
+    "colunas": 14
+   }
+  ]
+ },
+ {
+  "rotina": "$36330",
+  "blocos": "$6E7CC",
+  "cortina_de_texto": "$36524",
+  "faixas": [
+   {
+    "deslocamento": "$0C94",
+    "linhas": 2,
+    "colunas": 19
+   }
+  ]
+ }
+]

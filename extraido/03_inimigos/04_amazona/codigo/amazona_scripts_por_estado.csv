@@ -1,0 +1,39 @@
+script,bytes_por_passo,passos,estado_ativado_junto,rotulos_que_o_usam
+script_224BA,12,2,0:parado,loc_21992 sub_21898
+script_224DE,12,6,,loc_21CE8
+script_22532,12,6,,loc_21CFE
+script_22586,12,6,,loc_21D04
+script_225DA,12,6,,loc_21D12
+script_2262E,12,6,,loc_21D44
+script_22682,12,6,,loc_21D5A
+script_226D6,12,8,16:ataque_1 17:ataque_1_sequencia,amazona_1_golpe_0 loc_2232A
+script_22760,12,6,21:ataque_5,amazona_1_golpe_1
+script_227CA,12,1,3:salto_da_investida,loc_21DF2
+script_227E2,12,5,4:salto_de_degrau,loc_21E6E loc_21F08
+script_2282A,12,2,6:atingido_1,amazona_1_reacao_00
+script_2284E,12,3,7:atingido_2,amazona_1_reacao_01
+script_2287E,12,2,8:atingido_forte_1 9:atingido_forte_2,amazona_1_reacao_02 amazona_1_reacao_03
+script_228A2,12,5,10:derrubado_1 11:derrubado_2,amazona_1_reacao_04 sub_220B2
+script_228EA,12,7,12:arremessado,amazona_1_reacao_06
+script_2294A,12,3,13:levantando,loc_221E2
+script_2297A,12,2,14:morrendo,sub_22246
+script_2299E,12,1,15:sumindo,sub_2228E
+script_2360A,12,2,0:parado,loc_22AE4 sub_229E4
+script_2362E,12,6,,loc_22E38
+script_23682,12,6,,loc_22E4E
+script_236D6,12,6,,loc_22E54
+script_2372A,12,6,,loc_22E62
+script_2377E,12,6,,loc_22E94
+script_237D2,12,6,,loc_22EAA
+script_23826,12,8,16:ataque_1 17:ataque_1_sequencia,amazona_2_golpe_0 loc_2347A
+script_238B0,12,6,21:ataque_5,amazona_2_golpe_1
+script_2391A,12,1,3:salto_da_investida,loc_22F42
+script_23932,12,5,4:salto_de_degrau,loc_22FBE loc_23058
+script_2397A,12,2,6:atingido_1,amazona_2_reacao_00
+script_2399E,12,3,7:atingido_2,amazona_2_reacao_01
+script_239CE,12,2,8:atingido_forte_1 9:atingido_forte_2,amazona_2_reacao_02 amazona_2_reacao_03
+script_239F2,12,5,10:derrubado_1 11:derrubado_2,amazona_2_reacao_04 sub_23202
+script_23A3A,12,7,12:arremessado,amazona_2_reacao_06
+script_23A9A,12,3,13:levantando,loc_23332
+script_23ACA,12,2,14:morrendo,sub_23396
+script_23AEE,12,1,15:sumindo,sub_233DE

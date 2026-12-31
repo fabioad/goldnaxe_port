@@ -1,0 +1,119 @@
+Comando $B2, cabecalho em $1A5B do Z80, 2 canal(is)
+
+canal 0: YM2151 1, multiplicador de duracao 1, dados $1A6E, transposicao 4
+  1A6E: f1 3a            instrumento 58
+  1A70: 08 04            nota G#0, duracao 4
+  1A72: f4               ligadura
+  1A73: 06 04            nota F#0, duracao 4
+  1A75: 0a 06            nota A#0, duracao 6
+  1A77: 0c 02            nota C1, duracao 2
+  1A79: 10 08            nota E1, duracao 8
+  1A7B: 0c 04            nota C1, duracao 4
+  1A7D: 12 08            nota F#1, duracao 8
+  1A7F: 14 02            nota G#1, duracao 2
+  1A81: 16 08            nota A#1, duracao 8
+  1A83: 18 08            nota C2, duracao 8
+  1A85: 1a 04            nota D2, duracao 4
+  1A87: 18 02            nota C2, duracao 2
+  1A89: 1a 04            nota D2, duracao 4
+  1A8B: 1c 04            nota E2, duracao 4
+  1A8D: 1a 08            nota D2, duracao 8
+  1A8F: 1c 02            nota E2, duracao 2
+  1A91: 1a 08            nota D2, duracao 8
+  1A93: 18 08            nota C2, duracao 8
+  1A95: 16 04            nota A#1, duracao 4
+  1A97: 18 02            nota C2, duracao 2
+  1A99: 1a 08            nota D2, duracao 8
+  1A9B: 18 08            nota C2, duracao 8
+  1A9D: 1a 04            nota D2, duracao 4
+  1A9F: 18 02            nota C2, duracao 2
+  1AA1: 1a 08            nota D2, duracao 8
+  1AA3: 18 08            nota C2, duracao 8
+  1AA5: 16 04            nota A#1, duracao 4
+  1AA7: 1a 02            nota D2, duracao 2
+  1AA9: 18 04            nota C2, duracao 4
+  1AAB: 16 08            nota A#1, duracao 8
+  1AAD: 08 04            nota G#0, duracao 4
+  1AAF: 14 02            nota G#1, duracao 2
+  1AB1: 12 08            nota F#1, duracao 8
+  1AB3: 10 08            nota E1, duracao 8
+  1AB5: 08 04            nota G#0, duracao 4
+  1AB7: 10 02            nota E1, duracao 2
+  1AB9: 12 04            nota F#1, duracao 4
+  1ABB: 16 08            nota A#1, duracao 8
+  1ABD: 12 04            nota F#1, duracao 4
+  1ABF: 14 02            nota G#1, duracao 2
+  1AC1: 12 08            nota F#1, duracao 8
+  1AC3: 10 08            nota E1, duracao 8
+  1AC5: 08 04            nota G#0, duracao 4
+  1AC7: 10 02            nota E1, duracao 2
+  1AC9: 0e 08            nota D1, duracao 8
+  1ACB: 0c 0c            nota C1, duracao 12
+  1ACD: 00 04            pausa, duracao 4
+  1ACF: f7 18 0a         escreve_registrador_de_operador 24 10
+  1AD2: 08 01            nota G#0, duracao 1
+  1AD4: 0c 04            nota C1, duracao 4
+  1AD6: f4               ligadura
+  1AD7: 04 06            nota E0, duracao 6
+  1AD9: ee               modo_deslizamento_desliga_com_ligadura
+  1ADA: 00 80            pausa, duracao 128
+  1ADC: e4               fim_do_canal
+
+canal 1: YM2151 2, multiplicador de duracao 1, dados $1A6E, transposicao 5
+  1A6E: f1 3a            instrumento 58
+  1A70: 08 04            nota G#0, duracao 4
+  1A72: f4               ligadura
+  1A73: 06 04            nota F#0, duracao 4
+  1A75: 0a 06            nota A#0, duracao 6
+  1A77: 0c 02            nota C1, duracao 2
+  1A79: 10 08            nota E1, duracao 8
+  1A7B: 0c 04            nota C1, duracao 4
+  1A7D: 12 08            nota F#1, duracao 8
+  1A7F: 14 02            nota G#1, duracao 2
+  1A81: 16 08            nota A#1, duracao 8
+  1A83: 18 08            nota C2, duracao 8
+  1A85: 1a 04            nota D2, duracao 4
+  1A87: 18 02            nota C2, duracao 2
+  1A89: 1a 04            nota D2, duracao 4
+  1A8B: 1c 04            nota E2, duracao 4
+  1A8D: 1a 08            nota D2, duracao 8
+  1A8F: 1c 02            nota E2, duracao 2
+  1A91: 1a 08            nota D2, duracao 8
+  1A93: 18 08            nota C2, duracao 8
+  1A95: 16 04            nota A#1, duracao 4
+  1A97: 18 02            nota C2, duracao 2
+  1A99: 1a 08            nota D2, duracao 8
+  1A9B: 18 08            nota C2, duracao 8
+  1A9D: 1a 04            nota D2, duracao 4
+  1A9F: 18 02            nota C2, duracao 2
+  1AA1: 1a 08            nota D2, duracao 8
+  1AA3: 18 08            nota C2, duracao 8
+  1AA5: 16 04            nota A#1, duracao 4
+  1AA7: 1a 02            nota D2, duracao 2
+  1AA9: 18 04            nota C2, duracao 4
+  1AAB: 16 08            nota A#1, duracao 8
+  1AAD: 08 04            nota G#0, duracao 4
+  1AAF: 14 02            nota G#1, duracao 2
+  1AB1: 12 08            nota F#1, duracao 8
+  1AB3: 10 08            nota E1, duracao 8
+  1AB5: 08 04            nota G#0, duracao 4
+  1AB7: 10 02            nota E1, duracao 2
+  1AB9: 12 04            nota F#1, duracao 4
+  1ABB: 16 08            nota A#1, duracao 8
+  1ABD: 12 04            nota F#1, duracao 4
+  1ABF: 14 02            nota G#1, duracao 2
+  1AC1: 12 08            nota F#1, duracao 8
+  1AC3: 10 08            nota E1, duracao 8
+  1AC5: 08 04            nota G#0, duracao 4
+  1AC7: 10 02            nota E1, duracao 2
+  1AC9: 0e 08            nota D1, duracao 8
+  1ACB: 0c 0c            nota C1, duracao 12
+  1ACD: 00 04            pausa, duracao 4
+  1ACF: f7 18 0a         escreve_registrador_de_operador 24 10
+  1AD2: 08 01            nota G#0, duracao 1
+  1AD4: 0c 04            nota C1, duracao 4
+  1AD6: f4               ligadura
+  1AD7: 04 06            nota E0, duracao 6
+  1AD9: ee               modo_deslizamento_desliga_com_ligadura
+  1ADA: 00 80            pausa, duracao 128
+  1ADC: e4               fim_do_canal

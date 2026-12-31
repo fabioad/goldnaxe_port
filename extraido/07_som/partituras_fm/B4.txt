@@ -1,0 +1,27 @@
+Comando $B4, cabecalho em $1ADD do Z80, 2 canal(is)
+
+canal 0: YM2151 3, multiplicador de duracao 1, dados $1AF0, transposicao 4
+  1AF0: f1 3b            instrumento 59
+  1AF2: ed               modo_deslizamento_liga
+  1AF3: 08 08 04         desliza G#0 -> G#0, duracao 4
+  1AF6: f4               ligadura
+  1AF7: 0c 18 08         desliza C1 -> C2, duracao 8
+  1AFA: 18 18 08         desliza C2 -> C2, duracao 8
+  1AFD: 18 10 04         desliza C2 -> E1, duracao 4
+  1B00: 08 04 10         desliza G#0 -> E0, duracao 16
+  1B03: ee               modo_deslizamento_desliga_com_ligadura
+  1B04: 00 80            pausa, duracao 128
+  1B06: e4               fim_do_canal
+
+canal 1: YM2151 4, multiplicador de duracao 1, dados $1AF0, transposicao 5
+  1AF0: f1 3b            instrumento 59
+  1AF2: ed               modo_deslizamento_liga
+  1AF3: 08 08 04         desliza G#0 -> G#0, duracao 4
+  1AF6: f4               ligadura
+  1AF7: 0c 18 08         desliza C1 -> C2, duracao 8
+  1AFA: 18 18 08         desliza C2 -> C2, duracao 8
+  1AFD: 18 10 04         desliza C2 -> E1, duracao 4
+  1B00: 08 04 10         desliza G#0 -> E0, duracao 16
+  1B03: ee               modo_deslizamento_desliga_com_ligadura
+  1B04: 00 80            pausa, duracao 128
+  1B06: e4               fim_do_canal

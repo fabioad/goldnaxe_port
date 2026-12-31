@@ -1,0 +1,30 @@
+arquivo,endereco,formato,passos,duracao_em_quadros,paleta,visto_em_execucao,quadros
+script_0DFEA.gif,$0DFEA,12,1,1,$13,sim,14
+script_0E002.gif,$0E002,12,4,771,$13,sim,1083 1082 1083 1083
+script_0E03E.gif,$0E03E,12,6,36,$13,sim,2 3 4 5 6 7
+script_0E092.gif,$0E092,12,6,36,$13,sim,8 9 10 11 12 13
+script_0E0E6.gif,$0E0E6,12,6,36,$13,sim,32 33 34 35 36 37
+script_0E13A.gif,$0E13A,12,10,83,$13,sim,15 15 16 17 17 18 18 17 16 15
+script_0E1E4.gif,$0E1E4,12,7,83,$13,sim,19 15 16 17 17 18 19
+script_0E25E.gif,$0E25E,12,7,83,$13,sim,14 20 21 22 22 23 14
+script_0E2D8.gif,$0E2D8,12,7,88,$13,sim,68 68 69 70 70 69 68
+script_0E338.gif,$0E338,12,6,82,$13,sim,68 69 70 70 69 68
+script_0E38C.gif,$0E38C,12,8,36,$13,sim,14 24 25 26 27 27 23 14
+script_0E416.gif,$0E416,12,8,48,$13,sim,14 28 29 30 31 31 30 29
+script_0E482.gif,$0E482,12,6,94,$13,sim,42 38 39 40 41 42
+script_0E4D6.gif,$0E4D6,12,10,58,$13,sim,14 54 55 56 57 58 59 59 59 60
+script_0E580.gif,$0E580,12,1,8,$13,sim,49
+script_0E598.gif,$0E598,12,5,140,$13,sim,43 44 45 46 43
+script_0E5E0.gif,$0E5E0,12,3,12,$13,sim,47 46 47
+script_0E61A.gif,$0E61A,12,1,255,$13,nao,48
+script_0E634.gif,$0E634,12,3,72,$13,sim,51 50 50
+script_0E664.gif,$0E664,12,3,72,$13,sim,52 50 51
+script_0E694.gif,$0E694,12,2,68,$13,sim,52 53
+script_0E6B8.gif,$0E6B8,12,5,538,$13,sim,65 50 71 72 72
+script_0E700.gif,$0E700,12,7,567,$13,nao,52 61 62 63 64 64 64
+script_0E760.gif,$0E760,12,7,294,$13,nao,50 50 51 62 62 63 64
+script_0E7C0.gif,$0E7C0,12,2,8,$13,nao,53 53
+script_0E7DC.gif,$0E7DC,12,3,522,$13,nao,65 71 71
+script_0E80C.gif,$0E80C,12,3,76,$13,sim,67 65 66
+script_0E83C.gif,$0E83C,12,1,60,$13,nao,65
+script_0E854.gif,$0E854,12,3,24,$13,sim,67 830 66

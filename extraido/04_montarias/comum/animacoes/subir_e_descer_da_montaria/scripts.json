@@ -1,0 +1,170 @@
+{
+ "script_0CC12": {
+  "endereco": "$0CC12",
+  "formato": 8,
+  "interpretador": "$BE34",
+  "paleta": 142,
+  "paleta_acoplada": null,
+  "ancora": [
+   11,
+   32
+  ],
+  "passos": [
+   {
+    "dur": 100,
+    "flags": 0,
+    "dx": 3,
+    "dy": -8,
+    "quadro": 1079
+   },
+   {
+    "dur": 10,
+    "flags": 0,
+    "dx": 3,
+    "dy": -8,
+    "quadro": 1080
+   },
+   {
+    "dur": 10,
+    "flags": 0,
+    "dx": 3,
+    "dy": -8,
+    "quadro": 1081
+   },
+   {
+    "dur": 10,
+    "flags": 0,
+    "dx": 3,
+    "dy": -8,
+    "quadro": 1080
+   }
+  ],
+  "acoplado": null
+ },
+ "script_0CC34": {
+  "endereco": "$0CC34",
+  "formato": 8,
+  "interpretador": "$BE34",
+  "paleta": 79,
+  "paleta_acoplada": null,
+  "ancora": [
+   18,
+   21
+  ],
+  "passos": [
+   {
+    "dur": 1,
+    "flags": 0,
+    "dx": 0,
+    "dy": 16,
+    "quadro": 446
+   }
+  ],
+  "acoplado": null
+ },
+ "script_0CC3E": {
+  "endereco": "$0CC3E",
+  "formato": 8,
+  "interpretador": "$BE34",
+  "paleta": 143,
+  "paleta_acoplada": null,
+  "ancora": [
+   20,
+   40
+  ],
+  "passos": [
+   {
+    "dur": 8,
+    "flags": 0,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 1176
+   },
+   {
+    "dur": 8,
+    "flags": 0,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 1175
+   },
+   {
+    "dur": 8,
+    "flags": 0,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 1174
+   },
+   {
+    "dur": 8,
+    "flags": 0,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 1175
+   }
+  ],
+  "acoplado": null
+ },
+ "script_0CC60": {
+  "endereco": "$0CC60",
+  "formato": 8,
+  "interpretador": "$BE34",
+  "paleta": 110,
+  "paleta_acoplada": null,
+  "ancora": [
+   18,
+   32
+  ],
+  "passos": [
+   {
+    "dur": 1,
+    "flags": 1,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 592
+   }
+  ],
+  "acoplado": null
+ },
+ "script_0CC6A": {
+  "endereco": "$0CC6A",
+  "formato": 8,
+  "interpretador": "$BE34",
+  "paleta": 118,
+  "paleta_acoplada": null,
+  "ancora": [
+   26,
+   26
+  ],
+  "passos": [
+   {
+    "dur": 1,
+    "flags": 0,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 593
+   }
+  ],
+  "acoplado": null
+ },
+ "script_0CC74": {
+  "endereco": "$0CC74",
+  "formato": 8,
+  "interpretador": "$BE34",
+  "paleta": 118,
+  "paleta_acoplada": null,
+  "ancora": [
+   26,
+   28
+  ],
+  "passos": [
+   {
+    "dur": 1,
+    "flags": 0,
+    "dx": 0,
+    "dy": 0,
+    "quadro": 594
+   }
+  ],
+  "acoplado": null
+ }
+}

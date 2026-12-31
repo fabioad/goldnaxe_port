@@ -1,0 +1,81 @@
+{
+ "rotina": "$3652E",
+ "relogio": "$EC2A",
+ "inicio_da_cena_2": "$654",
+ "inicio_dos_textos": "$C99",
+ "desfile": [
+  {
+   "paleta": "$1A",
+   "atraso": 110,
+   "objeto_a": "$36D26",
+   "objeto_b": "$36D38"
+  },
+  {
+   "paleta": "$78",
+   "atraso": 70,
+   "objeto_a": "$36D6A",
+   "objeto_b": "$36D7C"
+  },
+  {
+   "paleta": "$38",
+   "atraso": 80,
+   "objeto_a": "$36E2E",
+   "objeto_b": "$36E40"
+  },
+  {
+   "paleta": "$23",
+   "atraso": 105,
+   "objeto_a": "$36EB6",
+   "objeto_b": "$36EC0"
+  },
+  {
+   "paleta": "$62",
+   "atraso": 40,
+   "objeto_a": "$36DAE",
+   "objeto_b": "$36DC0"
+  },
+  {
+   "paleta": "$44",
+   "atraso": 40,
+   "objeto_a": "$36EE2",
+   "objeto_b": "$36EEC"
+  },
+  {
+   "paleta": "$6F",
+   "atraso": 90,
+   "objeto_a": "$36DF2",
+   "objeto_b": "$36DFC"
+  },
+  {
+   "paleta": "$3D",
+   "atraso": 100,
+   "objeto_a": "$36F0E",
+   "objeto_b": "$36F28"
+  },
+  {
+   "paleta": "$88",
+   "atraso": 20,
+   "objeto_a": "$36E72",
+   "objeto_b": "$36E84"
+  },
+  {
+   "paleta": "$13",
+   "atraso": 210,
+   "objeto_a": "$36F6A",
+   "objeto_b": "$36F74"
+  },
+  {
+   "paleta": "$14",
+   "atraso": 190,
+   "objeto_a": "$36FA6",
+   "objeto_b": "$36FB0"
+  },
+  {
+   "paleta": "$15",
+   "atraso": 255,
+   "objeto_a": "$36FE2",
+   "objeto_b": "$36FEC"
+  }
+ ],
+ "texto": "PRESENTED FOR YOU BY SEE YOU NEXT GAME"
+}
