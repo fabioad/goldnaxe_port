@@ -64,8 +64,13 @@ Não foi testado em um SNES real.
 
 ## Diferenças em relação ao fliperama
 
-- **Largura:** o SNES mostra 256 pontos e o fliperama, 320. A imagem acompanha o jogador. O aviso do
-  FBI, o título, a biografia do AX-BATTLER e o mapa do final foram refeitos para caber (`ferramentas/telas.py`). As
+- **Tela da SEGA:** entra no lugar do aviso do FBI, com o jingle. O logotipo fica parado e só as cores mudam, a 30 imagens
+  por segundo. Os dados estão em `dados/sega.npz`; para refazer a partir de outro vídeo e som:
+  `python3 ferramentas/sega.py video.mp4 jingle.wav` (pede `ffmpeg` e `gcc`).
+- **Música na apresentação:** no fliperama ela só tem efeitos. Aqui, a música da escolha de personagem começa quando a tela
+  da SEGA termina, segue por títulos, demonstrações e biografias, e para quando a tela da SEGA volta ou começa uma partida.
+- **Largura:** o SNES mostra 256 pontos e o fliperama, 320. A imagem acompanha o jogador. O
+  título, a biografia do AX-BATTLER e o mapa do final foram refeitos para caber (`ferramentas/telas.py`). As
   demonstrações e as duas cenas do final (fliperama e rua) aparecem inteiras, com 4/5 da largura (veja acima). A escolha
   de personagem, o mapa entre as fases e o ranking com dois jogadores ainda aparecem cortados dos lados.
 - **Quadros pulados:** a imagem é redesenhada quase sempre a 60 quadros por segundo. Em partidas de 20.000 quadros, uma em

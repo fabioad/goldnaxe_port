@@ -185,6 +185,8 @@
 .DEFINE TFMUD  $8DFA            ; TFIXO mudou
 .DEFINE ORCSPR 4300             ; quadros de sprite novos por quadro de tela
 .DEFINE ADIMAX 3                ; atraso maximo de um sprite, em quadros
+; CORJ: 1 = as cores da cena mudam todas no mesmo quadro (tela da SEGA)
+.DEFINE CORJ   $8DFC
 .DEFINE PX     $8DEC            ; sprite cortado: 0 nao, 1 na esquerda, 2 na direita
 .DEFINE PASPE  $8DF2            ; sprite a que PACHA se refere
 .DEFINE GQMIN  $8DEA            ; idade minima para despejar
@@ -603,6 +605,9 @@ le_estado:
         asl a
         asl a
         sta.b BANCON
+        lda.l C_EST+14
+        and #$0010
+        sta.w CORJ
         lda.l C_EST+14
         and #$0008
         cmp.w TFIXO
@@ -3950,7 +3955,11 @@ paletas:
         beq +
         jsr cor_fundo
 +       ldy.b PLI              ; 4 das 12 metades por quadro
-        lda #4
+        lda.w CORJ
+        beq +
+        lda #8
++       clc
+        adc #4
         sta.b CNB
 pl_l:   lda.w HUSO,y
         beq pl_prox

@@ -176,7 +176,13 @@ so_comando:
         beq sc_fluxo
         cmp #3
         beq sc_musica
+        cmp #4
+        beq sc_cala
         rts
+sc_cala:                       ; para a musica, mesmo que ainda esteja em carga
+        stz.w SMF
+        lda #6
+        jmp som_msg
 sc_efeito:
         lda.l SOMT+1,x         ; alterna as vozes 6 e 7
         and #$00FF

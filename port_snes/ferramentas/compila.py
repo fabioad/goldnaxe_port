@@ -6,7 +6,7 @@ GA_OBJ = pasta de trabalho; GA_SOM=1 refaz o som em vez de usar dados/som.bin.gz
 import os, re, struct, subprocess, sys
 AQUI = os.path.dirname(os.path.abspath(__file__)); BASE = os.path.dirname(AQUI); RAIZ = os.path.dirname(BASE)
 sys.path.insert(0, AQUI)
-import demo, graficos, gzip, hashlib, pickle
+import demo, graficos, gzip, hashlib, pickle, sega
 from asm816 import monta
 OBJD = os.environ.setdefault('GA_OBJ', BASE + '/obj'); os.makedirs(OBJD, exist_ok=True)
 BIN = RAIZ + '/lib/devkitsnes/bin/'
@@ -38,7 +38,7 @@ def som_pronto():
 
 def traduz(rom68):
     """traducao 68000 -> 65816 (demorada): refeita so quando as ferramentas mudam"""
-    h = hashlib.md5(b''.join(open(f'{AQUI}/{n}', 'rb').read() for n in ('analise.py', 'tradutor.py', 'ganchos.py', 'asm816.py')) + open(rom68, 'rb').read()).hexdigest()
+    h = hashlib.md5(b''.join(open(f'{AQUI}/{n}', 'rb').read() for n in ('analise.py', 'tradutor.py', 'ganchos.py', 'asm816.py', 'sega.py')) + open(sega.DADOS, 'rb').read() + open(rom68, 'rb').read()).hexdigest()
     arq = OBJD + '/traduzido.pkl'
     if os.path.exists(arq):
         d = pickle.load(open(arq, 'rb'))
@@ -81,6 +81,7 @@ def main(rom68, saida):
     else: blocos = blocos + som_pronto()
     R[0x80000:0x100000] = img
     for e, x in blocos: o = e & 0x3FFFFF; assert set(R[o:o + len(x)]) <= {255}, hex(e); R[o:o + len(x)] = x
+    sega.som(R)
     # demonstracoes e final: bloco 4 = mapas, blocos 5-7 = D0-FF com os graficos encolhidos
     R += mdemo.ljust(0x100000, b'\xff') + R[0x100000:]
     for e, x in bdemo: o = 0x400000 + (e & 0x3FFFFF); R[o:o + len(x)] = x

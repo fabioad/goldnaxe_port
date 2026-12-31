@@ -1,6 +1,6 @@
 """Telas de 320 pontos que nao cabem nos 256 do SNES (atracao e final), refeitas na montagem.
 
-  aviso    a frase WINNERS DON'T USE DRUGS perde as colunas que menos fazem falta; o brasao fica como e'
+  sega     a tela da SEGA, no lugar do aviso do FBI (sega.py)
   biografia 1   o nome anda 2 colunas e a historia fica um pouco mais estreita, ao lado do punho; o desenho nao muda
   mapa do final   mapa e frase mais estreitos, em tiles proprios (banco 4: so existem no SNES)
   titulo   letras e sombra encolhidas; o zoom da placa vira tamanhos prontos
@@ -8,6 +8,7 @@
 Tudo sai da ROM original: remendos nos dados do 68000, tiles e quadros de sprite novos."""
 import struct
 import numpy as np
+import sega
 
 LARGO = 250                                                              # largura das telas refeitas
 LIVRE = 0x39600                                                          # fim do codigo na ROM do 68000: so FF dali ate $40000
@@ -38,20 +39,6 @@ def colunas_a_tirar(camadas, x0, x1, n):
         c = {x: sum(min((P[:, x] != P[:, x - 1]).sum(), (P[:, x] != P[:, x + 1]).sum()) for P in camadas) + abs(2 * x - a - b) / 50 for x in range(a, b) if not r or x - r[-1] > 4}
         r.append(min(c, key=c.get))
     return r
-
-
-def aviso(R, p, T):
-    """linhas 22 e 23 da tela; as seis paletas do aviso sao iguais, entao so os pens contam"""
-    _, B1, _, a = bloco(R, 0x652FE); _, M, d, _ = bloco(R, a); L = M[:2]; P = pontos(L, T); liso = int(np.bincount(L.ravel()).argmax())
-    fora = {int(w) for w in B1.flat} | {int(w) for w in M[2:].flat}; meus = sorted({int(w) for w in L.flat} - fora)
-    xs = np.nonzero((P != T[liso][0, 0]).any(0))[0]; x0, x1 = int(xs.min()), int(xs.max()) + 1; n = x1 - x0 - LARGO
-    Q = np.full_like(P, T[liso][0, 0]); r = np.delete(P[:, x0:x1], [x - x0 for x in colunas_a_tirar([P], x0 + 1, x1 - 1, n)], 1); e = 136 - LARGO // 2; Q[:, e:e + LARGO] = r
-    N = np.zeros_like(L); feitos = {T[liso].tobytes(): liso}; Q = em_tiles(Q)
-    for i, c in np.ndenumerate(N):
-        k = Q[i].tobytes()
-        if k not in feitos: feitos[k] = meus.pop(0); T[feitos[k]] = Q[i]
-        N[i] = feitos[k]
-    palavras(p, d, N.ravel())
 
 
 class Novos:
@@ -162,9 +149,11 @@ def titulo(R):
 def gera(R, T, n0):
     """T e' alterado aqui; devolve (tiles do banco 4, quadros novos, apelidos, remendos na ROM do 68000, constantes para o montador)"""
     o = bytes(R.p); p = bytearray(o); Z = T.copy()
-    N, end = mapa(R, p, Z); aviso(R, p, T); biografia(R, p, T); q, tab, xs = titulo(R)
+    N, end = mapa(R, p, Z); sega.tela(bloco, R, p, T, palavras); biografia(R, p, T); q, tab, xs = titulo(R)
     e = end['fim']; end['pal'] = e; v = [len(N.pal)] + [x for g, s in N.pal.items() for x in (g * 16, s * 16)]; palavras(p, e, v); e += 2 * len(v)
-    end['zoom'] = e; palavras(p, e, tab); e += 2 * len(tab); d = [i for i in range(len(p)) if p[i] != o[i]]; rem = []
+    end['zoom'] = e; palavras(p, e, tab); e += 2 * len(tab)
+    end['sega'] = e; v = sega.cores(); palavras(p, e, v); e += 2 * len(v); assert 0xC80000 + e <= sega.BRR
+    d = [i for i in range(len(p)) if p[i] != o[i]]; rem = []
     for i in d:
         if rem and i - rem[-1][0] - len(rem[-1][1]) < 16: a, b = rem[-1]; rem[-1] = (a, bytes(p[a:i + 1]))
         else: rem.append((i, bytes(p[i:i + 1])))
@@ -172,4 +161,4 @@ def gera(R, T, n0):
     apel = {n: n0 + k * len(NIVEIS) + r for k, n in enumerate(LETRAS)}; apel[SOMBRA] = n0 + L + 4
     snes = lambda a: 0xC80000 + a                                                                 # a ROM do 68000 fica nos bancos C8-CF
     return N.t, q, apel, rem, dict(QLETRA=n0, QPLACA=n0 + L, QSOMBRA=n0 + L + 4, QULT=n0 + 4 * len(NIVEIS) + r, **{f'XPL{i}': x & 511 for i, x in enumerate(xs)}, PDE=PAL_BIO * 16, PPARA=PAL_NOVA * 16, ESCX=ESC, SOMAX=159 + 184 - ((159 + 184) * ESC >> 8),
-        TZOOM=snes(end['zoom']), TPALM=snes(end['pal']), MAPAF=end['fundo'] & 0xFFFF, MAPAC=end['cheio'] & 0xFFFF, MAPAB=LIVRE >> 16, TXF=TX0)
+        TZOOM=snes(end['zoom']), TPALM=snes(end['pal']), TSEGA=snes(end['sega']), NSEGA=sega.quadros(), ISEGA=int(sega.dados()['ini']), CSEGA=sega.COMANDO, CCALA=sega.CALA, MSEGA=sega.quadros() - sega.CARGA, PSEGA=sega.TILE0 >> 6 << 4, MAPAF=end['fundo'] & 0xFFFF, MAPAC=end['cheio'] & 0xFFFF, MAPAB=LIVRE >> 16, TXF=TX0)

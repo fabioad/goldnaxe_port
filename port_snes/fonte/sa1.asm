@@ -287,7 +287,9 @@ rt_cmp2z:
 .DEFINE S_ULT    $000240        ; ultimo tique visto
 .DEFINE S_MONTA  $000242        ; 1 = refazendo um quadro que o SNES ainda nao leu
 .DEFINE S_DES    $000244        ; > 0 = SNES desenhando (nao le o estado); quantos quadros podem passar
-.DEFINE S_TELA   $000248        ; tela refeita no video: posicao fixa da janela + 1; bit 11 = cena em 4/5 (demonstracao ou final; numero dela nos bits 8-10), bit 12 = ranking, bit 13 = palavra completa, bit 14 = titulo, bit 15 = mapa do final
+.DEFINE S_TELA   $000248        ; tela refeita no video: posicao fixa da janela + 1; bit 11 = cena em 4/5 (demonstracao ou final; numero dela nos bits 8-10); bit 8 sem o 11 = SEGA; bit 12 = ranking, bit 13 = palavra completa, bit 14 = titulo, bit 15 = mapa do final
+.DEFINE S_SEGA   $00024A        ; quadros desde o comeco da tela da SEGA
+.DEFINE S_MUS    $00024C        ; 1 = musica da atracao tocando
 .DEFINE S_SOMN   $000250        ; comandos de som postos na fila
 .DEFINE S_SOMF   $000260        ; fila de 16 bytes
 rt_espera:
@@ -327,6 +329,19 @@ rt_quadro:
         asl a
         bpl +
         jsr titulo
++       lda.l S_TELA
+        and #$0900
+        cmp #$0100
+        bne +
+        jsr anima_sega
++       lda.l S_MUS            ; comecou uma partida: a musica da atracao para
+        beq +
+        lda.w $EC26
+        and #$0100
+        bne +
+        sta.l S_MUS
+        lda #CCALA
+        jsl som_comando
 +       ; publica o estado do video
         lda.l $420E98
         sta.l S_EST+0
@@ -358,6 +373,11 @@ rt_quadro:
 +       and #$1000             ; ranking de um jogador: texto na posicao original
         beq +
         ldx #$0008
++       lda.l S_TELA           ; SEGA: as cores mudam a cada 2 quadros e tem de mudar juntas
+        and #$0900
+        cmp #$0100
+        bne +
+        ldx #$0011
 +       txa
         sta.l S_EST+14
         jsr janela
@@ -598,8 +618,10 @@ dm_pag: .DW $0E, $00, $02, $04, $0E, $0E, 0, 0
         .DW $0E, $06, $08, $0A, $0E, $0E, 0, 0
 
 ; ---------------------------------------------------------------- telas refeitas para 256 pontos (ferramentas/telas.py)
-rt_tl_aviso:
-        lda #33
+rt_tl_abre:                     ; tela da SEGA, no lugar do aviso do FBI
+        lda #0
+        sta.l S_SEGA
+        lda #$0100+33
         bra tl_poe
 rt_tl_titulo:
         lda #$4000+33
@@ -699,6 +721,60 @@ rt_tl_logo:                     ; e o logotipo tambem
         sbc #6
         sta.b A1
         rtl
+
+; tela da SEGA: o desenho nao muda; as cores vem prontas de TSEGA (ferramentas/sega.py), 8 palavras a cada 2 quadros
+anima_sega:
+        lda.l S_SEGA
+        bne +
+        sta.l S_MUS
+        lda #CCALA             ; a musica para quando a tela aparece...
+        jsl som_comando
++       lda.l S_SEGA
+        cmp #MSEGA
+        bne +
+        lda #1
+        sta.l S_MUS
+        lda #$00C5             ; ... e a da escolha de personagem comeca no fim dela (a carga leva um tempo)
+        jsl som_comando
++       lda.l S_SEGA
+        cmp #ISEGA
+        bne +
+        lda #CSEGA
+        jsl som_comando
++       lda.l S_SEGA
+        cmp #NSEGA             ; acabou: fica na ultima imagem, toda preta
+        bcs +
+        inc a
+        sta.l S_SEGA
+        dec a
+        lsr a
+        asl a
+        asl a
+        asl a
+        asl a
+        tax
+        lda.l TSEGA,x          ; fundo da tela
+        sta.l $430000
+        ldy #$0008
+-       phx
+        lda.l TSEGA,x
+        pha
+        tya                    ; as tres paletas dos tiles do logotipo: iguais
+        eor #$0007
+        inc a
+        and #$0007
+        asl a
+        tax
+        pla
+        sta.l $430000+PSEGA,x
+        sta.l $430010+PSEGA,x
+        sta.l $430020+PSEGA,x
+        plx
+        inx
+        inx
+        dey
+        bne -
++       rts
 
 ; titulo: a lista de sprites ja esta pronta em $40:0000. Letras e sombra trocam de quadro conforme o zoom e se
 ; aproximam do centro; as letras paradas viram quadros prontos: GOL, DEN e, com oito no lugar, GOLDENAX
