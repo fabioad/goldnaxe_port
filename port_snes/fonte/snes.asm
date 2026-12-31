@@ -190,6 +190,13 @@
 .DEFINE GQMIN  $8DEA            ; idade minima para despejar
 .DEFINE NLQ    $8DE0            ; tamanho de LQ
 .DEFINE ATV    $7A50            ; 64 entradas da SCACHE: primeiro as em uso, depois as livres
+; retratos da barra de energia, por jogador (+0 / +2): ver retratos
+.DEFINE RETP   $7AD0            ; personagem + 1 no mapa de texto (0 = nenhum)
+.DEFINE RETX   $7AD4            ; x na tela
+.DEFINE RETC   $7AD8            ; personagem + 1 na VRAM
+.DEFINE RETL   $7ADC            ; ultima paleta S16
+.DEFINE RETA   $7AE0            ; e a do SNES << 9
+.DEFINE LINRET 25               ; linha de texto da metade de cima
 .DEFINE LQ     $1D80            ; quadros mostrados agora (ate 24)
 .DEFINE SUCC   $7FE000          ; quadro -> o que veio depois dele da ultima vez
 .DEFINE PREV   $7FF000          ; por posicao na lista: quadro e atributo do desenho anterior
@@ -462,6 +469,7 @@ fx_red:
         beq +
         jsr descarrega
 +       jsr texto
+        jsr retratos
         lda.b BRANCO
         beq +
         jsr descarrega
@@ -4090,14 +4098,20 @@ zera_sprites:
         inx
         cpx #$0080
         bne -
-        lda #64
+        ldx #$0012
+-       stz.w RETP,x
+        dex
+        dex
+        bpl -
+        lda #63
         sta.b NLIV
         ldx #$0000
         sep #$20
 -       txa
+        inc a                  ; a unidade 0 e' dos retratos
         sta.w LIVRES,x
         inx
-        cpx #64
+        cpx #63
         bne -
         rep #$20
         lda #$FFFF
@@ -4314,7 +4328,8 @@ sprites:
         dex
         dex
         bpl -
-        stz.b NOAM
+        lda #$0008             ; as duas primeiras entradas sao dos retratos
+        sta.b NOAM
         stz.w NLQ
         lda #$FFFF
         sta.w PASPE
@@ -4322,11 +4337,19 @@ sprites:
         clc
         adc #$00B8
         sta.w VXB
+        ; no System 16B o ultimo da lista fica na frente; na OAM, o primeiro: percorre do fim para o comeco
         ldx #$0000
+-       lda.w LSPR+$04,x
+        bmi +
+        txa
+        clc
+        adc #$0010
+        tax
+        cpx #$0800
+        bcc -
++       bra sp_salta
 sp_l:   lda.w LSPR+$04,x
-        bpl +
-        jmp sp_fim
-+       bit #$4000
+        bit #$4000
         bne sp_salta
         sta.b R2
         lda.w LSPR+$0C,x        ; quadro
@@ -4346,11 +4369,10 @@ sp_l:   lda.w LSPR+$04,x
         bcs sp_serve
 sp_salta:
         txa
-        clc
-        adc #$0010
+        sec
+        sbc #$0010
         tax
-        cpx #$0800
-        bcc sp_l
+        bcs sp_l
         jmp sp_fim
 sp_serve:
         lda.w LSPR+$02,x
@@ -4638,11 +4660,10 @@ sp_fora:
 +        sty.b NOAM
 sp_prox:
         lda.b SPE
-        clc
-        adc #$0010
+        sec
+        sbc #$0010
         tax
-        cpx #$0800
-        bcs sp_fim
+        bcc sp_fim
         jmp sp_l
 sp_cheio:
         sty.b NOAM
@@ -5438,6 +5459,11 @@ fx_prox:
 ; pinta a linha X/2 no mapa do BG3 e enfileira
 pinta_linha:
         stx.b R7
+        cpx #LINRET*2
+        bne +
+        stz.w RETP
+        stz.w RETP+2
++
         txa
         asl a
         asl a
@@ -5519,6 +5545,8 @@ pinta_metade:
         sbc.b DST
         cmp #64
         bcs pm_prox
+        jsr e_retrato
+        bcs pm_prox
         lda.w TSH,x
         and #$0E00
         lsr a
@@ -5540,6 +5568,153 @@ pm_prox:
         dec.b CNP
         bne -
         rts
+; a celula TSH+X e' parte de um retrato ($1A0-$1AB, paleta 5 = jogador 1, 6 = jogador 2)? carry = sim, e fica vazia:
+; quem o desenha e' a rotina retratos
+e_retrato:
+        lda.b R7
+        cmp #LINRET*2
+        bcc er_nao
+        cmp #LINRET*2+4
+        bcs er_nao
+        ldy #$0000
+        lda.w TSH,x
+        and #$0FFF
+        cmp #$0DA0
+        bcc +
+        sbc #$0200
+        iny
+        iny
++       sec
+        sbc #$0BA0
+        cmp #12
+        bcs er_nao
+        bit #$0003             ; o canto de cima a esquerda da a posicao
+        bne er_sim
+        lsr a
+        lsr a
+        inc a
+        sta.w RETP,y
+        lda.b R5
+        sec
+        sbc.b DST
+        asl a
+        asl a
+        sta.w RETX,y
+er_sim: sec
+        rts
+er_nao: clc
+        rts
+
+; os retratos tem 7 cores e o BG3 so' da 3 por celula: sao sprites de 16x16, com a paleta do proprio personagem
+; (ferramentas/graficos.py, retratos). A linha dela vem da tabela $F100 do jogo, que nao muda quando ele pisca
+retratos:
+        ldx #$0000
+rt_l:   lda.w RETP,x
+        bne +
+rt_some:
+        txa
+        asl a
+        tay
+        lda #$F000
+        sta.w OAMB,y
+        jmp rt_prox
++       cmp.w RETC,x
+        beq rt_pal
+        lda.b QN
+        cmp #$07E0
+        bcs rt_some            ; fila cheia: fica para o proximo quadro
+        phx
+        lda.w RETP,x
+        sta.w RETC,x
+        dec a                  ; 128 bytes por personagem
+        xba
+        lsr a
+        clc
+        adc #RETR&$FFFF
+        sta.b R3
+        txa                    ; tiles 0 e 16, ou 2 e 18
+        asl a
+        asl a
+        asl a
+        asl a
+        ora #$4000
+        sta.b R2
+        lda #$0040
+        sta.b R4
+        lda #RETR>>16
+        sta.b R1
+        jsr enfileira
+        lda.b R2
+        clc
+        adc #$0100
+        sta.b R2
+        lda.b R3
+        clc
+        adc #$0040
+        sta.b R3
+        jsr enfileira
+        plx
+rt_pal: lda.w RETP,x
+        dec a
+        phx
+        tax
+        lda.l $7F0000+rt_ord,x
+        and #$00FF
+        tax
+        lda.l $40F112,x        ; paletas $13-$15; bytes trocados em cada palavra
+        plx
+        and #$00FF
+        cmp #$003F
+        bcs +
+        sta.w RETL,x
++       lda.w RETL,x
+        ldy #$000E
+-       cmp.w SPAL,y
+        beq rt_tem
+        dey
+        dey
+        bpl -
+        ldy #$000E             ; sem ela no SNES: so' toma o lugar de uma parada
+-       lda.w SPAL,y
+        bmi +
+        lda.w SPALT,y
+        cmp.b TQ
+        bne +
+        dey
+        dey
+        bpl -
+        bra rt_oam
++       lda.w RETL,x
+        phx
+        jsr aloca_pal_sprite
+        plx
+        sta.w RETA,x
+        bra rt_oam
+rt_tem: lda.b TQ
+        sta.w SPALT,y
+        tya
+        xba
+        sta.w RETA,x
+rt_oam: txa
+        asl a
+        tay
+        lda.w RETX,x
+        and #$00FF
+        ora #(LINRET*8)<<8
+        sta.w OAMB,y
+        txa                    ; tile 0 ou 2, na frente dos cenarios
+        ora #$3000
+        ora.w RETA,x
+        sta.w OAMB+2,y
+rt_prox:
+        inx
+        inx
+        cpx #$0004
+        bcs +
+        jmp rt_l
++       rts
+rt_ord: .DB 0, 3, 2, 0
+
 ; chave A -> indice de paleta do BG3 << 10
 pal_texto:
         ldy #$0000

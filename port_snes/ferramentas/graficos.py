@@ -6,6 +6,7 @@
   cores   conversao das cores: 2 x 256 palavras
   sprites quadros recortados em celulas 16x16 4bpp, gravadas aos pares (256 bytes: 2 metades de cima, 2 de baixo)
   texto   512 caracteres 3bpp -> 2bpp com o trio de pens escolhido em dados/texto_trios.json
+  retratos  os 3 da barra de energia, 16x16 4bpp, nas cores da paleta de sprite do proprio personagem: 3 x 128 bytes
 """
 import json, os, struct, sys
 import numpy as np
@@ -97,6 +98,13 @@ def texto(T):
     return bytes(d), trio, b''.join(bytes([2 * a, 2 * b, 2 * c, 0]) for a, b, c in J['trios'])
 
 
+# retrato: pens 1-7 da camada de texto -> pens da paleta de sprite do personagem (iguais, ou a cor mais proxima)
+PEN_RETRATO = ((0, 3, 5, 6, 7, 8, 9, 10), (0, 2, 5, 6, 8, 9, 10, 11), (0, 2, 5, 6, 7, 8, 12, 13))
+
+
+def retratos(T): return b''.join(planos(np.array(m, np.uint8)[T[0x1A0 + 4 * p:0x1A4 + 4 * p]], 4).tobytes() for p, m in enumerate(PEN_RETRATO))
+
+
 def gera():
     R = Rom(); T = R.s16.tiles; blocos = []; defs = {}
     T4, novos, apel, remendos, dt = telas.gera(R, T, N_QUADROS); defs.update(dt)
@@ -105,7 +113,7 @@ def gera():
     t4, vz4 = tiles(T4); blocos += [(N_TILES, t4), (N_OPACO, opacos(T4)), (B_FONTE << 16 | 0x4000 + N_VAZIO, vz4)]; assert N_VAZIO == telas.TX0 & 0xFFF | 0x4000 and len(idx) <= 0x1000
     o = opacos(T); blocos += [(b << 16, o[i << 16:i + 1 << 16]) for i, b in enumerate(B_OPACO)] + [(DIST, distancias()), (CORT, cores())]
     assert len(reg) + 0x1000 < 0x10000 and len(c) <= (B_DIR - B_CEL) << 16
-    blocos += [(B_DIR << 16, idx), (B_DIR << 16 | 0x1000, reg), (B_FONTE << 16, f), (B_FONTE << 16 | 0x2000, trio), (B_FONTE << 16 | 0x2200, trios), (B_FONTE << 16 | 0x4000, vz)]
-    defs.update(BOPACO=B_OPACO[0], BOPACO3=B_OPACO[3], DIST=DIST, CORB=CORT, CORA=CORT + 512, BTILES=B_TILES, BCEL=B_CEL, SPRIDX=B_DIR << 16, SPRREG=B_DIR << 16 | 0x1000, FONTE=B_FONTE << 16, TRIOC=B_FONTE << 16 | 0x2000, TRIOS=B_FONTE << 16 | 0x2200, VAZIO=B_FONTE << 16 | 0x4000, NQUAD=N_QUADROS + len(novos), BTNOVO=N_TILES >> 16, BONOVO=N_OPACO >> 16)
+    blocos += [(B_DIR << 16, idx), (B_DIR << 16 | 0x1000, reg), (B_FONTE << 16, f), (B_FONTE << 16 | 0x2000, trio), (B_FONTE << 16 | 0x2200, trios), (B_FONTE << 16 | 0x3000, retratos(T)), (B_FONTE << 16 | 0x4000, vz)]
+    defs.update(BOPACO=B_OPACO[0], BOPACO3=B_OPACO[3], DIST=DIST, CORB=CORT, CORA=CORT + 512, BTILES=B_TILES, BCEL=B_CEL, SPRIDX=B_DIR << 16, SPRREG=B_DIR << 16 | 0x1000, FONTE=B_FONTE << 16, TRIOC=B_FONTE << 16 | 0x2000, TRIOS=B_FONTE << 16 | 0x2200, RETR=B_FONTE << 16 | 0x3000, VAZIO=B_FONTE << 16 | 0x4000, NQUAD=N_QUADROS + len(novos), BTNOVO=N_TILES >> 16, BONOVO=N_OPACO >> 16)
     print(f'graficos: tiles {len(t) >> 10} KB, celulas {len(c) >> 10} KB, registros {len(reg)} bytes')
     return blocos, defs, remendos

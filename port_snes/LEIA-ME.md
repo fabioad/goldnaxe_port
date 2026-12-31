@@ -73,8 +73,10 @@ Não foi testado em um SNES real.
   poucas cenas, com magias grandes ou chefes: nelas o desenho pode cair por instantes para 30 a 50 por segundo.
 - **Animação atrasada:** quando entram muitas figuras novas ao mesmo tempo, um personagem pode mostrar a pose anterior por até 3
   quadros (0,05 s), em vez de a tela inteira perder um quadro. O jogo em si não atrasa.
-- **Cores:** o retrato do jogador 2 fica avermelhado (a camada de texto só tem 8 paletas de 3 cores). Há pequenas
-  diferenças de cor na água de uma fase e durante alguns clarões.
+- **Cores:** há pequenas diferenças de cor na água de uma fase e durante alguns clarões. Os retratos da barra de energia
+  são sprites, com a paleta do próprio personagem (a camada de texto só dá 3 cores por bloco): os da Tyris e do Gilius têm
+  de uma a três cores ligeiramente diferentes. Com muitas figuras na altura da barra, algumas linhas do retrato somem por
+  instantes (o SNES só mostra 34 blocos de sprite por linha).
 - **Sprites com zoom** aparecem no tamanho normal.
 - **Timbre:** as músicas têm as mesmas notas, mas são amostras, sem o vibrato fino do YM2151.
   Efeitos ocupam até 3 das 8 vozes e calam por instantes os canais menos importantes da música.
