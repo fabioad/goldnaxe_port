@@ -15,7 +15,10 @@ CALA    equ $ce	; comando de som proprio: para tudo
 MUSICA  equ $c5
 MOVE    equ $9f
 ESCOLHE equ $9e
-CREDITOS equ 5                          ; creditos no comeco de cada jogo (no maximo 9)
+CREDITOS equ 5                          ; creditos no comeco de cada jogo
+PREMIO  equ 5                           ; creditos que o codigo secreto da'
+MAXIMO  equ 99                          ; o mostrador tem dois algarismos
+MOEDA   equ $9c                         ; som do premio: o da ficha do fliperama
 ESPERA  equ 1800	; quadros sem mexer ate voltar para a apresentacao
 LINHA1  equ $110c42
 LINHA2  equ $110d42
@@ -27,18 +30,19 @@ item    equ $e043
 som     equ $e044
 segura  equ $e045	; quadros com esquerda ou direita apertada
 parado  equ $e046
+codigos equ $ec38                       ; livre no original: botoes anteriores e posicao no codigo, para cada controle
 
 * Remendos no original (menu.py poe um jmp em cada endereco):
 * $0319A, Start na apresentacao: sem credito ele e' ignorado, como no fliperama (acontece no fim de jogo, ate o ranking)
 r_start:
         tst.b   $ec00.w
-        bne.b   menu
+        bne.w   menu
         jmp     $316e.l
 * $00650, a cada tela da apresentacao: completa os creditos, que assim valem para o jogo seguinte
 r_atracao:
         lea.l   $ff00.w,a7
         move.w  #$2300,sr
-        bsr.b   completa
+        bsr.w   completa
         jmp     $658.l
 * $013CC e $014D2, CONTINUE sem nenhum credito: nao ha ficha para esperar, a contagem acaba na hora
 r_sem_1:
@@ -50,6 +54,74 @@ r_sem_2:
         lea.l   $2b9c.l,a0
         jmp     $14fc.l
 
+* $03110, a cada quadro, na interrupcao: na apresentacao, confere o codigo secreto
+r_quadro:
+        btst.b  #0,$ec26.w
+        bne.b   q_1
+        jmp     $3118.l
+q_1:    tst.b   $ec00.w                 ; zero so' no fim de jogo, antes da apresentacao recomecar
+        beq.b   q_2
+        bsr.b   codigo
+q_2:    jmp     $3148.l
+* $03F36, mostrador de creditos (d2 = quantos, a1 = destino): agora com dois algarismos
+r_numero:
+        moveq   #$30,d0
+        cmpi.b  #10,d2
+        bcs.b   u_2
+u_1:    subi.b  #10,d2
+        addq.b  #1,d0
+        cmpi.b  #10,d2
+        bcc.b   u_1
+        move.b  d0,(a1)
+        addq.l  #2,a1
+u_2:    addi.b  #$30,d2
+        move.b  d2,(a1)
+        rts
+
+* Codigo secreto: cima cima baixo baixo esquerda direita esquerda direita B A, num mesmo controle, quantas vezes quiser.
+codigo: lea.l   $ecd0.w,a0
+        lea.l   codigos.w,a1
+        moveq   #1,d7
+k_1:    move.b  (a0)+,d0
+        not.b   d0
+        move.b  (a1),d1
+        move.b  d0,(a1)+
+        not.b   d1
+        and.b   d0,d1                   ; apertados agora
+        beq.b   k_prox
+        moveq   #0,d2
+        move.b  (a1),d2
+        lea.l   sequencia(pc),a2
+        cmp.b   (a2,d2.w),d1
+        beq.b   k_certo
+        cmpi.b  #$20,d1                 ; errou: outro "cima" ainda pode ser o comeco
+        bne.b   k_zera
+        cmpi.b  #2,d2
+        beq.b   k_prox
+        moveq   #1,d2
+        bra.b   k_poe
+k_certo:
+        addq.b  #1,d2
+        cmpi.b  #10,d2
+        bcs.b   k_poe
+        move.b  $ec00.w,d0
+        addi.b  #PREMIO,d0
+        cmpi.b  #MAXIMO,d0
+        bcs.b   k_cred
+        moveq   #MAXIMO,d0
+k_cred: move.b  d0,$ec00.w
+        movem.l d7/a0-a1,-(a7)
+        move.b  #MOEDA,d0
+        jsr     $32b6.l                 ; toca_som_na_interrupcao
+        movem.l (a7)+,d7/a0-a1
+k_zera: moveq   #0,d2
+k_poe:  move.b  d2,(a1)
+k_prox: addq.l  #1,a1
+        dbra    d7,k_1
+        rts
+sequencia:
+        dc.b    $20,$20,$10,$10,$80,$40,$80,$40,$01,$04
+
 completa:
         cmpi.b  #CREDITOS,$ec00.w       ; se ja' houver mais, ficam
         bcc.b   c_fim
@@ -58,7 +130,7 @@ c_fim:  rts
 
 menu:   lea.l   $ff00.w,a7
         move.w  #$2300,sr
-        bsr.b   completa
+        bsr.w   completa
         move.b  #$80,$ec26.w	; nem apresentacao nem partida
         move.b  #1,$ec95.w
         bclr.b  #5,$ec18.w	; video desligado

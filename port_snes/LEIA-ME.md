@@ -27,6 +27,9 @@ o Start dele, na escolha de personagem ou no meio da partida. Select não faz na
 
 Cada jogo começa com 5 créditos. Começar, entrar como segundo jogador e continuar gastam um cada.
 
+**Código de créditos:** na apresentação, antes do Start, aperte cima, cima, baixo, baixo, esquerda, direita, esquerda,
+direita, B, A em qualquer um dos controles. Toca o som da ficha e entram mais 5 créditos. Pode ser repetido, até 99.
+
 ## Como a conversão funciona
 
 | Fliperama | SNES | Onde está |
@@ -77,7 +80,8 @@ Não foi testado em um SNES real.
   `python3 ferramentas/sega.py video.mp4 jingle.wav` (pede `ffmpeg` e `gcc`).
 - **Menu e créditos:** não há ficha. `1 OR 2 PLAYER START` fica no lugar de `INSERT COIN`, e o Start abre o menu. Sem créditos,
   o jogo acaba sem a contagem do `CONTINUE`. O menu é código novo em 68000 (`fonte/menu.s`), encaixado no original por
-  `ferramentas/menu.py` e traduzido junto com ele. O número de créditos é `CREDITOS`, em `fonte/menu.s` (no máximo 9). Parado
+  `ferramentas/menu.py` e traduzido junto com ele. O número de créditos é `CREDITOS`, em
+  `fonte/menu.s`; `PREMIO` é quanto o código dá. O mostrador ganhou um segundo algarismo (no fliperama o máximo é 9). Parado
   por 30 segundos, o menu volta à apresentação.
 - **Música na apresentação:** no fliperama ela só tem efeitos. Aqui, a música da escolha de personagem começa quando a tela
   da SEGA termina, segue por títulos, demonstrações e biografias, e para quando a tela da SEGA volta ou começa uma partida.

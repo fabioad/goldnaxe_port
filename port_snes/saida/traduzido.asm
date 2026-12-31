@@ -886,8 +886,8 @@ L_0064C:
         rep  #$20
 L_00650:
 
-; 00650  jmp.w $3b80c
-        bra  L_3B80C
+; 00650  jmp.w $3b80e
+        bra  L_3B80E
         ; fim 
 L_00658:
 
@@ -4929,8 +4929,8 @@ L_013AE:
         rep  #$20
         bne  L_013D2
 
-; 013CC  jmp.w $3b81c
-        bra  L_3B81C
+; 013CC  jmp.w $3b820
+        bra  L_3B820
         ; fim 
 L_013D2:
 
@@ -5281,8 +5281,8 @@ L_014B4:
         rep  #$20
         bne  L_014D8
 
-; 014D2  jmp.w $3b82c
-        bra  L_3B82C
+; 014D2  jmp.w $3b830
+        bra  L_3B830
         ; fim 
 L_014D8:
 
@@ -13775,14 +13775,10 @@ L_0310C:
         adc  #$0000
         sta  $FF80
 
-; 03110  btst.b #$0,$ffec26
-        sep  #$20
-        lda  $EC27
-        and  #$01
-
-; 03116  bne.b $3148
-        rep  #$20
-        bne  L_03148
+; 03110  jmp.w $3b840
+        bra  L_3B840
+        ; fim 
+L_03118:
 
 ; 03118  move.b $ffe014,d0
         sep  #$20
@@ -14720,10 +14716,10 @@ L_0332C:
         ; fim 
 L_03338:
 
-; 03338  cmpi.b #$a,$ffec00
+; 03338  cmpi.b #$64,$ffec00
         sep  #$20
         lda  $EC01
-        cmp  #$0A
+        cmp  #$64
 
 ; 0333E  bcs.b $3344
         rep  #$20
@@ -19934,9 +19930,9 @@ L_03EE2:
         stz  $00
         stz  $02
 
-; 03EF0  moveq.l #$8,d1
+; 03EF0  moveq.l #$9,d1
         stz  $06
-        lda  #$0008
+        lda  #$0009
         sta  $04
 L_03EF2:
 
@@ -20057,28 +20053,8 @@ L_03F30:
         jsl  L_03EB0
 L_03F36:
 
-; 03F36  add.b #$30,d2
-        sep  #$20
-        lda  $08
-        clc
-        adc  #$30
-        sta  $08
-
-; 03F3A  move.b d2,(a1)
-        rep  #$20
-        lda  $24
-        eor  #$0001
-        sta  $44
-        ldx  $26
-        lda  $70,x
-        sta  $46
-        sep  #$20
-        lda  $08
-        sta  [$44]
-
-; 03F3C  rts.w 
-        rep  #$20
-        rtl
+; 03F36  jmp.w $3b85c
+        bra  L_3B85C
         ; fim 
 L_03F3E:
 
@@ -195164,961 +195140,185 @@ L_3B800:
         sep  #$20
         lda  $EC01
 
-; 3B804  bne.b $3b84c
+; 3B804  bne.w $3b906
         rep  #$20
-        bne  L_3B84C
+        bne  L_3B906
 
-; 3B806  jmp.w $316e
+; 3B808  jmp.w $316e
         bra  L_0316E
         ; fim 
-L_3B80C:
+L_3B80E:
 
-; 3B80C  lea.l $ffff00,a7
+; 3B80E  lea.l $ffff00,a7
         ldx  #$07FF
         txs
 
-; 3B810  move.w #$2300,sr
+; 3B812  move.w #$2300,sr
 
-; 3B814  bsr.b $3b83c
-        jsl  L_3B83C
-L_3B816:
+; 3B816  bsr.w $3b8f6
+        jsl  L_3B8F6
+L_3B81A:
 
-; 3B816  jmp.w $658
+; 3B81A  jmp.w $658
         bra  L_00658
         ; fim 
-L_3B81C:
+L_3B820:
 
-; 3B81C  clr.w $ffe02e
+; 3B820  clr.w $ffe02e
         stz  $E02E
 
-; 3B820  lea.l $2b9a,a0
+; 3B824  lea.l $2b9a,a0
         lda  #$2B9A
         sta  $20
         stz  $22
 
-; 3B826  jmp.w $1402
+; 3B82A  jmp.w $1402
         bra  L_01402
         ; fim 
-L_3B82C:
+L_3B830:
 
-; 3B82C  clr.w $ffe0ae
+; 3B830  clr.w $ffe0ae
         stz  $E0AE
 
-; 3B830  lea.l $2b9c,a0
+; 3B834  lea.l $2b9c,a0
         lda  #$2B9C
         sta  $20
         stz  $22
 
-; 3B836  jmp.w $14fc
+; 3B83A  jmp.w $14fc
         bra  L_014FC
         ; fim 
-L_3B83C:
+L_3B840:
 
-; 3B83C  cmpi.b #$5,$ffec00
+; 3B840  btst.b #$0,$ffec26
+        sep  #$20
+        lda  $EC27
+        and  #$01
+
+; 3B846  bne.b $3b84e
+        rep  #$20
+        bne  L_3B84E
+
+; 3B848  jmp.w $3118
+        bra  L_03118
+        ; fim 
+L_3B84E:
+
+; 3B84E  tst.b $ffec00
         sep  #$20
         lda  $EC01
-        cmp  #$05
 
-; 3B842  bcc.b $3b84a
+; 3B852  beq.b $3b856
         rep  #$20
-        bcs  L_3B84A
+        beq  L_3B856
 
-; 3B844  move.b #$5,$ffec00
-        sep  #$20
-        lda  #$05
-        sta  $EC01
-        rep  #$20
-L_3B84A:
-
-; 3B84A  rts.w 
-        rtl
-        ; fim 
-L_3B84C:
-
-; 3B84C  lea.l $ffff00,a7
-        ldx  #$07FF
-        txs
-
-; 3B850  move.w #$2300,sr
-
-; 3B854  bsr.b $3b83c
-        jsl  L_3B83C
+; 3B854  bsr.b $3b87c
+        jsl  L_3B87C
 L_3B856:
 
-; 3B856  move.b #$80,$ffec26
-        sep  #$20
-        lda  #$80
-        sta  $EC27
-
-; 3B85C  move.b #$1,$ffec95
-        lda  #$01
-        sta  $EC94
-
-; 3B862  bclr.b #$5,$ffec18
-        lda  $EC19
-        and  #$DF
-        sta  $EC19
-
-; 3B868  moveq.l #$0,d0
-        rep  #$20
-        stz  $00
-        stz  $02
-
-; 3B86A  jsr.w $3c90
-        jsl  L_03C90
-L_3B870:
-
-; 3B870  clr.b $ffec3c
-        sep  #$20
-        stz  $EC3D
-
-; 3B874  move.w #$ec40,$ffec3e
-        rep  #$20
-        lda  #$EC40
-        sta  $EC3E
-
-; 3B87A  jsr.w $3962
-        jsl  L_03962
-L_3B880:
-
-; 3B880  jsr.w $399e
-        jsl  L_0399E
-L_3B886:
-
-; 3B886  jsr.w $39b2
-        jsl  L_039B2
-L_3B88C:
-
-; 3B88C  jsr.w $3c64
-        jsl  L_03C64
-L_3B892:
-
-; 3B892  jsr.w $3f48
-        jsl  L_03F48
-L_3B898:
-
-; 3B898  jsr.w $1c4c
-        jsl  L_01C4C
-L_3B89E:
-
-; 3B89E  jsr.w $39e4
-        jsl  L_039E4
-L_3B8A4:
-
-; 3B8A4  jsr.w $3a0a
-        jsl  L_03A0A
-L_3B8AA:
-
-; 3B8AA  jsr.w $53d8
-        jsl  L_053D8
-L_3B8B0:
-
-; 3B8B0  move.w #$1,$ffc42a
-        lda  #$0001
-        sta  $C42A
-
-; 3B8B6  moveq.l #$17,d6
-        stz  $1A
-        lda  #$0017
-        sta  $18
-L_3B8B8:
-
-; 3B8B8  move.w d6,-(a7)
-        lda  $18
-        pha
-
-; 3B8BA  jsr.w $5580
-        jsl  L_05580
-L_3B8C0:
-
-; 3B8C0  move.w (a7)+,d6
-        pla
-        sta  $18
-
-; 3B8C2  dbra.w d6,$3b8b8
-        dec
-        sta  $18
-        bpl  L_3B8B8
-
-; 3B8C6  move.w #$24,$ffc42a
-        lda  #$0024
-        sta  $C42A
-
-; 3B8CC  move.w #$200,$ffece8
-        lda  #$0200
-        sta  $ECE8
-
-; 3B8D2  lea.l $ffc000,a0
-        lda  #$C000
-        sta  $20
-
-; 3B8D6  moveq.l #$0,d0
-        stz  $00
-
-; 3B8D8  moveq.l #$8,d1
-        lda  #$0008
-        sta  $04
-L_3B8DA:
-
-; 3B8DA  move.w d0,(a0)
-        ldx  $20
-        lda  $00
-        sta  $0000,x
-
-; 3B8DC  lea.l 128(a0),a0
-        lda  $20
-        clc
-        adc  #$0080
-        sta  $20
-
-; 3B8E0  dbra.w d1,$3b8da
-        lda  $04
-        dec
-        sta  $04
-        bpl  L_3B8DA
-
-; 3B8E4  lea.l $3bb68,a0
-        lda  #$BB68
-        sta  $20
-        lda  #$0003
-        sta  $22
-
-; 3B8E8  lea.l $140010,a1
-        lda  #$0010
-        sta  $24
-        lda  #$0014
-        sta  $26
-
-; 3B8EE  moveq.l #$7,d1
-        stz  $06
-        lda  #$0007
-        sta  $04
-L_3B8F0:
-
-; 3B8F0  move.w (a0)+,(a1)+
-        lda  $20
-        sta  $40
-        ldx  $22
-        lda  $70,x
-        sta  $42
-        lda  $20
-        clc
-        adc  #$0002
-        sta  $20
-        bcc  .673
-        inc  $22
-.673:
-        ldx  $24
-        inc  $24
-        inc  $24
-        lda  [$40]
-        sta  $430000,x
-
-; 3B8F2  dbra.w d1,$3b8f0
-        lda  $04
-        dec
-        sta  $04
-        bpl  L_3B8F0
-
-; 3B8F6  moveq.l #$ff,d0
-        lda  #$FFFF
-        sta  $00
-
-; 3B8F8  move.b d0,$ffe040
-        sep  #$20
-        sta  $E041
-
-; 3B8FC  move.b d0,$ffe041
-        sta  $E040
-
-; 3B900  moveq.l #$0,d0
-        rep  #$20
-        stz  $00
-        stz  $02
-
-; 3B902  move.b d0,$ffe042
-        sep  #$20
-        lda  $00
-        sta  $E043
-
-; 3B906  move.b d0,$ffe043
-        sta  $E042
-
-; 3B90A  move.b d0,$ffe044
-        sta  $E045
-
-; 3B90E  move.b d0,$ffe045
-        sta  $E044
-
-; 3B912  move.w d0,$ffe046
-        rep  #$20
-        lda  $00
-        sta  $E046
-
-; 3B916  bsr.w $3bac0
-        jsl  L_3BAC0
-L_3B91A:
-
-; 3B91A  bset.b #$5,$ffec18
-        jsl  rt_tl_menu
-        sep  #$20
-        lda  $EC19
-        ora  #$20
-        sta  $EC19
-
-; 3B920  moveq.l #$0,d0
-        rep  #$20
-        stz  $00
-        stz  $02
-
-; 3B922  jsr.w $3c90
-        jsl  L_03C90
-L_3B928:
-
-; 3B928  move.b #$8,$ffc50e
-        sep  #$20
-        lda  #$08
-        sta  $C50F
-
-; 3B92E  jsr.w $3cc8
-        rep  #$20
-        jsl  L_03CC8
-L_3B934:
-
-; 3B934  moveq.l #$0,d0
-        stz  $00
-        stz  $02
-
-; 3B936  jsr.w $3c90
-        jsl  L_03C90
-L_3B93C:
-
-; 3B93C  bsr.w $3ba76
-        jsl  L_3BA76
-L_3B940:
-
-; 3B940  move.b d2,d5
-        sep  #$20
-        lda  $08
-        sta  $14
-
-; 3B942  or.b d3,d5
-        ora  $0C
-        sta  $14
-
-; 3B944  tst.b d4
-        lda  $10
-
-; 3B946  beq.b $3b94c
-        rep  #$20
-        beq  L_3B94C
-
-; 3B948  clr.w $ffe046
-        stz  $E046
-L_3B94C:
-
-; 3B94C  move.b d5,d0
-        sep  #$20
-        lda  $14
-        sta  $00
-
-; 3B94E  andi.b #$30,d0
-        and  #$30
-        sta  $00
-
-; 3B952  beq.b $3b968
-        rep  #$20
-        beq  L_3B968
-
-; 3B954  bchg.b #$0,$ffe043
-        sep  #$20
-        lda  $E042
-        eor  #$01
-        sta  $E042
-
-; 3B95A  move.b #$9f,d0
-        lda  #$9F
-        sta  $00
-
-; 3B95E  jsr.w $3616
-        rep  #$20
-        jsl  L_03616
-L_3B964:
-
-; 3B964  bra.w $3ba70
-        bra  L_3BA70
+; 3B856  jmp.w $3148
+        bra  L_03148
         ; fim 
-L_3B968:
+L_3B85C:
 
-; 3B968  tst.b $ffe042
-        sep  #$20
-        lda  $E043
-
-; 3B96C  bne.w $3b9cc
-        rep  #$20
-        bne  L_3B9CC
-
-; 3B970  move.b d5,d0
-        sep  #$20
-        lda  $14
+; 3B85C  moveq.l #$30,d0
+        stz  $02
+        lda  #$0030
         sta  $00
 
-; 3B972  andi.b #$f,d0
-        and  #$0F
-        sta  $00
-
-; 3B976  beq.w $3b9b8
-        rep  #$20
-        beq  L_3B9B8
-
-; 3B97A  tst.b $ffe043
+; 3B85E  cmpi.b #$a,d2
         sep  #$20
-        lda  $E042
-
-; 3B97E  bne.b $3b9a0
-        rep  #$20
-        bne  L_3B9A0
-
-; 3B980  move.b #$9e,d0
-        sep  #$20
-        lda  #$9E
-        sta  $00
-
-; 3B984  jsr.w $3616
-        rep  #$20
-        jsl  L_03616
-L_3B98A:
-
-; 3B98A  subq.b #$1,$ffec00
-        sep  #$20
-        dec  $EC01
-
-; 3B98E  andi.b #$f,d2
         lda  $08
-        and  #$0F
+        cmp  #$0A
+
+; 3B862  bcs.b $3b874
+        rep  #$20
+        bcc  L_3B874
+L_3B864:
+
+; 3B864  subi.b #$a,d2
+        sep  #$20
+        lda  $08
+        sec
+        sbc  #$0A
         sta  $08
 
-; 3B992  beq.b $3b99a
-        rep  #$20
-        beq  L_3B99A
-
-; 3B994  jmp.w $31fe
-        bra  L_031FE
-        ; fim 
-L_3B99A:
-
-; 3B99A  jmp.w $31d4
-        bra  L_031D4
-        ; fim 
-L_3B9A0:
-
-; 3B9A0  move.b #$1,$ffe042
-        sep  #$20
-        lda  #$01
-        sta  $E043
-
-; 3B9A6  clr.b $ffe043
-        stz  $E042
-
-; 3B9AA  move.b #$ce,d0
-        lda  #$CE
-        sta  $00
-
-; 3B9AE  jsr.w $3616
-        rep  #$20
-        jsl  L_03616
-L_3B9B4:
-
-; 3B9B4  bra.w $3ba70
-        bra  L_3BA70
-        ; fim 
-L_3B9B8:
-
-; 3B9B8  addq.w #$1,$ffe046
-        inc  $E046
-
-; 3B9BC  cmpi.w #$708,$ffe046
-        lda  $E046
-        cmp  #$0708
-
-; 3B9C2  bcs.w $3ba70
-        bcc  L_3BA70
-
-; 3B9C6  jmp.w $64c
-        bra  L_0064C
-        ; fim 
-L_3B9CC:
-
-; 3B9CC  move.b d5,d0
-        sep  #$20
-        lda  $14
-        sta  $00
-
-; 3B9CE  andi.b #$f,d0
-        and  #$0F
-        sta  $00
-
-; 3B9D2  beq.w $3ba1e
-        rep  #$20
-        beq  L_3BA1E
-
-; 3B9D6  tst.b $ffe043
-        sep  #$20
-        lda  $E042
-
-; 3B9DA  bne.w $3ba02
-        rep  #$20
-        bne  L_3BA02
-
-; 3B9DE  move.b #$ce,d0
-        sep  #$20
-        lda  #$CE
-        sta  $00
-
-; 3B9E2  jsr.w $3616
-        rep  #$20
-        jsl  L_03616
-L_3B9E8:
-
-; 3B9E8  moveq.l #$0,d1
-        stz  $04
-        stz  $06
-
-; 3B9EA  move.b $ffe044,d1
-        sep  #$20
-        lda  $E045
-        sta  $04
-
-; 3B9EE  lea.l $6a0a,a0
-        rep  #$20
-        lda  #$6A0A
-        sta  $20
-        stz  $22
-
-; 3B9F4  move.b 0(a0,d1.w),d0
-        clc
-        adc  $04
-        eor  #$0001
-        tax
-        sep  #$20
-        lda  $C80000,x
-        sta  $00
-
-; 3B9F8  jsr.w $3616
-        rep  #$20
-        jsl  L_03616
-L_3B9FE:
-
-; 3B9FE  bra.w $3ba70
-        bra  L_3BA70
-        ; fim 
-L_3BA02:
-
-; 3BA02  clr.b $ffe042
-        sep  #$20
-        stz  $E043
-
-; 3BA06  move.b #$1,$ffe043
-        lda  #$01
-        sta  $E042
-
-; 3BA0C  clr.w $ffe046
-        rep  #$20
-        stz  $E046
-
-; 3BA10  move.b #$c5,d0
-        sep  #$20
-        lda  #$C5
-        sta  $00
-
-; 3BA14  jsr.w $3616
-        rep  #$20
-        jsl  L_03616
-L_3BA1A:
-
-; 3BA1A  bra.w $3ba70
-        bra  L_3BA70
-        ; fim 
-L_3BA1E:
-
-; 3BA1E  tst.b $ffe043
-        sep  #$20
-        lda  $E042
-
-; 3BA22  bne.w $3ba70
-        rep  #$20
-        bne  L_3BA70
-
-; 3BA26  andi.b #$c0,d4
-        sep  #$20
-        lda  $10
-        and  #$C0
-        sta  $10
-
-; 3BA2A  beq.b $3ba6c
-        rep  #$20
-        beq  L_3BA6C
-
-; 3BA2C  addq.b #$1,$ffe045
-        sep  #$20
-        inc  $E044
-
-; 3BA30  cmpi.b #$1,$ffe045
-        lda  $E044
-        cmp  #$01
-
-; 3BA36  beq.b $3ba48
-        rep  #$20
-        beq  L_3BA48
-
-; 3BA38  cmpi.b #$1e,$ffe045
-        sep  #$20
-        lda  $E044
-        cmp  #$1E
-
-; 3BA3E  bcs.w $3ba70
-        rep  #$20
-        bcc  L_3BA70
-
-; 3BA42  move.b #$19,$ffe045
-        sep  #$20
-        lda  #$19
-        sta  $E044
-        rep  #$20
-L_3BA48:
-
-; 3BA48  move.b $ffe044,d0
-        sep  #$20
-        lda  $E045
-        sta  $00
-
-; 3BA4C  btst.b #$6,d4
-        rep  #$20
-        lda  $10
-        and  #$0040
-
-; 3BA50  bne.b $3ba5a
-        bne  L_3BA5A
-
-; 3BA52  subq.b #$1,d0
-        sep  #$20
-        lda  $00
-        sec
-        sbc  #$01
-        sta  $00
-
-; 3BA54  bcc.b $3ba64
-        rep  #$20
-        bcs  L_3BA64
-
-; 3BA56  moveq.l #$48,d0
-        stz  $02
-        lda  #$0048
-        sta  $00
-
-; 3BA58  bra.b $3ba64
-        bra  L_3BA64
-        ; fim 
-L_3BA5A:
-
-; 3BA5A  addq.b #$1,d0
-        sep  #$20
+; 3B868  addq.b #$1,d0
         inc  $00
 
-; 3BA5C  cmpi.b #$49,d0
-        lda  $00
-        cmp  #$49
+; 3B86A  cmpi.b #$a,d2
+        cmp  #$0A
 
-; 3BA60  bcs.b $3ba64
+; 3B86E  bcc.b $3b864
         rep  #$20
-        bcc  L_3BA64
+        bcs  L_3B864
 
-; 3BA62  moveq.l #$0,d0
-        stz  $00
-        stz  $02
-L_3BA64:
-
-; 3BA64  move.b d0,$ffe044
+; 3B870  move.b d0,(a1)
+        lda  $24
+        eor  #$0001
+        sta  $44
+        ldx  $26
+        lda  $70,x
+        sta  $46
         sep  #$20
         lda  $00
-        sta  $E045
+        sta  [$44]
 
-; 3BA68  bra.w $3ba70
+; 3B872  addq.l #$2,a1
         rep  #$20
-        bra  L_3BA70
-        ; fim 
-L_3BA6C:
+        lda  $24
+        clc
+        adc  #$0002
+        sta  $24
+        bcc  .673
+        inc  $26
+.673:
+L_3B874:
 
-; 3BA6C  clr.b $ffe045
+; 3B874  addi.b #$30,d2
         sep  #$20
-        stz  $E044
-        rep  #$20
-L_3BA70:
-
-; 3BA70  bsr.b $3bac0
-        jsl  L_3BAC0
-L_3BA72:
-
-; 3BA72  bra.w $3b928
-        bra  L_3B928
-        ; fim 
-L_3BA76:
-
-; 3BA76  move.b $ffecd0,d0
-        sep  #$20
-        lda  $ECD1
-        sta  $00
-
-; 3BA7A  move.b $ffecd1,d1
-        lda  $ECD0
-        sta  $04
-
-; 3BA7E  not.b d0
-        lda  $00
-        eor  #$FF
-        sta  $00
-
-; 3BA80  not.b d1
-        lda  $04
-        eor  #$FF
-        sta  $04
-
-; 3BA82  andi.b #$f7,d0
-        lda  $00
-        and  #$F7
-        sta  $00
-
-; 3BA86  andi.b #$f7,d1
-        lda  $04
-        and  #$F7
-        sta  $04
-
-; 3BA8A  btst.b #$4,$ffec96
-        lda  $EC97
-        and  #$10
-
-; 3BA90  bne.b $3ba96
-        rep  #$20
-        bne  L_3BA96
-
-; 3BA92  ori.b #$8,d0
-        sep  #$20
-        lda  $00
-        ora  #$08
-        sta  $00
-        rep  #$20
-L_3BA96:
-
-; 3BA96  btst.b #$5,$ffec96
-        sep  #$20
-        lda  $EC97
-        and  #$20
-
-; 3BA9C  bne.b $3baa2
-        rep  #$20
-        bne  L_3BAA2
-
-; 3BA9E  ori.b #$8,d1
-        sep  #$20
-        lda  $04
-        ora  #$08
-        sta  $04
-        rep  #$20
-L_3BAA2:
-
-; 3BAA2  move.b $ffe040,d2
-        sep  #$20
-        lda  $E041
-        sta  $08
-
-; 3BAA6  move.b $ffe041,d3
-        lda  $E040
-        sta  $0C
-
-; 3BAAA  not.b d2
         lda  $08
-        eor  #$FF
+        clc
+        adc  #$30
         sta  $08
 
-; 3BAAC  not.b d3
-        lda  $0C
-        eor  #$FF
-        sta  $0C
-
-; 3BAAE  and.b d0,d2
+; 3B878  move.b d2,(a1)
+        rep  #$20
+        lda  $24
+        eor  #$0001
+        sta  $44
+        ldx  $26
+        lda  $70,x
+        sta  $46
+        sep  #$20
         lda  $08
-        and  $00
-        sta  $08
+        sta  [$44]
 
-; 3BAB0  and.b d1,d3
-        lda  $0C
-        and  $04
-        sta  $0C
-
-; 3BAB2  move.b d0,$ffe040
-        lda  $00
-        sta  $E041
-
-; 3BAB6  move.b d1,$ffe041
-        lda  $04
-        sta  $E040
-
-; 3BABA  move.b d0,d4
-        lda  $00
-        sta  $10
-
-; 3BABC  or.b d1,d4
-        ora  $04
-        sta  $10
-
-; 3BABE  rts.w 
+; 3B87A  rts.w 
         rep  #$20
         rtl
         ; fim 
-L_3BAC0:
+L_3B87C:
 
-; 3BAC0  lea.l $3bb78,a0
-        lda  #$BB78
+; 3B87C  lea.l $ffecd0,a0
+        lda  #$ECD0
         sta  $20
-        lda  #$0003
+        lda  #$FFFF
         sta  $22
 
-; 3BAC4  moveq.l #$c,d7
-        stz  $1E
-        lda  #$000C
-        sta  $1C
-
-; 3BAC6  tst.b $ffe042
-        sep  #$20
-        lda  $E043
-
-; 3BACA  beq.b $3bad2
-        rep  #$20
-        beq  L_3BAD2
-
-; 3BACC  lea.l $3bba4,a0
-        lda  #$BBA4
-        sta  $20
-        lda  #$0003
-        sta  $22
-
-; 3BAD0  moveq.l #$0,d7
-        stz  $1C
-        stz  $1E
-L_3BAD2:
-
-; 3BAD2  lea.l $110c42,a1
-        lda  #$0C42
+; 3B880  lea.l $ffec38,a1
+        lda  #$EC38
         sta  $24
-        lda  #$0011
+        lda  #$FFFF
         sta  $26
 
-; 3BAD8  moveq.l #$0,d6
-        stz  $18
-        stz  $1A
-
-; 3BADA  bsr.b $3bb3e
-        jsl  L_3BB3E
-L_3BADC:
-
-; 3BADC  lea.l $110d42,a1
-        lda  #$0D42
-        sta  $24
-        lda  #$0011
-        sta  $26
-
-; 3BAE2  moveq.l #$1,d6
-        stz  $1A
+; 3B884  moveq.l #$1,d7
+        stz  $1E
         lda  #$0001
-        sta  $18
+        sta  $1C
+L_3B886:
 
-; 3BAE4  bsr.b $3bb3e
-        jsl  L_3BB3E
-L_3BAE6:
-
-; 3BAE6  tst.b $ffe042
-        sep  #$20
-        lda  $E043
-
-; 3BAEA  beq.b $3bb3c
-        rep  #$20
-        beq  L_3BB3C
-
-; 3BAEC  moveq.l #$0,d0
-        stz  $00
-        stz  $02
-
-; 3BAEE  move.b $ffe044,d0
-        sep  #$20
-        lda  $E045
-        sta  $00
-
-; 3BAF2  lea.l $3bbd0,a0
-        rep  #$20
-        lda  #$BBD0
-        sta  $20
-        lda  #$0003
-        sta  $22
-
-; 3BAF6  cmpi.b #$d,d0
-        sep  #$20
-        lda  $00
-        cmp  #$0D
-
-; 3BAFA  bcs.b $3bb0e
-        rep  #$20
-        bcc  L_3BB0E
-
-; 3BAFC  subi.b #$d,d0
-        sep  #$20
-        lda  $00
-        sec
-        sbc  #$0D
-        sta  $00
-
-; 3BB00  addq.l #$6,a0
-        rep  #$20
-        lda  $20
-        clc
-        adc  #$0006
-        sta  $20
-
-; 3BB02  cmpi.b #$28,d0
-        sep  #$20
-        lda  $00
-        cmp  #$28
-
-; 3BB06  bcs.b $3bb0e
-        rep  #$20
-        bcc  L_3BB0E
-
-; 3BB08  subi.b #$28,d0
-        sep  #$20
-        lda  $00
-        sec
-        sbc  #$28
-        sta  $00
-
-; 3BB0C  addq.l #$6,a0
-        rep  #$20
-        lda  $20
-        clc
-        adc  #$0006
-        sta  $20
-L_3BB0E:
-
-; 3BB0E  lea.l $110c5f,a1
-        lda  #$0C5F
-        sta  $24
-        lda  #$0011
-        sta  $26
-
-; 3BB14  moveq.l #$4,d1
-        lda  #$0004
-        sta  $04
-L_3BB16:
-
-; 3BB16  move.b (a0)+,(a1)
+; 3B886  move.b (a0)+,d0
         lda  $20
         eor  #$0001
         sta  $40
@@ -196132,121 +195332,1145 @@ L_3BB16:
         bcc  .674
         inc  $22
 .674:
-        lda  $24
-        clc
-        adc  #$FFFF
-        tax
         sep  #$20
         lda  [$40]
-        sta  $420000,x
+        sta  $00
 
-; 3BB18  addq.l #$2,a1
+; 3B888  not.b d0
+        eor  #$FF
+        sta  $00
+
+; 3B88A  move.b (a1),d1
         rep  #$20
-        inc  $24
-        inc  $24
+        lda  $24
+        eor  #$0001
+        sta  $40
+        ldx  $26
+        lda  $70,x
+        sta  $42
+        sep  #$20
+        lda  [$40]
+        sta  $04
 
-; 3BB1A  dbra.w d1,$3bb16
+; 3B88C  move.b d0,(a1)+
+        rep  #$20
+        lda  $24
+        eor  #$0001
+        sta  $44
+        ldx  $26
+        lda  $70,x
+        sta  $46
+        lda  $24
+        clc
+        adc  #$0001
+        sta  $24
+        bcc  .675
+        inc  $26
+.675:
+        sep  #$20
+        lda  $00
+        sta  [$44]
+
+; 3B88E  not.b d1
+        lda  $04
+        eor  #$FF
+        sta  $04
+
+; 3B890  and.b d0,d1
+        and  $00
+        sta  $04
+
+; 3B892  beq.b $3b8e4
+        rep  #$20
+        beq  L_3B8E4
+
+; 3B894  moveq.l #$0,d2
+        stz  $08
+        stz  $0A
+
+; 3B896  move.b (a1),d2
+        lda  $24
+        eor  #$0001
+        sta  $40
+        ldx  $26
+        lda  $70,x
+        sta  $42
+        sep  #$20
+        lda  [$40]
+        sta  $08
+
+; 3B898  lea.l $3b8ec,a2
+        rep  #$20
+        lda  #$B8EC
+        sta  $28
+        lda  #$0003
+        sta  $2A
+
+; 3B89C  cmp.b 0(a2,d2.w),d1
+        lda  $28
+        clc
+        adc  $08
+        eor  #$0001
+        tax
+        sep  #$20
+        lda  $04
+        cmp  $CB0000,x
+
+; 3B8A0  beq.b $3b8b2
+        rep  #$20
+        beq  L_3B8B2
+
+; 3B8A2  cmpi.b #$20,d1
+        sep  #$20
+        lda  $04
+        cmp  #$20
+
+; 3B8A6  bne.b $3b8e0
+        rep  #$20
+        bne  L_3B8E0
+
+; 3B8A8  cmpi.b #$2,d2
+        sep  #$20
+        lda  $08
+        cmp  #$02
+
+; 3B8AC  beq.b $3b8e4
+        rep  #$20
+        beq  L_3B8E4
+
+; 3B8AE  moveq.l #$1,d2
+        stz  $0A
+        lda  #$0001
+        sta  $08
+
+; 3B8B0  bra.b $3b8e2
+        bra  L_3B8E2
+        ; fim 
+L_3B8B2:
+
+; 3B8B2  addq.b #$1,d2
+        sep  #$20
+        inc  $08
+
+; 3B8B4  cmpi.b #$a,d2
+        lda  $08
+        cmp  #$0A
+
+; 3B8B8  bcs.b $3b8e2
+        rep  #$20
+        bcc  L_3B8E2
+
+; 3B8BA  move.b $ffec00,d0
+        sep  #$20
+        lda  $EC01
+        sta  $00
+
+; 3B8BE  addi.b #$5,d0
+        clc
+        adc  #$05
+        sta  $00
+
+; 3B8C2  cmpi.b #$63,d0
+        cmp  #$63
+
+; 3B8C6  bcs.b $3b8ca
+        rep  #$20
+        bcc  L_3B8CA
+
+; 3B8C8  moveq.l #$63,d0
+        stz  $02
+        lda  #$0063
+        sta  $00
+L_3B8CA:
+
+; 3B8CA  move.b d0,$ffec00
+        sep  #$20
+        lda  $00
+        sta  $EC01
+
+; 3B8CE  movem.l d7/a0/a1,-(a7)
+        rep  #$20
+        lda  $26
+        pha
+        lda  $24
+        pha
+        lda  $22
+        pha
+        lda  $20
+        pha
+        lda  $1E
+        pha
+        lda  $1C
+        pha
+
+; 3B8D2  move.b #$9c,d0
+        sep  #$20
+        lda  #$9C
+        sta  $00
+
+; 3B8D6  jsr.w $32b6
+        rep  #$20
+        jsl  L_032B6
+L_3B8DC:
+
+; 3B8DC  movem.l (a7)+,d7/a0/a1
+        pla
+        sta  $1C
+        pla
+        sta  $1E
+        pla
+        sta  $20
+        pla
+        sta  $22
+        pla
+        sta  $24
+        pla
+        sta  $26
+L_3B8E0:
+
+; 3B8E0  moveq.l #$0,d2
+        stz  $08
+        stz  $0A
+L_3B8E2:
+
+; 3B8E2  move.b d2,(a1)
+        lda  $24
+        eor  #$0001
+        sta  $44
+        ldx  $26
+        lda  $70,x
+        sta  $46
+        sep  #$20
+        lda  $08
+        sta  [$44]
+        rep  #$20
+L_3B8E4:
+
+; 3B8E4  addq.l #$1,a1
+        lda  $24
+        clc
+        adc  #$0001
+        sta  $24
+        bcc  .676
+        inc  $26
+.676:
+
+; 3B8E6  dbra.w d7,$3b886
+        lda  $1C
+        dec
+        sta  $1C
+        bpl  L_3B886
+
+; 3B8EA  rts.w 
+        rtl
+        ; fim 
+L_3B8F6:
+
+; 3B8F6  cmpi.b #$5,$ffec00
+        sep  #$20
+        lda  $EC01
+        cmp  #$05
+
+; 3B8FC  bcc.b $3b904
+        rep  #$20
+        bcs  L_3B904
+
+; 3B8FE  move.b #$5,$ffec00
+        sep  #$20
+        lda  #$05
+        sta  $EC01
+        rep  #$20
+L_3B904:
+
+; 3B904  rts.w 
+        rtl
+        ; fim 
+L_3B906:
+
+; 3B906  lea.l $ffff00,a7
+        ldx  #$07FF
+        txs
+
+; 3B90A  move.w #$2300,sr
+
+; 3B90E  bsr.w $3b8f6
+        jsl  L_3B8F6
+L_3B912:
+
+; 3B912  move.b #$80,$ffec26
+        sep  #$20
+        lda  #$80
+        sta  $EC27
+
+; 3B918  move.b #$1,$ffec95
+        lda  #$01
+        sta  $EC94
+
+; 3B91E  bclr.b #$5,$ffec18
+        lda  $EC19
+        and  #$DF
+        sta  $EC19
+
+; 3B924  moveq.l #$0,d0
+        rep  #$20
+        stz  $00
+        stz  $02
+
+; 3B926  jsr.w $3c90
+        jsl  L_03C90
+L_3B92C:
+
+; 3B92C  clr.b $ffec3c
+        sep  #$20
+        stz  $EC3D
+
+; 3B930  move.w #$ec40,$ffec3e
+        rep  #$20
+        lda  #$EC40
+        sta  $EC3E
+
+; 3B936  jsr.w $3962
+        jsl  L_03962
+L_3B93C:
+
+; 3B93C  jsr.w $399e
+        jsl  L_0399E
+L_3B942:
+
+; 3B942  jsr.w $39b2
+        jsl  L_039B2
+L_3B948:
+
+; 3B948  jsr.w $3c64
+        jsl  L_03C64
+L_3B94E:
+
+; 3B94E  jsr.w $3f48
+        jsl  L_03F48
+L_3B954:
+
+; 3B954  jsr.w $1c4c
+        jsl  L_01C4C
+L_3B95A:
+
+; 3B95A  jsr.w $39e4
+        jsl  L_039E4
+L_3B960:
+
+; 3B960  jsr.w $3a0a
+        jsl  L_03A0A
+L_3B966:
+
+; 3B966  jsr.w $53d8
+        jsl  L_053D8
+L_3B96C:
+
+; 3B96C  move.w #$1,$ffc42a
+        lda  #$0001
+        sta  $C42A
+
+; 3B972  moveq.l #$17,d6
+        stz  $1A
+        lda  #$0017
+        sta  $18
+L_3B974:
+
+; 3B974  move.w d6,-(a7)
+        lda  $18
+        pha
+
+; 3B976  jsr.w $5580
+        jsl  L_05580
+L_3B97C:
+
+; 3B97C  move.w (a7)+,d6
+        pla
+        sta  $18
+
+; 3B97E  dbra.w d6,$3b974
+        dec
+        sta  $18
+        bpl  L_3B974
+
+; 3B982  move.w #$24,$ffc42a
+        lda  #$0024
+        sta  $C42A
+
+; 3B988  move.w #$200,$ffece8
+        lda  #$0200
+        sta  $ECE8
+
+; 3B98E  lea.l $ffc000,a0
+        lda  #$C000
+        sta  $20
+
+; 3B992  moveq.l #$0,d0
+        stz  $00
+
+; 3B994  moveq.l #$8,d1
+        lda  #$0008
+        sta  $04
+L_3B996:
+
+; 3B996  move.w d0,(a0)
+        ldx  $20
+        lda  $00
+        sta  $0000,x
+
+; 3B998  lea.l 128(a0),a0
+        lda  $20
+        clc
+        adc  #$0080
+        sta  $20
+
+; 3B99C  dbra.w d1,$3b996
         lda  $04
         dec
         sta  $04
-        bpl  L_3BB16
+        bpl  L_3B996
 
-; 3BB1E  addq.l #$2,a1
-        inc  $24
-        inc  $24
+; 3B9A0  lea.l $3bc24,a0
+        lda  #$BC24
+        sta  $20
+        lda  #$0003
+        sta  $22
 
-; 3BB20  addq.b #$1,d0
-        sep  #$20
-        inc  $00
+; 3B9A4  lea.l $140010,a1
+        lda  #$0010
+        sta  $24
+        lda  #$0014
+        sta  $26
 
-; 3BB22  moveq.l #$30,d1
-        rep  #$20
+; 3B9AA  moveq.l #$7,d1
         stz  $06
-        lda  #$0030
+        lda  #$0007
         sta  $04
-L_3BB24:
+L_3B9AC:
 
-; 3BB24  cmpi.b #$a,d0
+; 3B9AC  move.w (a0)+,(a1)+
+        lda  $20
+        sta  $40
+        ldx  $22
+        lda  $70,x
+        sta  $42
+        lda  $20
+        clc
+        adc  #$0002
+        sta  $20
+        bcc  .677
+        inc  $22
+.677:
+        ldx  $24
+        inc  $24
+        inc  $24
+        lda  [$40]
+        sta  $430000,x
+
+; 3B9AE  dbra.w d1,$3b9ac
+        lda  $04
+        dec
+        sta  $04
+        bpl  L_3B9AC
+
+; 3B9B2  moveq.l #$ff,d0
+        lda  #$FFFF
+        sta  $00
+
+; 3B9B4  move.b d0,$ffe040
+        sep  #$20
+        sta  $E041
+
+; 3B9B8  move.b d0,$ffe041
+        sta  $E040
+
+; 3B9BC  moveq.l #$0,d0
+        rep  #$20
+        stz  $00
+        stz  $02
+
+; 3B9BE  move.b d0,$ffe042
         sep  #$20
         lda  $00
-        cmp  #$0A
+        sta  $E043
 
-; 3BB28  bcs.b $3bb32
+; 3B9C2  move.b d0,$ffe043
+        sta  $E042
+
+; 3B9C6  move.b d0,$ffe044
+        sta  $E045
+
+; 3B9CA  move.b d0,$ffe045
+        sta  $E044
+
+; 3B9CE  move.w d0,$ffe046
         rep  #$20
-        bcc  L_3BB32
+        lda  $00
+        sta  $E046
 
-; 3BB2A  subi.b #$a,d0
+; 3B9D2  bsr.w $3bb7c
+        jsl  L_3BB7C
+L_3B9D6:
+
+; 3B9D6  bset.b #$5,$ffec18
+        jsl  rt_tl_menu
+        sep  #$20
+        lda  $EC19
+        ora  #$20
+        sta  $EC19
+
+; 3B9DC  moveq.l #$0,d0
+        rep  #$20
+        stz  $00
+        stz  $02
+
+; 3B9DE  jsr.w $3c90
+        jsl  L_03C90
+L_3B9E4:
+
+; 3B9E4  move.b #$8,$ffc50e
+        sep  #$20
+        lda  #$08
+        sta  $C50F
+
+; 3B9EA  jsr.w $3cc8
+        rep  #$20
+        jsl  L_03CC8
+L_3B9F0:
+
+; 3B9F0  moveq.l #$0,d0
+        stz  $00
+        stz  $02
+
+; 3B9F2  jsr.w $3c90
+        jsl  L_03C90
+L_3B9F8:
+
+; 3B9F8  bsr.w $3bb32
+        jsl  L_3BB32
+L_3B9FC:
+
+; 3B9FC  move.b d2,d5
+        sep  #$20
+        lda  $08
+        sta  $14
+
+; 3B9FE  or.b d3,d5
+        ora  $0C
+        sta  $14
+
+; 3BA00  tst.b d4
+        lda  $10
+
+; 3BA02  beq.b $3ba08
+        rep  #$20
+        beq  L_3BA08
+
+; 3BA04  clr.w $ffe046
+        stz  $E046
+L_3BA08:
+
+; 3BA08  move.b d5,d0
+        sep  #$20
+        lda  $14
+        sta  $00
+
+; 3BA0A  andi.b #$30,d0
+        and  #$30
+        sta  $00
+
+; 3BA0E  beq.b $3ba24
+        rep  #$20
+        beq  L_3BA24
+
+; 3BA10  bchg.b #$0,$ffe043
+        sep  #$20
+        lda  $E042
+        eor  #$01
+        sta  $E042
+
+; 3BA16  move.b #$9f,d0
+        lda  #$9F
+        sta  $00
+
+; 3BA1A  jsr.w $3616
+        rep  #$20
+        jsl  L_03616
+L_3BA20:
+
+; 3BA20  bra.w $3bb2c
+        bra  L_3BB2C
+        ; fim 
+L_3BA24:
+
+; 3BA24  tst.b $ffe042
+        sep  #$20
+        lda  $E043
+
+; 3BA28  bne.w $3ba88
+        rep  #$20
+        bne  L_3BA88
+
+; 3BA2C  move.b d5,d0
+        sep  #$20
+        lda  $14
+        sta  $00
+
+; 3BA2E  andi.b #$f,d0
+        and  #$0F
+        sta  $00
+
+; 3BA32  beq.w $3ba74
+        rep  #$20
+        beq  L_3BA74
+
+; 3BA36  tst.b $ffe043
+        sep  #$20
+        lda  $E042
+
+; 3BA3A  bne.b $3ba5c
+        rep  #$20
+        bne  L_3BA5C
+
+; 3BA3C  move.b #$9e,d0
+        sep  #$20
+        lda  #$9E
+        sta  $00
+
+; 3BA40  jsr.w $3616
+        rep  #$20
+        jsl  L_03616
+L_3BA46:
+
+; 3BA46  subq.b #$1,$ffec00
+        sep  #$20
+        dec  $EC01
+
+; 3BA4A  andi.b #$f,d2
+        lda  $08
+        and  #$0F
+        sta  $08
+
+; 3BA4E  beq.b $3ba56
+        rep  #$20
+        beq  L_3BA56
+
+; 3BA50  jmp.w $31fe
+        bra  L_031FE
+        ; fim 
+L_3BA56:
+
+; 3BA56  jmp.w $31d4
+        bra  L_031D4
+        ; fim 
+L_3BA5C:
+
+; 3BA5C  move.b #$1,$ffe042
+        sep  #$20
+        lda  #$01
+        sta  $E043
+
+; 3BA62  clr.b $ffe043
+        stz  $E042
+
+; 3BA66  move.b #$ce,d0
+        lda  #$CE
+        sta  $00
+
+; 3BA6A  jsr.w $3616
+        rep  #$20
+        jsl  L_03616
+L_3BA70:
+
+; 3BA70  bra.w $3bb2c
+        bra  L_3BB2C
+        ; fim 
+L_3BA74:
+
+; 3BA74  addq.w #$1,$ffe046
+        inc  $E046
+
+; 3BA78  cmpi.w #$708,$ffe046
+        lda  $E046
+        cmp  #$0708
+
+; 3BA7E  bcs.w $3bb2c
+        bcc  L_3BB2C
+
+; 3BA82  jmp.w $64c
+        bra  L_0064C
+        ; fim 
+L_3BA88:
+
+; 3BA88  move.b d5,d0
+        sep  #$20
+        lda  $14
+        sta  $00
+
+; 3BA8A  andi.b #$f,d0
+        and  #$0F
+        sta  $00
+
+; 3BA8E  beq.w $3bada
+        rep  #$20
+        beq  L_3BADA
+
+; 3BA92  tst.b $ffe043
+        sep  #$20
+        lda  $E042
+
+; 3BA96  bne.w $3babe
+        rep  #$20
+        bne  L_3BABE
+
+; 3BA9A  move.b #$ce,d0
+        sep  #$20
+        lda  #$CE
+        sta  $00
+
+; 3BA9E  jsr.w $3616
+        rep  #$20
+        jsl  L_03616
+L_3BAA4:
+
+; 3BAA4  moveq.l #$0,d1
+        stz  $04
+        stz  $06
+
+; 3BAA6  move.b $ffe044,d1
+        sep  #$20
+        lda  $E045
+        sta  $04
+
+; 3BAAA  lea.l $6a0a,a0
+        rep  #$20
+        lda  #$6A0A
+        sta  $20
+        stz  $22
+
+; 3BAB0  move.b 0(a0,d1.w),d0
+        clc
+        adc  $04
+        eor  #$0001
+        tax
+        sep  #$20
+        lda  $C80000,x
+        sta  $00
+
+; 3BAB4  jsr.w $3616
+        rep  #$20
+        jsl  L_03616
+L_3BABA:
+
+; 3BABA  bra.w $3bb2c
+        bra  L_3BB2C
+        ; fim 
+L_3BABE:
+
+; 3BABE  clr.b $ffe042
+        sep  #$20
+        stz  $E043
+
+; 3BAC2  move.b #$1,$ffe043
+        lda  #$01
+        sta  $E042
+
+; 3BAC8  clr.w $ffe046
+        rep  #$20
+        stz  $E046
+
+; 3BACC  move.b #$c5,d0
+        sep  #$20
+        lda  #$C5
+        sta  $00
+
+; 3BAD0  jsr.w $3616
+        rep  #$20
+        jsl  L_03616
+L_3BAD6:
+
+; 3BAD6  bra.w $3bb2c
+        bra  L_3BB2C
+        ; fim 
+L_3BADA:
+
+; 3BADA  tst.b $ffe043
+        sep  #$20
+        lda  $E042
+
+; 3BADE  bne.w $3bb2c
+        rep  #$20
+        bne  L_3BB2C
+
+; 3BAE2  andi.b #$c0,d4
+        sep  #$20
+        lda  $10
+        and  #$C0
+        sta  $10
+
+; 3BAE6  beq.b $3bb28
+        rep  #$20
+        beq  L_3BB28
+
+; 3BAE8  addq.b #$1,$ffe045
+        sep  #$20
+        inc  $E044
+
+; 3BAEC  cmpi.b #$1,$ffe045
+        lda  $E044
+        cmp  #$01
+
+; 3BAF2  beq.b $3bb04
+        rep  #$20
+        beq  L_3BB04
+
+; 3BAF4  cmpi.b #$1e,$ffe045
+        sep  #$20
+        lda  $E044
+        cmp  #$1E
+
+; 3BAFA  bcs.w $3bb2c
+        rep  #$20
+        bcc  L_3BB2C
+
+; 3BAFE  move.b #$19,$ffe045
+        sep  #$20
+        lda  #$19
+        sta  $E044
+        rep  #$20
+L_3BB04:
+
+; 3BB04  move.b $ffe044,d0
+        sep  #$20
+        lda  $E045
+        sta  $00
+
+; 3BB08  btst.b #$6,d4
+        rep  #$20
+        lda  $10
+        and  #$0040
+
+; 3BB0C  bne.b $3bb16
+        bne  L_3BB16
+
+; 3BB0E  subq.b #$1,d0
         sep  #$20
         lda  $00
         sec
-        sbc  #$0A
+        sbc  #$01
         sta  $00
 
-; 3BB2E  addq.b #$1,d1
-        inc  $04
-
-; 3BB30  bra.b $3bb24
+; 3BB10  bcc.b $3bb20
         rep  #$20
-        bra  L_3BB24
+        bcs  L_3BB20
+
+; 3BB12  moveq.l #$48,d0
+        stz  $02
+        lda  #$0048
+        sta  $00
+
+; 3BB14  bra.b $3bb20
+        bra  L_3BB20
+        ; fim 
+L_3BB16:
+
+; 3BB16  addq.b #$1,d0
+        sep  #$20
+        inc  $00
+
+; 3BB18  cmpi.b #$49,d0
+        lda  $00
+        cmp  #$49
+
+; 3BB1C  bcs.b $3bb20
+        rep  #$20
+        bcc  L_3BB20
+
+; 3BB1E  moveq.l #$0,d0
+        stz  $00
+        stz  $02
+L_3BB20:
+
+; 3BB20  move.b d0,$ffe044
+        sep  #$20
+        lda  $00
+        sta  $E045
+
+; 3BB24  bra.w $3bb2c
+        rep  #$20
+        bra  L_3BB2C
+        ; fim 
+L_3BB28:
+
+; 3BB28  clr.b $ffe045
+        sep  #$20
+        stz  $E044
+        rep  #$20
+L_3BB2C:
+
+; 3BB2C  bsr.b $3bb7c
+        jsl  L_3BB7C
+L_3BB2E:
+
+; 3BB2E  bra.w $3b9e4
+        bra  L_3B9E4
         ; fim 
 L_3BB32:
 
-; 3BB32  move.b d1,(a1)
-        lda  $24
-        clc
-        adc  #$FFFF
-        tax
+; 3BB32  move.b $ffecd0,d0
+        sep  #$20
+        lda  $ECD1
+        sta  $00
+
+; 3BB36  move.b $ffecd1,d1
+        lda  $ECD0
+        sta  $04
+
+; 3BB3A  not.b d0
+        lda  $00
+        eor  #$FF
+        sta  $00
+
+; 3BB3C  not.b d1
+        lda  $04
+        eor  #$FF
+        sta  $04
+
+; 3BB3E  andi.b #$f7,d0
+        lda  $00
+        and  #$F7
+        sta  $00
+
+; 3BB42  andi.b #$f7,d1
+        lda  $04
+        and  #$F7
+        sta  $04
+
+; 3BB46  btst.b #$4,$ffec96
+        lda  $EC97
+        and  #$10
+
+; 3BB4C  bne.b $3bb52
+        rep  #$20
+        bne  L_3BB52
+
+; 3BB4E  ori.b #$8,d0
+        sep  #$20
+        lda  $00
+        ora  #$08
+        sta  $00
+        rep  #$20
+L_3BB52:
+
+; 3BB52  btst.b #$5,$ffec96
+        sep  #$20
+        lda  $EC97
+        and  #$20
+
+; 3BB58  bne.b $3bb5e
+        rep  #$20
+        bne  L_3BB5E
+
+; 3BB5A  ori.b #$8,d1
         sep  #$20
         lda  $04
-        sta  $420000,x
-
-; 3BB34  addi.b #$30,d0
-        lda  $00
-        clc
-        adc  #$30
-        sta  $00
-
-; 3BB38  move.b d0,2(a1)
-        sta  $420002,x
+        ora  #$08
+        sta  $04
         rep  #$20
-L_3BB3C:
+L_3BB5E:
 
-; 3BB3C  rts.w 
+; 3BB5E  move.b $ffe040,d2
+        sep  #$20
+        lda  $E041
+        sta  $08
+
+; 3BB62  move.b $ffe041,d3
+        lda  $E040
+        sta  $0C
+
+; 3BB66  not.b d2
+        lda  $08
+        eor  #$FF
+        sta  $08
+
+; 3BB68  not.b d3
+        lda  $0C
+        eor  #$FF
+        sta  $0C
+
+; 3BB6A  and.b d0,d2
+        lda  $08
+        and  $00
+        sta  $08
+
+; 3BB6C  and.b d1,d3
+        lda  $0C
+        and  $04
+        sta  $0C
+
+; 3BB6E  move.b d0,$ffe040
+        lda  $00
+        sta  $E041
+
+; 3BB72  move.b d1,$ffe041
+        lda  $04
+        sta  $E040
+
+; 3BB76  move.b d0,d4
+        lda  $00
+        sta  $10
+
+; 3BB78  or.b d1,d4
+        ora  $04
+        sta  $10
+
+; 3BB7A  rts.w 
+        rep  #$20
         rtl
         ; fim 
-L_3BB3E:
+L_3BB7C:
 
-; 3BB3E  move.w #$8000,d0
-        lda  #$8000
-        sta  $00
+; 3BB7C  lea.l $3bc34,a0
+        lda  #$BC34
+        sta  $20
+        lda  #$0003
+        sta  $22
 
-; 3BB42  cmp.b $ffe043,d6
+; 3BB80  moveq.l #$c,d7
+        stz  $1E
+        lda  #$000C
+        sta  $1C
+
+; 3BB82  tst.b $ffe042
         sep  #$20
-        lda  $18
-        cmp  $E042
+        lda  $E043
 
-; 3BB46  bne.b $3bb4c
+; 3BB86  beq.b $3bb8e
         rep  #$20
-        bne  L_3BB4C
+        beq  L_3BB8E
 
-; 3BB48  move.w #$8200,d0
-        lda  #$8200
-        sta  $00
-L_3BB4C:
+; 3BB88  lea.l $3bc60,a0
+        lda  #$BC60
+        sta  $20
+        lda  #$0003
+        sta  $22
 
-; 3BB4C  lea.l (a1),a2
-        lda  $24
-        sta  $28
+; 3BB8C  moveq.l #$0,d7
+        stz  $1C
+        stz  $1E
+L_3BB8E:
+
+; 3BB8E  lea.l $110c42,a1
+        lda  #$0C42
+        sta  $24
         lda  #$0011
-        sta  $2A
+        sta  $26
 
-; 3BB4E  moveq.l #$15,d1
-        stz  $06
-        lda  #$0015
+; 3BB94  moveq.l #$0,d6
+        stz  $18
+        stz  $1A
+
+; 3BB96  bsr.b $3bbfa
+        jsl  L_3BBFA
+L_3BB98:
+
+; 3BB98  lea.l $110d42,a1
+        lda  #$0D42
+        sta  $24
+        lda  #$0011
+        sta  $26
+
+; 3BB9E  moveq.l #$1,d6
+        stz  $1A
+        lda  #$0001
+        sta  $18
+
+; 3BBA0  bsr.b $3bbfa
+        jsl  L_3BBFA
+L_3BBA2:
+
+; 3BBA2  tst.b $ffe042
+        sep  #$20
+        lda  $E043
+
+; 3BBA6  beq.b $3bbf8
+        rep  #$20
+        beq  L_3BBF8
+
+; 3BBA8  moveq.l #$0,d0
+        stz  $00
+        stz  $02
+
+; 3BBAA  move.b $ffe044,d0
+        sep  #$20
+        lda  $E045
+        sta  $00
+
+; 3BBAE  lea.l $3bc8c,a0
+        rep  #$20
+        lda  #$BC8C
+        sta  $20
+        lda  #$0003
+        sta  $22
+
+; 3BBB2  cmpi.b #$d,d0
+        sep  #$20
+        lda  $00
+        cmp  #$0D
+
+; 3BBB6  bcs.b $3bbca
+        rep  #$20
+        bcc  L_3BBCA
+
+; 3BBB8  subi.b #$d,d0
+        sep  #$20
+        lda  $00
+        sec
+        sbc  #$0D
+        sta  $00
+
+; 3BBBC  addq.l #$6,a0
+        rep  #$20
+        lda  $20
+        clc
+        adc  #$0006
+        sta  $20
+
+; 3BBBE  cmpi.b #$28,d0
+        sep  #$20
+        lda  $00
+        cmp  #$28
+
+; 3BBC2  bcs.b $3bbca
+        rep  #$20
+        bcc  L_3BBCA
+
+; 3BBC4  subi.b #$28,d0
+        sep  #$20
+        lda  $00
+        sec
+        sbc  #$28
+        sta  $00
+
+; 3BBC8  addq.l #$6,a0
+        rep  #$20
+        lda  $20
+        clc
+        adc  #$0006
+        sta  $20
+L_3BBCA:
+
+; 3BBCA  lea.l $110c5f,a1
+        lda  #$0C5F
+        sta  $24
+        lda  #$0011
+        sta  $26
+
+; 3BBD0  moveq.l #$4,d1
+        lda  #$0004
         sta  $04
-L_3BB50:
+L_3BBD2:
 
-; 3BB50  move.b (a0)+,d0
+; 3BBD2  move.b (a0)+,(a1)
         lda  $20
         eor  #$0001
         sta  $40
@@ -196257,14 +196481,142 @@ L_3BB50:
         clc
         adc  #$0001
         sta  $20
-        bcc  .675
+        bcc  .678
         inc  $22
-.675:
+.678:
+        lda  $24
+        clc
+        adc  #$FFFF
+        tax
+        sep  #$20
+        lda  [$40]
+        sta  $420000,x
+
+; 3BBD4  addq.l #$2,a1
+        rep  #$20
+        inc  $24
+        inc  $24
+
+; 3BBD6  dbra.w d1,$3bbd2
+        lda  $04
+        dec
+        sta  $04
+        bpl  L_3BBD2
+
+; 3BBDA  addq.l #$2,a1
+        inc  $24
+        inc  $24
+
+; 3BBDC  addq.b #$1,d0
+        sep  #$20
+        inc  $00
+
+; 3BBDE  moveq.l #$30,d1
+        rep  #$20
+        stz  $06
+        lda  #$0030
+        sta  $04
+L_3BBE0:
+
+; 3BBE0  cmpi.b #$a,d0
+        sep  #$20
+        lda  $00
+        cmp  #$0A
+
+; 3BBE4  bcs.b $3bbee
+        rep  #$20
+        bcc  L_3BBEE
+
+; 3BBE6  subi.b #$a,d0
+        sep  #$20
+        lda  $00
+        sec
+        sbc  #$0A
+        sta  $00
+
+; 3BBEA  addq.b #$1,d1
+        inc  $04
+
+; 3BBEC  bra.b $3bbe0
+        rep  #$20
+        bra  L_3BBE0
+        ; fim 
+L_3BBEE:
+
+; 3BBEE  move.b d1,(a1)
+        lda  $24
+        clc
+        adc  #$FFFF
+        tax
+        sep  #$20
+        lda  $04
+        sta  $420000,x
+
+; 3BBF0  addi.b #$30,d0
+        lda  $00
+        clc
+        adc  #$30
+        sta  $00
+
+; 3BBF4  move.b d0,2(a1)
+        sta  $420002,x
+        rep  #$20
+L_3BBF8:
+
+; 3BBF8  rts.w 
+        rtl
+        ; fim 
+L_3BBFA:
+
+; 3BBFA  move.w #$8000,d0
+        lda  #$8000
+        sta  $00
+
+; 3BBFE  cmp.b $ffe043,d6
+        sep  #$20
+        lda  $18
+        cmp  $E042
+
+; 3BC02  bne.b $3bc08
+        rep  #$20
+        bne  L_3BC08
+
+; 3BC04  move.w #$8200,d0
+        lda  #$8200
+        sta  $00
+L_3BC08:
+
+; 3BC08  lea.l (a1),a2
+        lda  $24
+        sta  $28
+        lda  #$0011
+        sta  $2A
+
+; 3BC0A  moveq.l #$15,d1
+        stz  $06
+        lda  #$0015
+        sta  $04
+L_3BC0C:
+
+; 3BC0C  move.b (a0)+,d0
+        lda  $20
+        eor  #$0001
+        sta  $40
+        ldx  $22
+        lda  $70,x
+        sta  $42
+        lda  $20
+        clc
+        adc  #$0001
+        sta  $20
+        bcc  .679
+        inc  $22
+.679:
         sep  #$20
         lda  [$40]
         sta  $00
 
-; 3BB52  move.w d0,(a1)+
+; 3BC0E  move.w d0,(a1)+
         ldx  $24
         rep  #$20
         inc  $24
@@ -196272,27 +196624,27 @@ L_3BB50:
         lda  $00
         sta  $420000,x
 
-; 3BB54  dbra.w d1,$3bb50
+; 3BC10  dbra.w d1,$3bc0c
         lda  $04
         dec
         sta  $04
-        bpl  L_3BB50
+        bpl  L_3BC0C
 
-; 3BB58  cmp.b $ffe043,d6
+; 3BC14  cmp.b $ffe043,d6
         sep  #$20
         lda  $18
         cmp  $E042
 
-; 3BB5C  bne.b $3bb66
+; 3BC18  bne.b $3bc22
         rep  #$20
-        bne  L_3BB66
+        bne  L_3BC22
 
-; 3BB5E  move.b #$3e,d0
+; 3BC1A  move.b #$3e,d0
         sep  #$20
         lda  #$3E
         sta  $00
 
-; 3BB62  move.w d0,0(a2,d7.w)
+; 3BC1E  move.w d0,0(a2,d7.w)
         rep  #$20
         lda  $28
         clc
@@ -196300,9 +196652,9 @@ L_3BB50:
         tax
         lda  $00
         sta  $420000,x
-L_3BB66:
+L_3BC22:
 
-; 3BB66  rts.w 
+; 3BC22  rts.w 
         rtl
         ; fim 
         ; fim 
